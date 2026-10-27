@@ -4,6 +4,16 @@
 
 Fikirlere ilişkin argümanlar, karşı görüşler, kaynaklar, paydaş değerlendirmeleri, açık sorular ve kararlar kaydedilir. Farklı görüşler korunur.
 
+## Tartışma yöntemi ve konu dizini
+
+**Çalışmaya projeyle değil, tartışmayla başlıyoruz.** Konu klasörlerinde soruları, kanıtları, görüşleri, alternatifleri ve itirazları ele alıyoruz. Tartışma olgunlaşınca gerekçelendirilmiş öneriyi [Fikirler](../ideas/README.tr.md) altında kayıt altına alıyoruz. Ardından uygun çalışmayı [Makale](../article/README.tr.md) veya [Proje](../projects/README.tr.md) alanına, gerekiyorsa her ikisine taşıyoruz. Tüm aşamalar başlangıç tartışmasına bağlantı verir.
+
+Her konu ve alt konunun, amacını, sorularını, belgelerini, varsa sorumlularını ve sonraki adımlarını açıklayan kendi README dosyası olur. README güncel özet ve dizindir; ayrıntılı bir soru gerektiğinde ayrıca açıklayıcı İngilizce adlı Markdown tartışma notu oluşturulur. Daha geniş katılım için GitHub Discussions ancak uygun aşamada ve erişim/gizlilik değerlendirmesi sonrasında açılabilir; şimdilik açık değildir.
+
+### Konu dizini
+
+- [Emek ve Katkı](effort-and-contribution/README.tr.md) — insan emeği ve yapay zekâ destekli katkıların görünürlüğü, doğrulanması, onayı, kayıt güvenliği ve yönetişimi. [EN](effort-and-contribution/README.md) · [DE](effort-and-contribution/README.de.md)
+
 [NextAgora ana sayfası](../README.tr.md)
 
 **Durum:** Çalışma alanı açıklamasıdır; araştırma veya uygulama dosyaları otomatik aktarılmadı.
