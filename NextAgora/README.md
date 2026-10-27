@@ -37,6 +37,7 @@ A story can reveal overlooked assumptions, conflicts, unintended consequences, o
 - [Discussions](discussions/README.md) — reasoned dialogue, evidence, and decision history.
 - [Effort and Contribution](discussions/effort-and-contribution/README.md) — first discussion topic; visibility, verification, approval, record integrity and governance.
 - [Participatory Governance](discussions/participatory-governance/README.md) — second discussion topic; participation via planned NextVoice and NextVote, including accountable feedback-to-action pathways.
+- [Human-Centered Impact Assessment](discussions/human-centered-impact-assessment/README.md) — cross-cutting discussion topic for verifying human benefits, rights, harms and corrective action, rather than counting completed activities.
 - [Article](article/README.md) — canonical workspace for writing and reviewing scientific articles, with one directory per manuscript.
 - [Projects](projects/README.md) — project briefs, prototypes, implementation planning, and evaluation.
 
