@@ -1,6 +1,6 @@
 # Research Design — Participatory Governance, Three Institutional Impacts and Human-Centered Results
 
-> **Working protocol v0.2 — conceptual proposal only.** This document contains no actual study outcomes, pilot, verified empirical data or claims of implemented integrations. Planned collaborators: Murat and İbrahim; methodological and authorship decisions remain subject to joint agreement.
+> **Working protocol v0.3 — conceptual proposal only.** This document contains no actual study outcomes, pilot, verified empirical data or claims of implemented integrations. Planned collaborators: Murat and İbrahim; methodological and authorship decisions remain subject to joint agreement.
 
 [Article README](README.md) · [Working manuscript](manuscript.md) · [NextResult publication rules](../../../NextResult/PUBLICATION_POLICY.md)
 
@@ -14,13 +14,13 @@ The primary unit of analysis should be a **problem/intervention/outcome case**, 
 
 | Actor/module | Proposed function | Boundary |
 | --- | --- | --- |
-| **NextVoice (planned)** | Receive problems, needs, recommendations, objections and solutions; notify the individual of decisions and progress | Source submissions and identities are restricted; does not itself establish that a problem is solved |
-| **NextVote** | Collect views/decisions of an *authorized and defined* person or group; handle consultations or voting processes | Group eligibility, scope, ballot secrecy, quorum, authority and binding status established in advance; a poll is not a legal election |
+| **NextVoice (planned)** | Receive individual problems and proposals **and separate personal human-centered impact measurements** (baseline/follow-up, accessibility, burden, experiences, harm); notify people of progress | Individual feedback and measurement are different record types; identity and sensitive evidence remain restricted |
+| **NextVote** | **(a) Collect structured information from defined groups** (surveys, needs assessments, before/after measures), **(b) collect votes or decisions** from lawfully eligible individuals or groups | Group survey mode and voting mode have distinct purposes; define selection, legal authority, secrecy, quorum and binding status as applicable |
 | **Feedback three-impact assessment** | For each feedback evaluate: **(1) reasoned response**, **(2) NextTask action if justified**, **(3) NextProject structural change if justified and approved** | Every dimension evaluated; tasks and projects are **not automatic**; document justification for inaction |
 | **NextTask / NextProject** | Implement operational remedies and planned structural improvements, respectively | Completion is an operational output, not validated human benefit |
-| **NextResult (planned)** | Review baselines, evidence, lived experience, human rights, distribution of benefits/harms and long-term outcomes; prepare eligible public reporting | Confidential case files and public reports must be technically and institutionally separated; no automatic publication |
+| **NextResult (planned)** | Triangulate authorized NextVoice individual measurements, NextVote group information and relevant lawful decision data, and independent Task/Project evidence; evaluate domains of human outcomes and possible harms through human–AI review | Confidential case files and public reports separated; AI cannot self-approve conclusions, algorithm updates or public release; no automatic publication |
 
-**Human accountability:** a responsible institution decides, a human reviewer validates the methodology, affected people can contest assessments, and AI may only assist with summarization/classification where appropriate.
+**Human–AI accountability:** people and institutional decision-makers define human outcome criteria, question instruments and decision rights; AI may assist translation, coding, comparison, anomaly detection and evidence summaries. Independent humans validate conclusions and algorithm changes, affected people can challenge assessments, and responsible authorities approve corrective actions and releases.
 
 ## 3. End-to-end traceability and privacy separation
 
@@ -54,7 +54,7 @@ Do not expose raw voting records, individual-level feedback IDs, or persistent i
 - **RQ2 (human outcomes):** Which outcome and harm indicators validly capture benefits, distributional fairness and recurrence beyond task/project completion?
 - **RQ3 (legal safeguards):** How can participation, voting rights, confidentiality, privacy, procedural fairness and contestability be protected across system boundaries?
 - **RQ4 (publication):** Under what conditions can results be released as public, anonymized/aggregated information without substantial re-identification risks?
-- **RQ5 (verification):** What methods and governance provide credible comparison, uncertainty reporting, independent review and correction?
+- **RQ5 (verification and learning):** How can an evidence-linked human–AI evaluation algorithm be iteratively refined, compared and validated while preserving independent human authority, version history, error reporting and correction?
 
 **Provisional hypotheses to test, not established findings:** transparency and follow-up may improve perceived procedural fairness; before/after human-outcome review may reveal failures missed by completion metrics; privacy gates may reduce disclosure risk while limiting granularity.
 
@@ -77,6 +77,16 @@ Do not expose raw voting records, individual-level feedback IDs, or persistent i
 4. Expert review or legally approved case pilot with ethics assessment, accessibility testing and security/privacy threat modeling.
 5. If feasible, comparison group or interrupted-time-series design; otherwise explicitly limit causal claims. Combine administrative data, voluntary qualitative accounts and harm/rights checks.
 6. Analysis and publication of only duly authorized, privacy-reviewed, appropriately aggregated findings; record limitations, null effects, unequal effects and adverse events.
+
+### Individual evidence, collective evidence and continuous human–AI validation
+
+**Do not reduce NextVoice to a complaint inbox.** Its measurement inputs should include individual **before/after** experiences, service burden, perceived rights and accessibility, adverse effects and longer-term recurrence — collected separately from issue reporting under a lawful purpose. **Do not reduce NextVote to ballots.** Group information gathering can measure a defined cohort's needs and outcomes, independently of its authorized decision/voting mode.
+
+When combining legally compatible evidence, distinguish the target population from actual respondents, nonresponse and selection effects; secret votes must never be combined with identifiable NextVoice personal experiences. Institutionally verified Task/Project delivery data provide an intervention timeline, not an automatic causal explanation for measured change.
+
+**Algorithm governance as a research hypothesis:** define outcome domains with affected people; test transparent AI-assisted coding/estimation on held-out material; compare errors and distributions across groups; have independent human specialists validate interpretations and rights/harm concerns; record model, instrument and evidence versions, corrections, approvals and rollback. An update must not deploy or publish itself automatically. Re-assess prior claims when changes materially affect interpretation. [NextResult algorithm protocol](../../../NextResult/EVALUATION_ALGORITHM.md) provides the proposed detailed stages.
+
+**Evidence requirements:** pre-specified baseline and follow-up, justified comparison strategy where possible, provenance, qualified uncertainty, rights and harm checks, and explicit limits on causal attribution. If evidence is insufficient, report **insufficient evidence**, not a fabricated impact number. A human-centered outcome should be expressed through multiple relevant dimensions rather than one opaque universal score.
 
 ## 6. Proposed records and separation of concerns
 
