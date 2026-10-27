@@ -17,7 +17,7 @@ NextLife; insanları, kurumları, araştırmaları ve modüler dijital hizmetler
 
 ## Uygulama modülleri
 
-Aşağıdaki 25 modülün klasörleri ve açıklamaları hazırlanmıştır. Kaynak kodu ve özel yapılandırmalar kişisel NextLife deposundan henüz taşınmadı.
+Aşağıdaki 26 modülün klasörleri ve açıklamaları hazırlanmıştır. Kaynak kodu ve özel yapılandırmalar kişisel NextLife deposundan henüz taşınmadı.
 
 - [NextAI](NextAI/README.md) · [Türkçe](NextAI/README.tr.md)
 - [NextApproval](NextApproval/README.md) · [Türkçe](NextApproval/README.tr.md)
@@ -37,6 +37,7 @@ Aşağıdaki 25 modülün klasörleri ve açıklamaları hazırlanmıştır. Kay
 - [NextNotify](NextNotify/README.md) · [Türkçe](NextNotify/README.tr.md)
 - [NextOrg](NextOrg/README.md) · [Türkçe](NextOrg/README.tr.md)
 - [NextPerson](NextPerson/README.md) · [Türkçe](NextPerson/README.tr.md)
+- [NextProject](NextProject/README.md) · [Türkçe](NextProject/README.tr.md) · [Deutsch](NextProject/README.de.md) — geri bildirimlerden kalıcı kurumsal dönüşüm projeleri.
 - [NextReport](NextReport/README.md) · [Türkçe](NextReport/README.tr.md)
 - [NextRole](NextRole/README.md) · [Türkçe](NextRole/README.tr.md)
 - [NextSearch](NextSearch/README.md) · [Türkçe](NextSearch/README.tr.md)
@@ -44,6 +45,10 @@ Aşağıdaki 25 modülün klasörleri ve açıklamaları hazırlanmıştır. Kay
 - [NextTask](NextTask/README.md) · [Türkçe](NextTask/README.tr.md)
 - [NextView](NextView/README.md) · [Türkçe](NextView/README.tr.md)
 - [NextVote](NextVote/README.md) · [Türkçe](NextVote/README.tr.md)
+
+## Geri bildirimden üç etki
+
+Her geri bildirim için üç etki değerlendirilir: **(1) yanıt ve bilgilendirme**, **(2) ihtiyaç halinde [NextTask](NextTask/README.tr.md) üzerinde kurum içi görev**, **(3) yapısal sorun varsa ve yetkili onaylarsa [NextProject](NextProject/README.tr.md) üzerinden kurumsal dönüşüm projesi**. Her üç değerlendirme gerekçesiyle kaydedilir; görev veya proje gerekmiyorsa bunun da nedeni belirtilir. Böylece geri bildirimler otomatik olarak gereksiz görevlere veya projelere dönüşmez. NextVoice geri bildirim modülü planlanmaktadır, ancak bu depoda henüz klasörü bulunmamaktadır.
 
 ## Belgelendirme dilleri
 
