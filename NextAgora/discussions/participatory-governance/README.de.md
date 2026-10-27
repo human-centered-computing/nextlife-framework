@@ -56,6 +56,10 @@ Vor jeder Abstimmung müssen **Teilnahmeberechtigung, Zuständigkeit, Bindungswi
 
 **Artikelarbeitsbereich erstellt:** [Deutsche Artikel-README](../../article/participatory-governance-to-institutional-transformation/README.de.md) · [Erste englische Manuskriptgliederung](../../article/participatory-governance-to-institutional-transformation/manuscript.md). Der Ordner und eine anfängliche Gliederung liegen vor; Forschungsfrage, Methode, Literatur, Evidenz, Autorenschaft und Publikationsziel müssen gemeinsam ausgearbeitet werden. Diskussionen bleiben hier erhalten.
 
+## Menschliche Wirkung von Beteiligung überprüfen
+
+Eine beantwortete NextVoice-Rückmeldung, eine abgeschlossene NextTask-Aufgabe, eine NextVote-Abstimmung oder ein erledigtes NextProject-Projekt **beweist noch keinen menschlichen Nutzen**. Ausgangslage, Erfahrungen Betroffener, Teilhaberechte, unbeabsichtigte Schäden und Korrekturen werden im eigenen Thema [Menschenzentrierte Wirkungsbewertung](../human-centered-impact-assessment/README.de.md) und in dessen [Fallvorlage](../human-centered-impact-assessment/ASSESSMENT_TEMPLATE.de.md) untersucht. Der Rahmen wird mit dem gemeinsamen wissenschaftlichen Artikel verknüpft; empirische Wirkungen sind bislang nicht nachgewiesen.
+
 ## Dokumentation und Beiträge
 
 Jeder künftig angelegte Unterordner erhält eine eigene beschreibende `README.md` und wird hier verlinkt. Dateinamen sind englisch; `README.md` ist die maßgebliche Fassung, `README.tr.md` und `README.de.md` sind Übersetzungen. Menschliche Beiträge, KI-Hilfe und Quellen werden getrennt dokumentiert; siehe [NextContribution](../../../NextContribution/README.md). Ohne Berechtigung keine personenbezogenen Daten, vertraulichen Stimmabgaben oder anderen internen Informationen öffentlich teilen.
