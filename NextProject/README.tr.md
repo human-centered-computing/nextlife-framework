@@ -62,6 +62,10 @@ Her üç alan başlangıçta **değerlendirme bekliyor** durumundadır. Görev v
 
 **Ölçülecek göstergeler:** Yanıt süresi ve niteliği, değerlendirme tamamlanma oranı, gerçekleşen görevler, sorunun tekrar etme sıklığı, projelerin kalıcı etkisi ve etkilenenlerin geri bildirimleri. Görev sayısını veya proje sayısını insan yararıyla eşitlemeyiz.
 
+## Proje kapanışında insan merkezli etki kontrolü
+
+Projenin teslim edilmesi, görevlerin kapanması veya takvime uyulması **insanlar için gerçek yarar sağlandığını kanıtlamaz**. Kapanış değerlendirmesinde başlangıç koşulları, etkilenen bireylerin doğruladığı değişim, erişilebilirlik ve haklar, istenmeyen zararlar, sorunun yeniden yaşanması ve gerekiyorsa düzeltici adımlar ele alınmalıdır. [İnsan Merkezli Etki Değerlendirmesi](../NextAgora/discussions/human-centered-impact-assessment/README.tr.md) çerçevesi ve [vaka şablonu](../NextAgora/discussions/human-centered-impact-assessment/ASSESSMENT_TEMPLATE.tr.md) esas alınabilir. Bu, henüz otomasyona dönüştürülmemiş bir **tasarım gereğidir**.
+
 ## Belgelendirme ve mevcut durum
 
 Bu README `NextProject/` klasörünün amacını ve işleyişini açıklar. Gelecekte açılacak her alt klasörde ayrı açıklayıcı README olacak ve üst klasör README'sinden bağlantı verilecektir. Temel belge İngilizcedir; Türkçe ve Almanca sürümler de burada tutulur.
