@@ -58,6 +58,16 @@ Bu kayıt ortak makale niyetini gösterir. Kesin yazar sırası, akademik kurum 
 - [Fikirler](../../ideas/README.tr.md) — model olgunlaştığında ayrıca tanımlanabilecek fikir kaydı.
 - [NextContribution](../../../NextContribution/README.tr.md) — gerçek katkılar ve bilimsel yazarlık ayrımı.
 
+## Bireysel ve toplu kanıtlarla insan–yapay zekâ ortak değerlendirmesi
+
+**NextVoice yalnızca sorun ve çözüm önerisi alma yeri değildir.** Bireylerin **yaşamına etkisini ölçen veriler** de ayrıca toplanır: müdahale öncesi/sonrası deneyimler, zaman ve mali yük, erişim, adalet, haklar, olası zararlar ve sonuçların kalıcılığı. [NextVoice uygulama tanımı](../../../NextVoice/README.tr.md).
+
+**NextVote'un iki kullanım alanı vardır:** **(a)** belirlenen kişi/gruplardan topluca bilgi toplamak, anket/danışma yürütmek; **(b)** önceden tanımlanmış hukukî/kurumsal yetkiyle oy veya karar almak. Grup anketi bağlayıcı seçim değildir; gizli oy tercihleri kişisel deneyim kayıtlarıyla birleştirilmez. [NextVote tanımı](../../../NextVote/README.tr.md).
+
+**NextResult**, NextVoice bireysel ölçümlerini, NextVote toplu bilgilerini, izin verilen karar kayıtlarını ve NextTask/NextProject uygulama kanıtlarını birlikte değerlendirir. [İnsan ve yapay zekânın sürekli geliştirdiği algoritma](../../../NextResult/EVALUATION_ALGORITHM.tr.md); insanlarla gösterge belirleme, AI destekli çok boyutlu analiz, bağımsız kanıt/zarar/hak kontrolü, **insan onayı**, sürümleme, deneysel karşılaştırma ve geri alma mekanizmasıyla tasarlanır. Kanıt düzeyi ve belirsizlik her sonuca eklenir; doğrulanmamış algoritma puanı **nedensel etki kanıtı değildir**.
+
+Kamuya sunulacak sonuçlar için [anonim yayın ve mahremiyet politikası](../../../NextResult/PUBLICATION_POLICY.tr.md) uygulanacaktır. **Henüz çalışan algoritma, toplanmış veri veya doğrulanmış etki yoktur.**
+
 ## İnsan merkezli sonuçların doğrulanması
 
 **Makalenin değerlendirme ölçütü insanların yaşadığı gerçek değişim olmalıdır.** Geri bildirime yanıt verilmesi, oylama yapılması, görev kapanması veya proje tamamlanması tek başına yarar kanıtı sayılmayacaktır. [İnsan Merkezli Etki Değerlendirmesi tartışması](../../discussions/human-centered-impact-assessment/README.tr.md) ve [vaka şablonu](../../discussions/human-centered-impact-assessment/ASSESSMENT_TEMPLATE.tr.md) aracılığıyla başlangıç koşulları, etkilenen bireylerin deneyimleri, haklar, olası zararlar, kanıtlar ve düzeltici kararlar araştırma yöntemine dâhil edilecektir. **Henüz gerçek sonuçlar doğrulanmış değildir.**
