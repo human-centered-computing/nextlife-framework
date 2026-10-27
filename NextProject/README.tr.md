@@ -34,7 +34,7 @@ Geri bildirim (ileride NextVoice; NextForm veya diğer yetkili kanallar)
                   ↘ Üç etki de ilk geri bildirim kaydına bağlanır.
 ```
 
-- **NextVoice (planlanan):** Katılımcı geri bildirimi toplama ve takip giriş noktası. Bu depoda henüz NextVoice klasörü bulunmuyor; çalışan bir entegrasyon varmış gibi sunulmaz.
+- **NextVoice (belgelendirilen tasarım):** [NextVoice](../NextVoice/README.tr.md) altında bireysel geri bildirimlerin **ve insan merkezli etki ölçümlerinin** tasarım belgeleri oluşturuldu. Çalışan uygulama veya NextProject entegrasyonu henüz yoktur. Toplu bilgi ve karar süreçleri [NextVote](../NextVote/README.tr.md) kapsamında ele alınır.
 - **NextTask:** Kurumun mevcut işleyişi içinde yapılabilecek görevleri, sorumluları, süreleri ve görev sonuçlarını yönetir. NextProject projelerinin alt görevleri de NextTask'a bağlanabilir.
 - **NextProject:** Yapısal ihtiyaç, proje adaylığı, önceliklendirme, fizibilite, yetkili onayı, kapsam, kaynak, uygulama, risk ve kalıcı etki değerlendirmesini yönetir.
 - **NextApproval ve NextFlow:** Yetkilendirme, karar geçmişi ve yönlendirme için gelecekteki entegrasyonlar.
