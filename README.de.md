@@ -19,7 +19,7 @@ In [**NextAgora**](NextAgora/README.de.md) werden Ideen diskutiert, weiterentwic
 
 ## Anwendungsmodule
 
-Für die folgenden 27 Module sind Verzeichnisse und Beschreibungen vorbereitet. Die bestehenden Module besitzen vorwiegend englische und türkische READMEs; NextProject ist auch auf Deutsch dokumentiert. Der Quellcode und projektspezifische Konfigurationen wurden noch nicht migriert.
+Für die folgenden 28 Module sind Verzeichnisse und Beschreibungen vorbereitet. Die bestehenden Module besitzen vorwiegend englische und türkische READMEs; NextProject ist auch auf Deutsch dokumentiert. Der Quellcode und projektspezifische Konfigurationen wurden noch nicht migriert.
 
 - [NextAI](NextAI/README.md) · [Türkçe](NextAI/README.tr.md)
 - [NextApproval](NextApproval/README.md) · [Türkçe](NextApproval/README.tr.md)
@@ -47,11 +47,12 @@ Für die folgenden 27 Module sind Verzeichnisse und Beschreibungen vorbereitet. 
 - [NextStorage](NextStorage/README.md) · [Türkçe](NextStorage/README.tr.md)
 - [NextTask](NextTask/README.md) · [Türkçe](NextTask/README.tr.md)
 - [NextView](NextView/README.md) · [Türkçe](NextView/README.tr.md)
-- [NextVote](NextVote/README.md) · [Türkçe](NextVote/README.tr.md)
+- [NextVoice](NextVoice/README.de.md) · [English](NextVoice/README.md) · [Türkçe](NextVoice/README.tr.md) — individuelle Rückmeldungen und menschenzentrierte Wirkungsmessung.
+- [NextVote](NextVote/README.de.md) · [English](NextVote/README.md) · [Türkçe](NextVote/README.tr.md) — Gruppenbefragungen und zulässige Abstimmungen.
 
 ## Drei Wirkungen jeder Rückmeldung
 
-Jede Rückmeldung wird auf drei Wirkungen geprüft: **(1) begründete Antwort und Information**, **(2) bei Bedarf eine interne Aufgabe in [NextTask](NextTask/README.md)** und **(3) bei strukturellem Bedarf ein genehmigtes Transformationsprojekt in [NextProject](NextProject/README.de.md)**. Alle drei Prüfungen samt Begründung werden erfasst. Nicht benötigte Aufgaben oder Projekte werden nicht automatisch erzeugt. [NextResult](NextResult/README.de.md) ist als übergreifendes Modul zur evidenzbasierten Prüfung menschlicher Auswirkungen, Rechte und Korrekturmaßnahmen vorgesehen. NextVoice ist als Rückmeldekanal vorgesehen, hat aber noch keinen eigenen Ordner in diesem Repository.
+Jede Rückmeldung wird auf drei Wirkungen geprüft: **(1) begründete Antwort und Information**, **(2) bei Bedarf eine interne Aufgabe in [NextTask](NextTask/README.md)** und **(3) bei strukturellem Bedarf ein genehmigtes Transformationsprojekt in [NextProject](NextProject/README.de.md)**. Alle drei Prüfungen samt Begründung werden erfasst. Nicht benötigte Aufgaben oder Projekte werden nicht automatisch erzeugt. [NextResult](NextResult/README.de.md) ist als übergreifendes Modul zur evidenzbasierten Prüfung menschlicher Auswirkungen, Rechte und Korrekturmaßnahmen vorgesehen. [NextVoice](NextVoice/README.de.md) besitzt jetzt einen dokumentierten Arbeitsbereich für individuelle Anliegen **und Messdaten vor/nach Maßnahmen**; [NextVote](NextVote/README.de.md) dient der **kollektiven Informationserhebung und berechtigten Abstimmung**. [NextResult](NextResult/EVALUATION_ALGORITHM.de.md) soll diese Informationen mit institutioneller Evidenz durch ein laufend geprüftes, **von Menschen freigegebenes KI-gestütztes Verfahren** auswerten. Weder ein Dienst noch ein validiertes Wirkungsverfahren existiert bereits.
 
 ## Dokumentationssprachen
 
