@@ -178,3 +178,63 @@ MADDE 13 – (1) Birimler, Koordinatörlük ile iletişimi sağlamak üzere tems
 \(3\) Projelere; ihtiyaç duyulan uzmanlık, yetkinlik ve katkı doğrultusunda Üniversite içinden veya dışından, yurt içinden veya yurt dışından gerçek kişiler ile kurum ve kuruluş temsilcileri proje bazlı olarak katılabilir. Katılım; ilgili mevzuat, proje şartları ve gerekli sözleşme, protokol, görevlendirme veya kararlar çerçevesinde ücretli, ücretsiz, gönüllü, kurumsal görevlendirme veya diğer uygun katılım modelleriyle gerçekleştirilebilir; bu hüküm tek başına ücret, mali hak, kadro, istihdam veya sürekli görev hakkı doğurmaz.
 
 \(4\) Proje katılımcılarının kimliği, kurumsal ve proje rolleri, erişim kapsamı, yetki süresi ve yetki dayanağı güvenli ve izlenebilir biçimde yönetilir. Proje katılım türü ve katkı alanı proje kayıtlarıyla ilişkilendirilir; erişim yalnızca tanımlı görev ve yetki kapsamında sağlanır.
+
+\(5\) Proje veya erişim görevi sona erdiğinde ilgili teknik erişim yetkileri sona erdirilir veya yeniden tanımlanır; geçmiş doğrulanmış katkılar ve proje sürüm kayıtları erişim yetkisinin sona ermesi nedeniyle silinmez.
+
+# DÖRDÜNCÜ BÖLÜM
+
+## Proje, Etki, Açık Kaynak ve Kurumsal Öğrenme
+
+## Proje yönetimi ve insan merkezli etki
+
+MADDE 14 – (1) Projeler; veri temelli analiz ve çözüm raporu veya başka bir doğrulanabilir sorun kaydı esas alınarak Koordinatör tarafından başlatılabilir; sorunun doğrulanması, mevcut çözüm araştırması, önceliklendirme, risk sınıflandırması, ölçülebilir insan merkezli çıktı planı, prototip/pilot, etki ölçümü, şeffaf raporlama, bakım veya sonlandırma ve kurumsal öğrenme aşamalarından geçirilir.
+
+\(2\) İnsan merkezli çıktı, projenin niteliğine göre zaman, maliyet, erişim, iş yükü, hata, hizmet kalitesi, güvenlik, memnuniyet, erişilebilirlik, öğrenme, üretkenlik, özerklik veya yaşam kalitesi göstergelerinden uygun olanlarla ölçülür.
+
+\(3\) İnsan merkezli etkisi tanımlanamayan veya ölçülebilir kamu/insan yararı ortaya koyamayan çalışma, gerekçeli araştırma veya altyapı ihtiyacı bulunmadıkça aktif uygulama portföyüne alınmaz.
+
+\(4\) Başarısız, durdurulan veya beklenen etkiyi üretmeyen çalışmalar da nedenleri, sonuçları ve öğrenmeleriyle kayıt altına alınır.
+
+\(5\) Sorunun iletilmesinden insan merkezli etkinin ölçülmesi ve öğrenmenin kaydedilmesine kadar tamamlanan her proje döngüsü bir proje sürümü olarak kaydedilir. Yeni döngüler yeni sürüm olarak eklenir; önceki sürümlerin sorun, karar, katkı, çıktı ve etki geçmişi silinmez veya geriye dönük yeniden yazılmaz.
+
+## Katkının görünürlüğü ve değişmez katkı geçmişi
+
+MADDE 15 – (1) Fikir ve sorun tanımlama, araştırma, tasarım, yazılım, veri, analiz, dokümantasyon, test, saha uygulaması, doğrulama, proje yönetimi, mentorluk, bakım ve yaygınlaştırma dâhil bütün doğrulanabilir katkılar türü ve mümkünse sürüm, tarih, commit, belge veya çıktı ile kayıt altına alınır.
+
+\(2\) Kesinleşmiş katkı kaydı silinemez, başka kişiye devredilemez veya geçmiş emeği görünmez kılacak biçimde yeniden yazılamaz. Yeni katkı, geçmiş kayıtlar korunarak eklenir.
+
+\(3\) Maddi hata düzeltmelerinde önceki kayıt korunur; düzeltme gerekçesi, tarihi ve yapan kişi ayrıca kaydedilir.
+
+\(4\) Projenin yöneticisinin, kurumunun, adının, markasının, deposunun veya uygulama alanının değişmesi geçmiş katkı zincirini ortadan kaldırmaz.
+
+## Fikrî haklar ve açık kaynak
+
+MADDE 16 – (1) Projenin ve ayrılabilir bileşenlerin hak statüsü proje başlangıcında; önceden mevcut kişisel fikrî birikim, proje sahibine ait açık kaynak proje, Üniversite projesi, ortak/karma proje veya incelemesi süren proje olarak kaydedilir.
+
+\(2\) Git, yayın, tarih, sürüm ve diğer kayıtlar katkı ve üretim geçmişinin doğrulanmasında delil niteliğinde kullanılır; tek başına mevzuatın tanımadığı bir hak yaratmaz.
+
+\(3\) Açık kaynak olarak yayımlama hak sahipliğinin devri değil, lisans verilmesidir. Üniversite veya Koordinatörlük projesi statüsü, paylaşmaya hukuki veya güvenlik engeli bulunmayan genellenebilir yazılım çekirdeğinin kapalı tutulmasını kendiliğinden gerektirmez.
+
+\(4\) Genellenebilir ve paylaşılabilir yazılım çekirdeklerinde karşılıklılık esaslı açık kaynak lisansı esastır. Daha önce hukuka uygun açık kaynak lisansıyla yayımlanmış sürümlerin mevcut lisans ve katkı geçmişi geriye dönük olarak ortadan kaldırılamaz.
+
+\(5\) Kişisel veri, kurumsal sır, güvenlik anahtarı, kritik altyapı bilgisi, lisans kısıtlı veya kuruma özgü güvenlik/yapılandırma bileşenleri açık kaynak depodan ayrı tutulur.
+
+## Veri, yapay zekâ ve şeffaflık
+
+MADDE 17 – (1) Veri işleme, bilgi güvenliği ve yapay zekâ kullanımı ilgili mevzuat ve yetkili birimlerin görevleri gözetilerek; amaçla sınırlılık, asgari yetki, insan denetimi, izlenebilirlik ve riskle orantılı kontrol esaslarıyla yürütülür.
+
+\(2\) Yüksek etkili kararlar yalnızca otomatik sistem çıktısına dayandırılamaz; yetkin insan incelemesi, düzeltme ve itiraz imkânı sağlanır.
+
+\(3\) Sorun ve geri bildirimler, benzer kayıtlar ve erişilebilir doğrulanabilir verilerle yapay zekâ destekli olarak analiz edilerek genel sorun, etkilenen gruplar, muhtemel nedenler, ilgili kurumlar ve çözüm seçenekleri hakkında analiz ve çözüm raporuna dönüştürülebilir. Bu rapor karar destek niteliğindedir; projelendirme ve proje başlatma kararı Koordinatöre aittir.
+
+\(4\) Projelerin hukuken ve teknik olarak paylaşılabilir sonuçlarının; kişisel verilerden arındırılarak, yeniden kimliklendirme riski değerlendirilerek ve güvenlik/fikrî hak sınırlamaları gözetilerek kamuya açıklanması zorunludur.
+
+\(5\) Başarısızlık, olumsuz sonuç veya hedef sapması tek başına gizlilik gerekçesi olamaz. Yayımlanmayan bölümlerin kapsamı ve hukuki/teknik gerekçesi kayıt altına alınır ve mümkün olduğu ölçüde kamuya açıklanır.
+
+# BEŞİNCİ BÖLÜM
+
+## Yerelden Ulusala Dönüşüm ve İş Birliği
+
+## Yerel pilot, ulusal aktarım ve Bakanlık Modeli
+
+MADDE 18 – (1) Yerelden ulusala çalışma zinciri; sorun doğrulama, araştırma, prototip, sınırlı pilot, ölçülebilir insan etkisi, başarı/başarısızlık kaydı, yeniden kullanılabilir çözüm ve ulusal aktarım dosyası esasına dayanır.
