@@ -7,7 +7,7 @@ This folder stages a **non-destructive migration review** from the private `mura
 ## Two distinct source access modes
 
 - [`NextLife-original/`](NextLife-original): a **private Git submodule**, pinned to the complete original repository snapshot. **No files are physically copied from that source tree into this Git repository by this link.** Use `git submodule update --init --recursive` with upstream credentials to materialize the full exact source, including any legacy backup files retained in that upstream repository.
-- [`NextLife-reviewed/`](NextLife-reviewed/README.md): selected source files copied **physically** from the original into this review branch, screened to omit database backups, old deployment overlays, certificates, realm exports, raw environment templates and large binary media. This snapshot is **not a complete repository clone**.
+- [`NextLife-reviewed/`](NextLife-reviewed/MIGRATION-NOTES.md): 204 source files copied **physically** from the original into this review branch, screened to omit database backups, old deployment overlays, certificates, realm exports, raw environment templates and large binary media. This snapshot contains 204 of 236 tracked source files with verified byte-identical blob hashes; 32 sensitive, deployment-specific or media files are excluded. See [copy manifest](NextLife-reviewed/COPY_MANIFEST.md).
 
 ## Why stage in a branch rather than silently merge?
 
