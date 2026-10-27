@@ -64,6 +64,10 @@ Use the [human-centered impact assessment template](ASSESSMENT_TEMPLATE.md) to d
 - [Human-Centered Universe](https://human-centered-computing.github.io/human-centered-universe/) — optional narrative thought experiments; link specific stories here only when selected and never treat fiction as outcome evidence.
 - [NextContribution](../../../NextContribution/README.md) — evidence-based attribution of human work in assessments.
 
+## NextResult — proposed implementation module
+
+The research and assessment criteria developed in this discussion are intended to inform [NextResult](../../../NextResult/README.md), a dedicated NextLife module for tracing and verifying the human outcomes of responses, tasks, projects and votes. **This NextAgora folder remains the discussion and methodological research space; NextResult is the proposed operational application.** Neither software implementation nor validated real-world findings are implied.
+
 ## Documentation, governance and status
 
 Record assumptions, affected groups, evidence sources, dissent, real contributors, review dates and the decision owner. Do not publish identifiable feedback, sensitive data or confidential ballots. Future subfolders require their own README and an index link here. English is canonical; Turkish and German documentation accompanies it.
