@@ -17,7 +17,7 @@ In [**NextAgora**](NextAgora/README.de.md) werden Ideen diskutiert, weiterentwic
 
 ## Anwendungsmodule
 
-Für die folgenden 26 Module sind Verzeichnisse und Beschreibungen vorbereitet. Die bestehenden Module besitzen vorwiegend englische und türkische READMEs; NextProject ist auch auf Deutsch dokumentiert. Der Quellcode und projektspezifische Konfigurationen wurden noch nicht migriert.
+Für die folgenden 27 Module sind Verzeichnisse und Beschreibungen vorbereitet. Die bestehenden Module besitzen vorwiegend englische und türkische READMEs; NextProject ist auch auf Deutsch dokumentiert. Der Quellcode und projektspezifische Konfigurationen wurden noch nicht migriert.
 
 - [NextAI](NextAI/README.md) · [Türkçe](NextAI/README.tr.md)
 - [NextApproval](NextApproval/README.md) · [Türkçe](NextApproval/README.tr.md)
@@ -39,6 +39,7 @@ Für die folgenden 26 Module sind Verzeichnisse und Beschreibungen vorbereitet. 
 - [NextPerson](NextPerson/README.md) · [Türkçe](NextPerson/README.tr.md)
 - [NextProject](NextProject/README.de.md) · [English](NextProject/README.md) · [Türkçe](NextProject/README.tr.md) — Projekte zur dauerhaften institutionellen Transformation aus ausgewerteten Rückmeldungen.
 - [NextReport](NextReport/README.md) · [Türkçe](NextReport/README.tr.md)
+- [NextResult](NextResult/README.de.md) · [English](NextResult/README.md) · [Türkçe](NextResult/README.tr.md) — Prüfung tatsächlicher menschenzentrierter Ergebnisse und möglicher Schäden
 - [NextRole](NextRole/README.md) · [Türkçe](NextRole/README.tr.md)
 - [NextSearch](NextSearch/README.md) · [Türkçe](NextSearch/README.tr.md)
 - [NextStorage](NextStorage/README.md) · [Türkçe](NextStorage/README.tr.md)
@@ -48,7 +49,7 @@ Für die folgenden 26 Module sind Verzeichnisse und Beschreibungen vorbereitet. 
 
 ## Drei Wirkungen jeder Rückmeldung
 
-Jede Rückmeldung wird auf drei Wirkungen geprüft: **(1) begründete Antwort und Information**, **(2) bei Bedarf eine interne Aufgabe in [NextTask](NextTask/README.md)** und **(3) bei strukturellem Bedarf ein genehmigtes Transformationsprojekt in [NextProject](NextProject/README.de.md)**. Alle drei Prüfungen samt Begründung werden erfasst. Nicht benötigte Aufgaben oder Projekte werden nicht automatisch erzeugt. NextVoice ist als Rückmeldekanal vorgesehen, hat aber noch keinen eigenen Ordner in diesem Repository.
+Jede Rückmeldung wird auf drei Wirkungen geprüft: **(1) begründete Antwort und Information**, **(2) bei Bedarf eine interne Aufgabe in [NextTask](NextTask/README.md)** und **(3) bei strukturellem Bedarf ein genehmigtes Transformationsprojekt in [NextProject](NextProject/README.de.md)**. Alle drei Prüfungen samt Begründung werden erfasst. Nicht benötigte Aufgaben oder Projekte werden nicht automatisch erzeugt. [NextResult](NextResult/README.de.md) ist als übergreifendes Modul zur evidenzbasierten Prüfung menschlicher Auswirkungen, Rechte und Korrekturmaßnahmen vorgesehen. NextVoice ist als Rückmeldekanal vorgesehen, hat aber noch keinen eigenen Ordner in diesem Repository.
 
 ## Dokumentationssprachen
 
