@@ -28,6 +28,14 @@ This folder is a **NextAgora research and discussion space**, not an additional 
 
 The decision's **legal and institutional authority**, electorate/eligibility, quorum, options, decision rule, publication of results and challenge procedure must be determined **before** voting. Distinguish a **non-binding consultation** from a **binding institutional decision**; a platform does not gain election authority simply by collecting votes. Protect ballot secrecy where applicable, while enabling independent verification and meaningful scrutiny.
 
+## Broader individual and collective evidence cycle
+
+**NextVoice** is also the channel for collecting individuals' human-centered measurement data: voluntary baseline and follow-up experiences, time/cost burden, access, rights concerns and adverse effects. **Not every measurement answer is a new complaint.** [NextVoice](../../../NextVoice/README.md).
+
+**NextVote** offers both **group information gathering** (structured surveys and consultations with a specified cohort) and **eligible voting/decisions** under proper rules and authority. A group survey is not automatically a binding vote. [NextVote](../../../NextVote/README.md).
+
+**NextResult** integrates legally compatible individual, collective and institutional evidence through a **human–AI collaboratively refined evaluation algorithm**, with versioned validation, affected people's participation, human review, uncertainty and [restricted/anonymized reporting boundaries](../../../NextResult/PUBLICATION_POLICY.md). See the [evaluation algorithm](../../../NextResult/EVALUATION_ALGORITHM.md). No empirical performance or implementation is yet claimed.
+
 ## Working questions
 
 1. **Inclusion and accessibility:** Who may participate, how are offline and low-connectivity participants included, and what barriers affect underrepresented groups?
