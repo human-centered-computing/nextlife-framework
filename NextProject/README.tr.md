@@ -66,6 +66,8 @@ Her üç alan başlangıçta **değerlendirme bekliyor** durumundadır. Görev v
 
 Projenin teslim edilmesi, görevlerin kapanması veya takvime uyulması **insanlar için gerçek yarar sağlandığını kanıtlamaz**. Kapanış değerlendirmesinde başlangıç koşulları, etkilenen bireylerin doğruladığı değişim, erişilebilirlik ve haklar, istenmeyen zararlar, sorunun yeniden yaşanması ve gerekiyorsa düzeltici adımlar ele alınmalıdır. [İnsan Merkezli Etki Değerlendirmesi](../NextAgora/discussions/human-centered-impact-assessment/README.tr.md) çerçevesi ve [vaka şablonu](../NextAgora/discussions/human-centered-impact-assessment/ASSESSMENT_TEMPLATE.tr.md) esas alınabilir. Bu, henüz otomasyona dönüştürülmemiş bir **tasarım gereğidir**.
 
+**NextResult entegrasyonu (planlanan):** [NextResult](../NextResult/README.tr.md), NextProject projelerinin insanlar üzerindeki gerçek sonuçlarını, hak güvencelerini, zararlarını ve bağımsız/insan denetimli değerlendirme kanıtlarını izlemek için ortak modül olacaktır. NextProject uygulamayı ve yetkili kapanışı yönetir; NextResult insana etkisini değerlendirir. **Projenin tamamlanması faydanın doğrulandığı anlamına gelmez.** Entegrasyon henüz geliştirilmedi.
+
 ## Belgelendirme ve mevcut durum
 
 Bu README `NextProject/` klasörünün amacını ve işleyişini açıklar. Gelecekte açılacak her alt klasörde ayrı açıklayıcı README olacak ve üst klasör README'sinden bağlantı verilecektir. Temel belge İngilizcedir; Türkçe ve Almanca sürümler de burada tutulur.
