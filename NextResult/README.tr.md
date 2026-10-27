@@ -35,6 +35,16 @@ Sonuçlar kaynak geri bildirime, oylamaya, göreve veya projeye geri bağlanır.
 
 **NextResult, her başvuru için otomatik açılan dördüncü işlem değildir; tüm modüllerin sonuçlarını değerlendiren ortak bir yapıdır.** Her geri bildirimin üç etki alanı — bilgilendirme, gerekli görev ve gerekli dönüşüm projesi — ayrı ayrı değerlendirilmeye devam eder. NextResult bunların ortaya çıkardığı sonuçları, etki düzeyi ve riskle orantılı biçimde inceler.
 
+## NextVoice ve NextVote verileriyle insan–yapay zekâ ortak değerlendirmesi
+
+**NextVoice iki tür bireysel veri sağlar:** (1) sorun, ihtiyaç, itiraz ve çözüm önerileri; (2) gerektiğinde **insan merkezli başlangıç/izlem ölçümleri**, bireysel deneyim, zaman ve mali yük, erişim, haklar, olası zarar ve yaşam kalitesindeki değişim. **NextVote iki ayrı amaçla çalışır:** (1) belirlenen kişi veya gruplardan **toplu bilgi/anket** toplama; (2) ilgili hukukî ve kurumsal yetkiyle **oy/karar** toplama. NextTask, NextProject ve doğrulanmış kurum kayıtları, müdahalenin yapıldığına ilişkin ek kanıtları sunar.
+
+NextResult, bu kaynakları **hukuka ve ölçüm yöntemine uygun koşullarda** birlikte değerlendirir. Anket cevabı otomatik bağlayıcı oy değildir; gizli bireysel oylar tanımlanabilir deneyim kayıtlarına bağlanmaz. Toplu görüşler örneklem yanlılığına karşı incelenir.
+
+[İnsan ve yapay zekâ ortaklığıyla sürekli geliştirilen değerlendirme algoritması](EVALUATION_ALGORITHM.tr.md) önerimiz: **insanlarla hedefi/ölçütü belirle → kanıtları topla ve doğrula → yapay zekâyla çok boyutlu ön analiz yap → insanlarla karşı kanıt, hak ve zarar denetimi gerçekleştir → gerekçeli sonuç ve belirsizliği kaydet → düzeltme ve tekrar ölçüm yap → yeni algoritma sürümünü bağımsız test ve insan onayıyla devreye al.** Algoritma kendi değişikliklerini otomatik onaylayıp uygulayamaz; sürüm, kalite testi ve geri alma mekanizması gerekir.
+
+**Bir yapay zekâ puanı insan faydasının kanıtı değildir.** Müdahale öncesi koşullar, mümkünse karşılaştırma, bireylerin yaşanmış deneyimleri, farklı grupların sonuçları, olası zararlar ve bağımsız doğrulama gerekir. Yalnızca gizlilik ve hukuk denetimi sonrası uygun anonim/toplulaştırılmış sonuçlar yayımlanabilir.
+
 ## Önerilen değerlendirme süreci
 
 1. **Kaynağı belirle:** Geri bildirim, NextVote kararı, NextTask görevi veya NextProject projesini ve kurumun yetkili sorumlusunu ilişkilendir.
