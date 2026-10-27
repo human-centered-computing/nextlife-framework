@@ -64,6 +64,10 @@ For all three assessments, initial status is **pending evaluation**. Each is clo
 
 Response quality and timeliness; share of feedback with documented task/project assessments; task completion and verified results; recurrence of the original problem; affected people's reported outcomes; projects delivered with post-implementation evaluation. **Do not equate activity volume with human benefit.**
 
+## Human-centered outcome review before closure
+
+Project delivery, completion of internal tasks, and compliance with a timetable are **outputs, not proof of benefit to people**. Every proposed project-closure review should consider the baseline, actual outcomes experienced by affected people, accessibility and rights safeguards, unintended harms, recurrence of the original problem, and whether corrective action or continued observation is necessary. Use the independent [Human-Centered Impact Assessment discussion](../NextAgora/discussions/human-centered-impact-assessment/README.md) and its [evaluation template](../NextAgora/discussions/human-centered-impact-assessment/ASSESSMENT_TEMPLATE.md). This is a documented design requirement, not an implemented automated gate.
+
 ## Documentation and status
 
 This README is the authoritative explanation of the `NextProject/` folder. All future subfolders need their own descriptive README and a link from their parent. English is the canonical documentation language; Turkish and German versions are maintained here.
