@@ -66,6 +66,8 @@ Alle drei Bewertungen beginnen mit dem Status **Prüfung ausstehend**. Für Aufg
 
 Die Fertigstellung von Projekten, Aufgaben oder Meilensteinen ist **kein Beweis für den tatsächlichen Nutzen für Menschen**. Vor einem vorgeschlagenen Projektabschluss sind Ausgangslage, von Betroffenen bestätigte Ergebnisse, Teilhaberechte, Barrierefreiheit, unbeabsichtigte Schäden, mögliche Wiederholung des Problems und Korrekturmaßnahmen zu prüfen. Dafür dienen das eigenständige Thema [Menschenzentrierte Wirkungsbewertung](../NextAgora/discussions/human-centered-impact-assessment/README.de.md) und die [Fallvorlage](../NextAgora/discussions/human-centered-impact-assessment/ASSESSMENT_TEMPLATE.de.md). Dies ist eine geplante Anforderung, keine bereits implementierte automatische Prüfung.
 
+**Geplante NextResult-Anbindung:** [NextResult](../NextResult/README.de.md) soll die tatsächlichen menschlichen Auswirkungen von NextProject-Projekten einschließlich Grundrechtsschutz, möglicher Schäden, unabhängiger Bewertung und erneuter Kontrolle erfassen. NextProject steuert die Umsetzung und den rechtmäßigen Abschluss; NextResult unterstützt die Überprüfung der Resultate. Ein fertiggestelltes Projekt ist noch kein belegter menschlicher Nutzen. Die Integration ist nicht implementiert.
+
 ## Dokumentation und aktueller Stand
 
 Diese README erklärt den Zweck von `NextProject/`. Jeder künftige Unterordner erhält eine eigene erklärende README sowie einen Link aus der übergeordneten README. Englisch ist die maßgebliche Dokumentationssprache; türkische und deutsche Fassungen werden hier gepflegt.
