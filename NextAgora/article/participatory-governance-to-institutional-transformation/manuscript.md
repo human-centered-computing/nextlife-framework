@@ -54,6 +54,10 @@ All three outcomes are assessed for each feedback, but **they need not all resul
 
 **To design:** access controls, minimization, retention, audit trails, correction and appeal processes, role separation, decision ownership, and non-digital accessibility. Distinguish real governance responsibility from machine-generated advice.
 
+### 4.5 NextResult — Human-centered outcomes and evidence verification (proposed)
+
+The proposed [NextResult](../../../NextResult/README.md) component evaluates whether actions and institutional changes **actually improved human outcomes** rather than merely meeting administrative milestones. It would link baseline evidence, affected people's experiences, rights/accessibility checks, unintended harms, human reviewer decisions, corrective measures and reassessment to their originating feedback, vote, task or project. NextResult **does not create a fourth mandatory feedback action**: it is a cross-cutting verification layer over the three assessed impact tracks. This module is currently a documentation proposal, and no empirical validation or production integration is claimed. Evaluation definitions and objections are developed in the [Human-Centered Impact Assessment discussion](../../discussions/human-centered-impact-assessment/README.md).
+
 ## 5. Legal, Social and Ethical Analysis
 
 **To research:** rights of participation and petition, administrative authority and procedure, data protection, equality, accessibility, election-specific requirements where relevant, procurement/financial authority for projects, algorithmic transparency, and review by affected people. Specify jurisdiction and actual legal texts before making concrete claims.
