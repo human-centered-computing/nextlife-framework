@@ -4,6 +4,21 @@
 
 Geprüfte Ideen werden in Anforderungen, Prototypen, IT- oder Organisationsprojekte, Schutzmaßnahmen, Meilensteine und Evaluationspläne überführt. Aufgaben können später über NextTask koordiniert werden.
 
+## Ein neues Projekt anlegen
+
+1. Projektziel festlegen und gegebenenfalls auf Einträge in `../ideas/`, `../discussions/`, `../scenario-reviews/` und `../papers/` verweisen.
+2. Für jedes Projekt einen **eigenen Ordner** `projects/<projektname>/` mit eindeutigem, stabilem Namen in Kleinbuchstaben und `kebab-case` erstellen, z. B. `projects/citizen-feedback/`.
+3. `README.md` anhand von [PROJECT_TEMPLATE.md](PROJECT_TEMPLATE.md) anlegen. Zweck, Problem, Zielgruppe, Umfang, Verantwortliche, Beiträge, Status, Verknüpfungen und nächste Schritte beschreiben; keine Platzhalter in einem eingetragenen Projekt belassen.
+4. Bei Bedarf mit [PROJECT_TEMPLATE.tr.md](PROJECT_TEMPLATE.tr.md) und [PROJECT_TEMPLATE.de.md](PROJECT_TEMPLATE.de.md) Übersetzungen anlegen; die englische README ist maßgeblich.
+5. Das Projekt unten im **Projektverzeichnis** mit Link und Kurzbeschreibung eintragen. Auch jeder später angelegte Unterordner braucht eine eigene README und einen Eintrag in der README des Elternordners.
+6. Beiträge und Entscheidungen nachvollziehbar halten; Aufgaben gegebenenfalls in NextTask koordinieren. Private Inhalte nicht ohne Freigabe veröffentlichen.
+
+GitHub speichert keine leeren Ordner. Die erste README legt damit zugleich den Projektordner an. Bis zur Einführung einer Automatisierung werden Verzeichnisse und Index manuell gepflegt.
+
+## Projektverzeichnis
+
+_Noch kein einzelner Projektordner in diesem Verzeichnis eingetragen. Jedes neue Projekt wird hier ergänzt._
+
 [Zurück zu NextAgora](../README.de.md)
 
 **Status:** Arbeitsbereichsdokumentation; keine Forschungs- oder Implementierungsdateien wurden automatisch übernommen.
