@@ -20,7 +20,7 @@ Dieser Ordner ist ein **Forschungs- und Diskussionsbereich in NextAgora**, keine
 
 **Drei Bewertungen bedeuten nicht, dass automatisch drei Maßnahmen entstehen.** Eine Rückmeldung kann gleichzeitig eine kurzfristige Aufgabe und ein langfristiges Projekt auslösen. Alle Beschlüsse und Ergebnisse bleiben mit der ursprünglichen Rückmeldung verknüpft.
 
-**Aktueller Stand:** In diesem Repository existieren noch kein `NextVoice/`-Ordner und keine funktionierende NextVoice-Integration. Hier wird die angestrebte Rolle konzeptionell beschrieben.
+**Aktueller Stand:** Die [NextVoice-Dokumentation](../../../NextVoice/README.de.md) für individuelle Beteiligung **und menschenzentrierte Messungen** ist angelegt. Es gibt weiterhin keine laufende Anwendung oder Integration.
 
 ### NextVote — Beteiligung durch Abstimmungen und gemeinsame Entscheidungen
 
