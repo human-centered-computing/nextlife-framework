@@ -1,17 +1,37 @@
-# NextVote
+# NextVote — Toplu Bilgi Toplama ve Karar Alma
 
-[English](README.md) | [Türkçe](README.tr.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
 
 ## Amaç
 
-NextVote, NextLife platformunda oylama, katılımcı kararlar, seçim iş akışları ve doğrulanabilir sonuçlar. alanı için planlanan uygulama çalışma alanıdır.
+NextVote, **belirlenen bir kişi veya gruptan toplu bilgi almak** ve gerektiğinde **uygun usul ve yetkiyle karar veya oy toplamak** için planlanan NextLife uygulamasıdır. Birbirinden ayrılması gereken iki kullanım biçimi vardır:
 
-## Mimari
+1. **Toplu bilgi / danışma modu:** Belirli bir grubun ortak sorulara verdiği cevaplar, anketler, ihtiyaç tespitleri, deneyimleri, memnuniyet ve insan merkezli etki ölçümleri. Anket sonucu kendiliğinden bağlayıcı karar değildir.
+2. **Oylama / karar modu:** Katılım hakkı olan kişi veya gruplardan önceden belirlenmiş soru ve seçenekler için hukuken yetkili bir süreç kapsamında tercih veya karar alınması. Katılımcı seçimi, yetki, oylamanın bağlayıcılığı, çoğunluk/yeter sayı, oy gizliliği, doğrulama ve itiraz kuralları baştan tanımlanır.
 
-Uygulamaya özgü ayarlar, arayüzler ve entegrasyonlar burada bulunur. Ortak açık kaynak Core bileşenlerini buraya kopyalamak yerine [merkezî Core kataloğundan](../Core/README.tr.md) sürümleri belirlenerek kullanırız.
+## NextVoice ve NextResult ile iş bölümü
 
-## Mevcut çalışma
+| Amaç | Modül |
+| --- | --- |
+| Tek bir bireyden sorun, öneri veya kişisel etki ölçümü | [NextVoice](../NextVoice/README.tr.md) |
+| Bir hedef gruptan eş zamanlı/toplu bilgi ve ortak göstergeler | **NextVote — toplu bilgi modu** |
+| Katılım hakkı olan grup veya kişilerden oy ve karar | **NextVote — karar modu** |
+| Bireysel, toplu ve kurumsal kanıtları insan yaşamındaki sonuçlar açısından değerlendirme | [NextResult](../NextResult/README.tr.md) |
 
-Kişisel NextLife deposunda [mevcut NextVote uygulama klasörü](https://github.com/muratdelen/NextLife/tree/main/apps/NextVote) bulunuyor. Bu bağlantı ileride inceleme ve uyarlama için referanstır; **kaynak kodlar ve yapılandırmalar bu depoya henüz aktarılmadı**. Taşımadan önce bağımlılıklar, lisanslar, gizlilik ve sır niteliğindeki veriler gözden geçirilmelidir.
+NextVote toplu bilgi toplarken müdahale **öncesi ve sonrası** anketler de uygulayabilir. Grup tanımı, seçim yöntemi, cevaplamama oranı, soru seti sürümü, veri toplama zamanı ve yanlılık riskini kaydetmek gerekir. Rastgele olmayan bir örneklemi kendiliğinden bütün toplumu temsil ediyor kabul etmeyiz.
 
-**Durum:** Yalnızca başlangıç dokümantasyonu; uygulama kodunun aktarımı yapılmadı.
+## Hukuk, güvenlik ve insan–yapay zekâ ortaklığı
+
+Anket verileri ve gizli oylar **aynı veri güvenliği kurallarıyla değerlendirilemez**. Yetki ve gizlilik koşullarına göre anonim/gizli/korunan kayıtlar ayrılır. Gizli oy tercihleri tanımlanabilir NextVoice başvuruları ile eşleştirilemez. Küçük grupların yayımlanacak sonuçları da yeniden kimliklendirme bakımından incelenir.
+
+Önerilen olay kaydı: `event_id`, `mode`, soru ve seçenek sürümü, hedef grup, katılım/yetki tanımı, işlem ve cevap dönemi, veri koruma ve hukuki dayanak, sonuç, yöntem, itirazlar, yayım kısıtları ve NextResult bağlantısı.
+
+Yapay zekâ soru anlaşılabilirliği, dil desteği, toplu özetleme ve tutarlılık incelemesini destekleyebilir. **Soruları, kimlerin karar yetkisine sahip olacağını, usulü ve sonuç onayını insanlar ve yetkili kurum belirler.** Yapay zekâ tek başına oy kullanamaz veya bağlayıcı karar alamaz.
+
+## Mimari ve mevcut durum
+
+Uygulamaya özel arayüz ve bileşenler bu alanda geliştirilecektir. Ortak bileşenler [Core](../Core/README.tr.md) üzerinden sürümlenerek kullanılacaktır.
+
+Kişisel NextLife deposunda [NextVote için önceki bir çalışma alanı](https://github.com/muratdelen/NextLife/tree/main/apps/NextVote) bulunmaktadır. **Buraya henüz kod taşınmamıştır; toplu bilgi ve karar modlarının çalıştığı doğrulanmamıştır.** Bağımlılık, gizlilik ve lisans denetimi gereklidir.
+
+[NextResult algoritma tasarımı](../NextResult/EVALUATION_ALGORITHM.tr.md) · [Katılımcı Yönetişim](../NextAgora/discussions/participatory-governance/README.tr.md)
