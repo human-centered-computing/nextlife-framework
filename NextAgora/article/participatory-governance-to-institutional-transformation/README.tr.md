@@ -14,6 +14,20 @@ Birbirini tamamlayan iki katılım kanalı ele alınacak:
 
 Her geri bildirim **üç etki açısından değerlendirilir:** (1) gerekçeli yanıt ve bilgilendirme, (2) gerektiğinde [NextTask](../../../NextTask/README.tr.md) üzerinden kurumsal görev, (3) yapısal dönüşüm gerektiğinde ve yetkili onayıyla [NextProject](../../../NextProject/README.tr.md) üzerinden proje. **Üç değerlendirme yapılması, her başvuruya mutlaka görev ve proje açılması anlamına gelmez.**
 
+## Genişletilmiş araştırma kapsamı — insan merkezli sonuçlar ve anonim yayın
+
+Makale yalnızca katılım ve kurumsal işlem sayısını değil, **geri bildirimden insanın hayatında gerçekleşen değişime kadar olan süreci** inceleyecek.
+
+- **NextVoice (planlanan):** Bireylerin sorun, ihtiyaç, şikâyet, çözüm önerisi, itiraz ve fikirlerini kuruma iletmesi.
+- **NextVote:** Yetkili makamın belirlediği ve hukuken katılım hakkı bulunan **kişi veya grupların** uygun konuda görüşlerinin ya da kararlarının alınması. Katılımcı seçimi, kararın bağlayıcılığı, usul ve oy gizliliği önceden belirlenmeli.
+- **Üç etki değerlendirmesi:** Her geri bildirim için **(1) gerekçeli yanıt/bilgilendirme**, **(2) NextTask görevi ihtiyacı** ve **(3) NextProject kurumsal dönüşüm ihtiyacı** ayrı ayrı incelenecek. Her değerlendirme yapılacak ama **gereksiz görev veya proje açılmayacak**.
+- **NextResult:** Yapılan işlemin insana sağladığı **gerçek fayda, haklara etkisi, erişilebilirlik, adalet, sorun tekrarları ve olası zararları** kanıtlara ve etkilenen kişilerin görüşlerine göre değerlendirecek.
+- **Kamuya açık sonuç:** Yalnızca **hukuka uygun, yeterince anonimleştirilmiş veya güvenli biçimde toplulaştırılmış** sonuçlar, yeniden tanımlama risk incelemesi ve yetkili insan onayından sonra yayımlanacak. Ham başvurular, kimlik eşleştirmeleri ve gizli oylar kamuya açılmayacak. Güvenli yayım mümkün değilse tekil sonuç **yayımlanmayacak**.
+
+**Bilimsel ayrım:** Yanıt vermek, görev kapatmak, projeyi teslim etmek veya oy saymak birer **kurumsal işlem/çıktıdır**. İnsan merkezli başarı ise bu işlemin sorunu gerçekten azaltması, insanların haklarını ve yaşam koşullarını iyileştirmesiyle kanıtlanır. Danışma oylaması tek başına proje başlatma yetkisi vermez.
+
+**Yeni belgeler:** [Araştırma tasarımı ve değerlendirme planı (EN)](research-design.md) · [NextResult anonim sonuç yayımlama politikası (TR)](../../../NextResult/PUBLICATION_POLICY.tr.md). Bunlar henüz uygulanmış yöntem veya doğrulanmış sonuç değil, bilimsel tasarım önerileridir.
+
 ## Planlanan ortak çalışma
 
 - **Murat:** Bilişim, yapay zekâ destekli süreçler ve sistem tasarımı ekseninde araştırma ortağı.
