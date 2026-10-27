@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="88" viewBox="0 0 340 88" role="img" aria-label="NextForm">
+  <rect width="340" height="88" rx="22" fill="#071B33"/>
+  <rect x="26" y="24" width="38" height="38" rx="12" fill="#17D4B2"/>
+  <path d="M36 37h18M36 46h18M36 55h12" stroke="#071B33" stroke-width="4" stroke-linecap="round"/>
+  <text x="82" y="41" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700">NextForm</text>
+  <text x="84" y="64" fill="#9FD8D0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">Form Design &amp; Data Collection</text>
+</svg>

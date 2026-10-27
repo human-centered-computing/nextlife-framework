@@ -1,0 +1,131 @@
+:root {
+  --nextform-navy: #071b33;
+  --nextform-teal: #0f766e;
+  --nextform-accent: #17d4b2;
+  --nextform-surface: #ffffff;
+  --nextform-background: #f2f7fa;
+  --nextform-border: #d8e5eb;
+  --nextform-text: #102235;
+  --nextform-muted: #64748b;
+}
+
+body {
+  background:
+    radial-gradient(circle at 85% 5%, rgba(23, 212, 178, 0.18), transparent 30rem),
+    linear-gradient(160deg, #f8fbfd 0%, var(--nextform-background) 100%) !important;
+  color: var(--nextform-text) !important;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+}
+
+.login-wrap {
+  max-width: 560px !important;
+  padding: 32px 20px !important;
+}
+
+.login-inside,
+.fio-card,
+.side-box,
+.panel-wrap {
+  background: rgba(255, 255, 255, 0.96) !important;
+  border: 1px solid var(--nextform-border) !important;
+  border-radius: 22px !important;
+  box-shadow: 0 24px 70px rgba(7, 27, 51, 0.12) !important;
+}
+
+.login-inside {
+  padding: 48px !important;
+}
+
+.login-wrap a.logo,
+.page a.logo {
+  width: min(100%, 340px) !important;
+}
+
+a.logo img {
+  width: 100% !important;
+  max-height: 88px;
+  object-fit: contain;
+}
+
+h1.portal-title {
+  color: var(--nextform-navy) !important;
+  font-size: 24px !important;
+  font-weight: 750 !important;
+  letter-spacing: -0.025em;
+  margin: 24px 0 32px !important;
+}
+
+header {
+  height: 68px !important;
+  padding: 10px 24px !important;
+  background: linear-gradient(120deg, var(--nextform-navy), var(--nextform-teal)) !important;
+  box-shadow: 0 10px 32px rgba(7, 27, 51, 0.18);
+}
+
+header a.logo {
+  width: 220px !important;
+}
+
+header a,
+header a:visited,
+header button {
+  color: #ffffff !important;
+}
+
+header button.togglecontext {
+  display: none !important;
+}
+
+.button,
+button[type="submit"],
+.btn-primary {
+  border-radius: 12px !important;
+}
+
+.button.primary,
+.button.login,
+button[type="submit"],
+.btn-primary {
+  background: linear-gradient(135deg, var(--nextform-teal), #0b9f91) !important;
+  border-color: var(--nextform-teal) !important;
+  color: #ffffff !important;
+  font-weight: 700 !important;
+  box-shadow: 0 8px 20px rgba(15, 118, 110, 0.2) !important;
+}
+
+input,
+select,
+textarea,
+.form-control {
+  border: 1px solid var(--nextform-border) !important;
+  border-radius: 12px !important;
+  box-shadow: none !important;
+}
+
+input:focus,
+select:focus,
+textarea:focus,
+.form-control:focus {
+  border-color: var(--nextform-teal) !important;
+  box-shadow: 0 0 0 4px rgba(23, 212, 178, 0.16) !important;
+}
+
+a,
+.link {
+  color: var(--nextform-teal) !important;
+}
+
+.login-help-wrap {
+  border-color: var(--nextform-border) !important;
+  color: var(--nextform-muted);
+}
+
+@media (max-width: 600px) {
+  .login-inside {
+    padding: 32px 24px !important;
+  }
+
+  header a.logo {
+    width: 170px !important;
+  }
+}

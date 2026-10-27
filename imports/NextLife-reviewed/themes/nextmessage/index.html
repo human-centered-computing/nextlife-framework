@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NextMessage | NextLife Harran</title>
+  <link rel="stylesheet" href="themes/shared/css/nextlife-brand.css">
+  <link rel="stylesheet" href="themes/nextmessage/css/nextmessage.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#notifications" aria-label="NextMessage ana sayfa">
+        <span class="brand-mark" aria-hidden="true">N</span>
+        <span>
+          <strong>NextMessage</strong>
+          <small>NextLife Harran</small>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Ana menü">
+        <button class="nav-item active" data-view="notifications">
+          <span class="nav-icon">●</span>
+          Bildirim Merkezi
+          <span class="badge">6</span>
+        </button>
+        <button class="nav-item" data-view="announcements">
+          <span class="nav-icon">◆</span>
+          Duyurular
+        </button>
+        <button class="nav-item" data-view="inbox">
+          <span class="nav-icon">■</span>
+          Mesaj Kutusu
+          <span class="badge muted">3</span>
+        </button>
+        <button class="nav-item" data-view="preferences">
+          <span class="nav-icon">◐</span>
+          Tercihler
+        </button>
+        <button class="nav-item" data-view="templates">
+          <span class="nav-icon">▤</span>
+          Şablonlar
+        </button>
+        <button class="nav-item" data-view="delivery">
+          <span class="nav-icon">✓</span>
+          Teslimat Durumu
+        </button>
+      </nav>
+
+      <div class="sidebar-card">
+        <span class="status-dot warning" id="systemStatusDot"></span>
+        <div>
+          <strong id="systemStatusText">Servisler kontrol ediliyor</strong>
+          <small id="systemStatusDetail">Canlı bağlantı bekleniyor</small>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="icon-button menu-button" id="menuButton" aria-label="Menüyü aç">☰</button>
+        <div class="search">
+          <span aria-hidden="true">⌕</span>
+          <input id="globalSearch" type="search" placeholder="Bildirim, mesaj veya duyuru ara">
+        </div>
+        <div class="top-actions">
+          <button class="icon-button" aria-label="Yardım">?</button>
+          <button class="profile-button">
+            <span class="avatar">MD</span>
+            <span class="profile-copy">
+              <strong>Murat Delen</strong>
+              <small>Yönetici</small>
+            </span>
+          </button>
+        </div>
+      </header>
+
+      <section class="view active" id="notifications">
+        <div class="page-heading">
+          <div>
+            <span class="eyebrow">Merkezi iletişim</span>
+            <h1>Bildirim Merkezi</h1>
+            <p>Tüm NextLife uygulamalarından gelen gelişmeleri tek yerde takip edin.</p>
+          </div>
+          <button class="primary-button" id="markAllRead">Tümünü okundu işaretle</button>
+        </div>
+
+        <div class="runtime-banner checking" id="runtimeBanner">
+          <span class="status-dot warning" id="runtimeStatusDot"></span>
+          <div>
+            <strong id="runtimeStatusTitle">NextMessage servisleri kontrol ediliyor</strong>
+            <small id="runtimeStatusCopy">PostgreSQL, RabbitMQ ve Mailpit bağlantıları doğrulanıyor.</small>
+          </div>
+          <time id="runtimeCheckedAt">Bağlantı kuruluyor</time>
+        </div>
+
+        <div class="metric-grid">
+          <article class="metric-card teal">
+            <span>Aktif servis</span>
+            <strong id="activeServiceCount">- / 3</strong>
+            <small>Canlı Docker kontrolü</small>
+          </article>
+          <article class="metric-card blue">
+            <span>Test e-postası</span>
+            <strong id="mailpitMessageCount">-</strong>
+            <small id="mailpitMessageDetail">Mailpit bekleniyor</small>
+          </article>
+          <article class="metric-card amber">
+            <span>Kuyruktaki mesaj</span>
+            <strong id="rabbitMessageCount">-</strong>
+            <small id="rabbitMessageDetail">RabbitMQ bekleniyor</small>
+          </article>
+          <article class="metric-card green">
+            <span>Veritabanı</span>
+            <strong id="databaseStatus">-</strong>
+            <small>PostgreSQL bağlantısı</small>
+          </article>
+        </div>
+
+        <div class="content-grid">
+          <section class="panel">
+            <div class="panel-heading">
+              <div>
+                <h2>Son bildirimler</h2>
+                <p>Öncelik ve zamana göre sıralandı</p>
+              </div>
+              <select id="notificationFilter" aria-label="Bildirimleri filtrele">
+                <option value="all">Tüm uygulamalar</option>
+                <option value="approval">NextApproval</option>
+                <option value="task">NextTask</option>
+                <option value="docs">NextDocs</option>
+              </select>
+            </div>
+            <div class="notification-list" id="notificationList">
+              <article class="notification unread" data-source="approval">
+                <span class="app-icon approval">A</span>
+                <div class="item-copy">
+                  <div class="item-title"><strong>Satın alma talebi onayınızı bekliyor</strong><time>5 dk</time></div>
+                  <p>2026-184 numaralı talep için son onay adımındasınız.</p>
+                  <span class="source">NextApproval</span>
+                </div>
+              </article>
+              <article class="notification unread" data-source="task">
+                <span class="app-icon task">T</span>
+                <div class="item-copy">
+                  <div class="item-title"><strong>Yeni görev atandı</strong><time>18 dk</time></div>
+                  <p>Öğrenci bilgi sistemi entegrasyon kontrolü size atandı.</p>
+                  <span class="source">NextTask</span>
+                </div>
+              </article>
+              <article class="notification" data-source="docs">
+                <span class="app-icon docs">D</span>
+                <div class="item-copy">
+                  <div class="item-title"><strong>Belge sizinle paylaşıldı</strong><time>1 sa</time></div>
+                  <p>2026 Stratejik Plan Taslağı görüntülemeniz için paylaşıldı.</p>
+                  <span class="source">NextDocs</span>
+                </div>
+              </article>
+              <article class="notification" data-source="approval">
+                <span class="app-icon vote">V</span>
+                <div class="item-copy">
+                  <div class="item-title"><strong>Senato oylaması tamamlandı</strong><time>3 sa</time></div>
+                  <p>Akademik takvim önerisi oy çokluğuyla kabul edildi.</p>
+                  <span class="source">NextVote</span>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <aside class="panel compact">
+            <div class="panel-heading">
+              <div>
+                <h2>Kanal durumu</h2>
+                <p>Provider sağlık özeti</p>
+              </div>
+            </div>
+            <div class="channel-row"><span><i class="status-dot warning" id="databaseDot"></i>In-app / DB</span><strong id="databaseProviderStatus">Kontrol</strong></div>
+            <div class="channel-row"><span><i class="status-dot warning" id="mailpitDot"></i>E-posta</span><a href="http://localhost:8025" target="_blank" rel="noreferrer" id="mailpitProviderStatus">Mailpit</a></div>
+            <div class="channel-row"><span><i class="status-dot warning" id="rabbitDot"></i>Mesaj kuyruğu</span><a href="http://localhost:15672" target="_blank" rel="noreferrer" id="rabbitProviderStatus">RabbitMQ</a></div>
+            <div class="channel-row"><span><i class="status-dot warning"></i>SMS</span><strong>Planlandı</strong></div>
+            <div class="channel-row"><span><i class="status-dot warning"></i>Push</span><strong>Planlandı</strong></div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="view" id="announcements">
+        <div class="page-heading">
+          <div><span class="eyebrow">Kurumsal iletişim</span><h1>Duyuru Merkezi</h1><p>Rol, grup ve uygulama bazlı duyuruları yönetin.</p></div>
+          <button class="primary-button">Yeni duyuru</button>
+        </div>
+        <div class="card-grid">
+          <article class="announcement featured"><span class="pill">Yayında</span><h2>2026 Yaz dönemi çalışma takvimi</h2><p>Tüm idari personel için güncellenen çalışma takvimi yayınlandı.</p><footer><span>Tüm personel</span><time>10 Haziran 2026</time></footer></article>
+          <article class="announcement"><span class="pill scheduled">Planlandı</span><h2>Bilgi güvenliği eğitimi</h2><p>Zorunlu çevrim içi eğitimin kayıtları önümüzdeki hafta açılacak.</p><footer><span>Akademik ve idari personel</span><time>15 Haziran 2026</time></footer></article>
+          <article class="announcement"><span class="pill draft">Taslak</span><h2>Yeni NextLife modülleri</h2><p>NextMessage ve NextView tanıtımı için duyuru taslağı.</p><footer><span>Henüz hedef seçilmedi</span><time>Son düzenleme bugün</time></footer></article>
+        </div>
+      </section>
+
+      <section class="view" id="inbox">
+        <div class="page-heading">
+          <div><span class="eyebrow">Güvenli mesajlaşma</span><h1>Mesaj Kutusu</h1><p>Kurum içi sistem mesajlarını ve konuşmaları takip edin.</p></div>
+          <button class="primary-button">Yeni mesaj</button>
+        </div>
+        <div class="inbox-layout">
+          <div class="conversation-list">
+            <button class="conversation active"><span class="avatar blue">AY</span><span><strong>Ayşe Yılmaz</strong><small>Form onay süreci hakkında...</small></span><time>09:42</time></button>
+            <button class="conversation"><span class="avatar green">BT</span><span><strong>Bilgi Teknolojileri</strong><small>Bakım çalışması tamamlandı.</small></span><time>Dün</time></button>
+            <button class="conversation"><span class="avatar amber">NK</span><span><strong>NextLife Koordinasyon</strong><small>Yeni modül toplantısı</small></span><time>Pzt</time></button>
+          </div>
+          <div class="chat-panel">
+            <div class="chat-heading"><span class="avatar blue">AY</span><div><strong>Ayşe Yılmaz</strong><small>Çevrim içi</small></div></div>
+            <div class="messages">
+              <p class="message incoming">Merhaba, form onay sürecindeki son adımı kontrol edebilir misiniz?</p>
+              <p class="message outgoing">Elbette. NextApproval kaydını inceleyip size dönüş yapacağım.</p>
+              <p class="message incoming">Teşekkürler, kayıt numarası 2026-184.</p>
+            </div>
+            <form class="composer"><input aria-label="Mesaj" placeholder="Mesajınızı yazın"><button class="primary-button" type="submit">Gönder</button></form>
+          </div>
+        </div>
+      </section>
+
+      <section class="view" id="preferences">
+        <div class="page-heading"><div><span class="eyebrow">Kişisel ayarlar</span><h1>Bildirim Tercihleri</h1><p>Hangi olayın hangi kanaldan ulaşacağını belirleyin.</p></div><button class="primary-button">Değişiklikleri kaydet</button></div>
+        <section class="panel preferences-panel">
+          <div class="preference-head"><strong>Bildirim türü</strong><span>In-app</span><span>E-posta</span><span>SMS</span><span>Push</span></div>
+          <div class="preference-row"><strong>Görev ve atamalar<small>Yeni görev, son tarih ve durum değişiklikleri</small></strong><input type="checkbox" checked><input type="checkbox" checked><input type="checkbox"><input type="checkbox" checked></div>
+          <div class="preference-row"><strong>Onay süreçleri<small>Onay talepleri ve sonuç bildirimleri</small></strong><input type="checkbox" checked><input type="checkbox" checked><input type="checkbox" checked><input type="checkbox" checked></div>
+          <div class="preference-row"><strong>Belge paylaşımları<small>Yeni belge ve erişim güncellemeleri</small></strong><input type="checkbox" checked><input type="checkbox"><input type="checkbox"><input type="checkbox"></div>
+          <div class="preference-row"><strong>Kurumsal duyurular<small>Genel ve hedefli kurum duyuruları</small></strong><input type="checkbox" checked><input type="checkbox" checked><input type="checkbox"><input type="checkbox" checked></div>
+        </section>
+      </section>
+
+      <section class="view" id="templates">
+        <div class="page-heading"><div><span class="eyebrow">Yönetim</span><h1>Bildirim Şablonları</h1><p>Tüm kanallar için yeniden kullanılabilir mesaj içerikleri.</p></div><button class="primary-button">Yeni şablon</button></div>
+        <section class="panel table-panel">
+          <table>
+            <thead><tr><th>Şablon</th><th>Olay</th><th>Kanallar</th><th>Dil</th><th>Durum</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Görev atandı</strong><small>NextTask</small></td><td><code>TASK_ASSIGNED</code></td><td>In-app, E-posta</td><td>TR / EN</td><td><span class="pill">Aktif</span></td></tr>
+              <tr><td><strong>Onay talebi</strong><small>NextApproval</small></td><td><code>APPROVAL_REQUESTED</code></td><td>Tüm kanallar</td><td>TR</td><td><span class="pill">Aktif</span></td></tr>
+              <tr><td><strong>Belge paylaşıldı</strong><small>NextDocs</small></td><td><code>DOCUMENT_SHARED</code></td><td>In-app</td><td>TR / EN</td><td><span class="pill draft">Taslak</span></td></tr>
+            </tbody>
+          </table>
+        </section>
+      </section>
+
+      <section class="view" id="delivery">
+        <div class="page-heading"><div><span class="eyebrow">Operasyon</span><h1>Teslimat Durumu</h1><p>Kanal performansını ve başarısız gönderimleri izleyin.</p></div><button class="secondary-button">Raporu dışa aktar</button></div>
+        <div class="metric-grid">
+          <article class="metric-card green"><span>Başarılı</span><strong>12.482</strong><small>%98,7 başarı</small></article>
+          <article class="metric-card amber"><span>Bekliyor</span><strong>43</strong><small>Kuyrukta</small></article>
+          <article class="metric-card teal"><span>Yeniden deneniyor</span><strong>19</strong><small>Otomatik retry</small></article>
+          <article class="metric-card red"><span>Başarısız</span><strong>27</strong><small>İnceleme gerekli</small></article>
+        </div>
+        <section class="panel table-panel">
+          <table>
+            <thead><tr><th>Zaman</th><th>Olay</th><th>Hedef</th><th>Kanal</th><th>Provider</th><th>Durum</th></tr></thead>
+            <tbody>
+              <tr><td>10:14:28</td><td><code>TASK_ASSIGNED</code></td><td>muratdelen</td><td>In-app</td><td>NextMessage</td><td><span class="pill">Teslim edildi</span></td></tr>
+              <tr><td>10:13:05</td><td><code>APPROVAL_REQUESTED</code></td><td>approvers</td><td>E-posta</td><td>SMTP</td><td><span class="pill">Teslim edildi</span></td></tr>
+              <tr><td>10:08:41</td><td><code>VOTE_STARTED</code></td><td>students</td><td>Push</td><td>PushProvider</td><td><span class="pill scheduled">Bekliyor</span></td></tr>
+              <tr><td>09:58:16</td><td><code>DOCUMENT_SHARED</code></td><td>external-user</td><td>SMS</td><td>SmsProvider</td><td><span class="pill error">Başarısız</span></td></tr>
+            </tbody>
+          </table>
+        </section>
+      </section>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status">İşlem tamamlandı</div>
+  <script src="themes/nextmessage/js/nextmessage.js"></script>
+</body>
+</html>
