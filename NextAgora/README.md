@@ -22,12 +22,12 @@ A story can reveal overlooked assumptions, conflicts, unintended consequences, o
 
 ## The learning loop
 
-1. **Propose** — document an idea, motivation, anticipated benefits, and open questions in [ideas](ideas/README.md).
-2. **Discuss** — capture arguments, counterarguments, evidence, stakeholders, human rights, and ethics in [discussions](discussions/README.md).
-3. **Imagine and explore** — where appropriate, transform the question into an HCU story or scenario. Link the specific story or narrative node and describe assumptions.
-4. **Reflect** — record what the scenario suggests, including overlooked risks, alternative perspectives, and new questions, in [scenario-reviews](scenario-reviews/README.md).
-5. **Return to NextAgora** — revise the original proposal; invite criticism and document changed positions. Repeat the loop when useful.
-6. **Develop outputs** — prepare a scholarly article in [article](article/README.md), a technical or organizational implementation plan in [projects](projects/README.md), or both. Experimental validation and peer review remain separate responsibilities.
+1. **Discuss** — begin with a human need or question in [discussions](discussions/README.md). Record arguments, counterarguments, evidence, uncertainty, and contributions in the relevant topic directory.
+2. **Distill an idea** — when the discussion yields a sufficiently reasoned proposal, register its problem, intended approach, assumptions and unresolved issues in [ideas](ideas/README.md), linking to the originating discussion.
+3. **Imagine and explore** — where helpful, use a Human-Centered Universe story or scenario as a thought experiment, not as empirical proof.
+4. **Reflect and refine** — record observations in [scenario-reviews](scenario-reviews/README.md) and bring them back to the originating discussion and idea.
+5. **Develop outputs** — work on scientific manuscripts under [article](article/README.md) and/or technical or organizational implementations under [projects](projects/README.md). Keep links to the source discussion and idea.
+6. **Revisit findings** — refine claims and proposals with evidence, criticism and real-world evaluation; GitHub Discussions may be used for wider participation after a topic has matured and access is reviewed.
 
 **The process is iterative, not a one-way pipeline.** Ideas may be revised, rejected, deferred, turned into multiple stories, or developed into multiple independent outputs.
 
@@ -35,6 +35,7 @@ A story can reveal overlooked assumptions, conflicts, unintended consequences, o
 
 - [Ideas](ideas/README.md) — proposals and evolving hypotheses.
 - [Discussions](discussions/README.md) — reasoned dialogue, evidence, and decision history.
+- [Effort and Contribution](discussions/effort-and-contribution/README.md) — first discussion topic; visibility, verification, approval, record integrity and governance.
 - [Scenario reviews](scenario-reviews/README.md) — documented observations from HCU and other thought experiments.
 - [Article](article/README.md) — canonical workspace for writing and reviewing scientific articles, with one directory per manuscript.
 - [Projects](projects/README.md) — project briefs, prototypes, implementation planning, and evaluation.
