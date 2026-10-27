@@ -18,19 +18,22 @@
 ## Where NextResult fits in NextLife
 
 ```text
-Participation / feedback (planned NextVoice, NextVote and other sources)
-  ├─ Response and explanation
-  ├─ NextTask — operational actions
-  └─ NextProject — structural transformation projects
-                  ↓
-NextResult — human-centered assessment of actual outcomes
-  ├─ Baseline and intended change
-  ├─ Evidence and affected people's experiences
-  ├─ Rights, accessibility, equity and unintended-harm checks
-  ├─ Reasoned assessment with uncertainty and review
-  └─ Corrective recommendation and follow-up
-                  ↓
-Findings return to the original feedback, vote, task or project
+NextVoice: individual feedback + individual human-centered measurements
+  └─ For actual feedback: three separate institutional assessments
+       1. Response/information
+       2. NextTask operational remedy, if needed
+       3. NextProject transformation, if warranted and approved
+
+NextVote (separate): group surveys / information + authorized votes
+NextTask / NextProject: implementation evidence
+                       ↓
+NextResult: privacy-appropriate evidence synthesis
+  individual experiences + group measures + institutional facts
+  AI-assisted analysis → human validation of impacts, rights and harms
+  approved algorithm version → uncertainty and follow-up
+                       ↓
+Protected case assessment → legal/privacy review → safe public summary
+                       ↘ findings returned to affected people/institutions
 ```
 
 **NextResult is a cross-cutting evaluation function, not a fourth mandatory action created for every feedback.** All feedback may be eligible for outcome review, but the appropriate level, timing and type of assessment depend on materiality, risk and availability of evidence. In the existing feedback model, all three impact tracks — response, task and transformation project — continue to be assessed. NextResult evaluates the **results** of those tracks rather than creating a competing workflow.
