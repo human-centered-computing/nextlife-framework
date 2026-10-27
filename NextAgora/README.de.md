@@ -39,6 +39,14 @@ Aus Geschichten können übersehene Voraussetzungen, Konflikte und neue Fragen h
 - [Wissenschaftliche Arbeiten](papers/README.md)
 - [Projekte](projects/README.md)
 
+## Standard für Ordner- und Projektdokumentation
+
+**Jeder neue Ordner unter NextAgora** muss eine eigene `README.md` enthalten. Sie beschreibt **Zweck**, Inhalte, Nutzung und Verantwortliche des Ordners. Jeder neue Ordner wird in der README seines übergeordneten Verzeichnisses verlinkt. Englisch ist die maßgebliche Dokumentationssprache; nach Möglichkeit werden `README.tr.md` und `README.de.md` als Übersetzungen ergänzt. Undokumentierte oder leere Ordner werden nicht angelegt.
+
+**Jedes Projekt** erhält einen eigenen Ordner unter [projects](projects/README.de.md) mit einem kurzen, eindeutigen Namen in Kleinbuchstaben und `kebab-case` (z. B. `projects/citizen-feedback/`). Eine `README.md` auf Basis der [Projektvorlage](projects/PROJECT_TEMPLATE.de.md) erläutert Ziel, Umfang, Verantwortliche, Status, verknüpfte Ideen, Diskussionen, Forschung und Szenarien sowie Beiträge. Neue Projekte werden im [Projektverzeichnis](projects/README.de.md) eingetragen. Ideen und Diskussionen bleiben in ihren jeweiligen Arbeitsbereichen und werden verlinkt statt dupliziert.
+
+Ordner, README-Dateien und Verzeichniseinträge werden derzeit manuell in GitHub angelegt und gepflegt; eine automatische Synchronisierung ist nicht implementiert.
+
 ## Grundsätze
 
 - Jede wichtige Idee erhält eine stabile Kennung und Links zu Diskussionen, Geschichten, Artikeln und Projekten.
