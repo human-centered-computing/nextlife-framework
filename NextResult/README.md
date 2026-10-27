@@ -1,0 +1,81 @@
+# NextResult — Human-Centered Results and Impact Verification
+
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+
+**Purpose:** NextResult is the proposed NextLife application module for evaluating, verifying, documenting and communicating the **real human outcomes** of institutional decisions, feedback responses, tasks, projects and participatory votes. It asks not merely "Was the action completed?" but **"What changed for the people affected, whose rights were protected, who benefited, and who may have been harmed?"**
+
+**Status:** Architecture and documentation only. No functioning NextResult service, database, API, scoring engine, assessment pipeline or integration is deployed in this repository.
+
+## Distinguish activities, outputs and human outcomes
+
+- **Activity:** The organization answered a submission, held a vote, assigned a task or started a project.
+- **Output:** A reply was delivered, a maintenance task was completed, a policy issued or infrastructure installed.
+- **Outcome:** The original problem demonstrably improved for affected people, services became more accessible, burdens fell, rights were respected, or a durable change occurred.
+- **Possible adverse impact:** A group was excluded, personal data exposed, unfair burdens shifted or new harm introduced.
+
+**Counts of replies, tasks, votes and completed projects are not human-impact evidence by themselves.** Record uncertainty; avoid invented baseline values, satisfaction scores or unsupported causal conclusions.
+
+## Where NextResult fits in NextLife
+
+```text
+Participation / feedback (planned NextVoice, NextVote and other sources)
+  ├─ Response and explanation
+  ├─ NextTask — operational actions
+  └─ NextProject — structural transformation projects
+                  ↓
+NextResult — human-centered assessment of actual outcomes
+  ├─ Baseline and intended change
+  ├─ Evidence and affected people's experiences
+  ├─ Rights, accessibility, equity and unintended-harm checks
+  ├─ Reasoned assessment with uncertainty and review
+  └─ Corrective recommendation and follow-up
+                  ↓
+Findings return to the original feedback, vote, task or project
+```
+
+**NextResult is a cross-cutting evaluation function, not a fourth mandatory action created for every feedback.** All feedback may be eligible for outcome review, but the appropriate level, timing and type of assessment depend on materiality, risk and availability of evidence. In the existing feedback model, all three impact tracks — response, task and transformation project — continue to be assessed. NextResult evaluates the **results** of those tracks rather than creating a competing workflow.
+
+## Proposed assessment lifecycle
+
+1. **Link the source:** Record the original feedback, consultation, vote, task or project and the legally responsible institution.
+2. **Define human outcomes:** Identify affected people, explicit needs, expected improvements, potential harms and rights safeguards.
+3. **Record a baseline:** Establish conditions *before* intervention, using lawful, traceable evidence; note any missing baseline.
+4. **Collect evidence:** Obtain authorized administrative measurements and appropriately consented, accessible feedback from affected people. Disaggregate carefully where lawful and necessary to detect unequal effects.
+5. **Evaluate:** Compare findings with the baseline and objectives; examine alternatives, uncertainty, recurrence, equity, accessibility and possible harms. Human reviewers retain responsibility.
+6. **Decide and follow up:** Record an accountable conclusion and whether to **continue, correct, redesign, pause or stop** the measure. Return the result to source records and schedule reassessment.
+
+**Rights are safeguards, not points to average away.** A high overall benefit score cannot justify serious rights violations or disproportionate harm. Do not assign AI the final authority to validate people's experiences, rule on rights or bind public institutions.
+
+## Proposed result record
+
+- `result_id`, `source_type`, `source_id`, related feedback/task/project/vote identifiers;
+- `institution_id`, designated accountable owner, affected-group scope, legal basis/access level;
+- expected human outcomes, baseline references, indicator definitions and observation periods;
+- evidence provenance, measurement methods, qualitative testimony, uncertainty and limitations;
+- rights/accessibility/equity checks, incidents and dissenting or appeal records;
+- human reviewer decision, reasoned findings, corrective actions, due date and follow-up status;
+- privacy, retention, audit history and approved reporting audience.
+
+Use statuses such as **not assessed**, **assessment planned**, **in progress**, **insufficient evidence**, **improvement supported**, **mixed outcomes**, **harm supported**, and **reassessment required**. No status may be set to “improvement supported” without adequate reviewed evidence.
+
+## Responsibilities and proposed integrations
+
+| Module | Responsibility |
+| --- | --- |
+| Planned **NextVoice** | Collect and follow individual feedback; show authorized results back to its source |
+| [NextVote](../NextVote/README.md) | Consultations/authorized voting; assess representativeness and consequences without exposing secret ballots |
+| [NextTask](../NextTask/README.md) | Carry out operational tasks; link completion evidence but do not self-certify human benefit |
+| [NextProject](../NextProject/README.md) | Manage transformation delivery, milestones and project decisions; request independent or proportionate outcome review |
+| **NextResult** | Organize evidence and human-centered assessment across all these workflows |
+| [NextReport](../NextReport/README.md) / [NextLog](../NextLog/README.md) | Proposed reporting and auditable change histories; no implementation claimed |
+| [NextApproval](../NextApproval/README.md) | Proposed authorized sign-off and documented disputes; no integration claimed |
+
+## Scientific basis and documentation
+
+The research definition, open objections, evidence requirements and case templates remain in [NextAgora — Human-Centered Impact Assessment](../NextAgora/discussions/human-centered-impact-assessment/README.md), including its [assessment template](../NextAgora/discussions/human-centered-impact-assessment/ASSESSMENT_TEMPLATE.md). The planned [Murat–İbrahim participatory-governance article](../NextAgora/article/participatory-governance-to-institutional-transformation/README.md) may use NextResult as a **proposed architectural component**, not as a validated or deployed system. Research discussions stay in NextAgora; implementation design belongs here.
+
+Each future subfolder needs a descriptive README linked from this file. Preserve affected people's participation, accessibility, consent, confidentiality, legal limits, auditability and contestability. Distinguish human reviewers and contributors from AI assistance.
+
+**Next step:** Co-design an outcome and evidence schema with institutional stakeholders and rights specialists; define a lawful evaluation protocol and only then prototype limited integration with task/project workflows.
+
+[NextLife overview](../README.md) · [NextAgora impact discussion](../NextAgora/discussions/human-centered-impact-assessment/README.md)
