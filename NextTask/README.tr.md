@@ -6,6 +6,12 @@
 
 NextTask, NextLife platformunda görev atama, durum takibi, son tarihler ve ekip koordinasyonu. alanı için planlanan uygulama çalışma alanıdır.
 
+## Geri bildirim bağlantısı ve sorumluluk ayrımı
+
+Her geri bildirim **(1) yanıt/bilgilendirme**, **(2) kurum içi görev** ve **(3) kalıcı dönüşüm projesi** olarak üç etki bakımından değerlendirilir. NextTask, bunların **yalnızca görev boyutunu** yönetir. Görev gerektiğinde ilk geri bildirim kaydına, sorumlu birime, termin tarihine ve sonuç kanıtlarına bağlantılı olarak açılır. Görev gerekmiyorsa sahte bir görev üretmek yerine geri bildirim kaydına gerekçesi yazılır.
+
+Aynı sorun için hem kısa vadeli NextTask görevi hem de yapısal çözüm sağlayacak [NextProject](../NextProject/README.tr.md) projesi bulunabilir. NextProject uygulama işlerini buradaki alt görevlere bağlayabilir. Görevin tamamlanması geri bildirimin kalıcı çözüme kavuştuğunun otomatik kanıtı değildir. Entegrasyonlar henüz bu depoda geliştirilmemiştir.
+
 ## Mimari
 
 Uygulamaya özgü ayarlar, arayüzler ve entegrasyonlar burada bulunur. Ortak açık kaynak Core bileşenlerini buraya kopyalamak yerine [merkezî Core kataloğundan](../Core/README.tr.md) sürümleri belirlenerek kullanırız.
