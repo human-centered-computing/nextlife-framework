@@ -20,7 +20,7 @@ Dies ist der **zentrale Arbeitsbereich für wissenschaftliche Artikel in NextAgo
 - Alle laufenden Artikel werden im **Artikelverzeichnis** mit einem Link und einem kurzen Zweck eingetragen.
 - Diskussionsverläufe bleiben am Ursprungsort und werden referenziert.
 - Tatsächliche menschliche Beiträge und KI-Unterstützung dokumentieren. [NextContribution](../../NextContribution/README.md) sowie Richtlinien zu Autorenschaft, Datenschutz und Forschungsethik beachten. Beitragsanerkennung ist nicht identisch mit wissenschaftlicher Autorenschaft.
-- Der bisherige [papers](../papers/README.de.md)-Ordner bleibt aus Kompatibilitätsgründen bestehen; **neue Manuskripte werden hier entwickelt**.
+- **Dies ist der einzige zentrale Bereich für wissenschaftliche Manuskripte in NextAgora.** Jeder Artikel erhält hier einen eigenen dokumentierten Unterordner.
 
 ## Artikelverzeichnis
 
