@@ -6,8 +6,8 @@ authors:
   - family-names: Delen
     given-names: Murat
     affiliation: "Human-Centered Computing"
-repository-code: "https://github.com/human-centered-computing/nextlife"
-url: "https://github.com/human-centered-computing/nextlife"
+repository-code: "https://github.com/human-centered-computing/nextlife-framework"
+url: "https://github.com/human-centered-computing/nextlife-framework"
 license: "AGPL-3.0"
 abstract: >-
   NextLife is a human-centered digital software platform initiative
