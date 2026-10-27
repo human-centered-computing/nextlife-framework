@@ -22,6 +22,12 @@ Bu klasör, NextAgora'da konu bazlı yürütülen tartışma ve araştırmaları
 - İnsan emeğini, yapay zekâ desteğini ve gerçek katkıları kayıt altına al. [NextContribution](../../NextContribution/README.tr.md) ilkelerini ve akademik yazarlık, gizlilik, telif ve etik kurallarını uygula. Katkı tanınması akademik yazarlıkla aynı şey değildir.
 - **NextAgora'da bilimsel makalelerin geliştirileceği tek ana klasör burasıdır.** Her makale burada ayrı ve açıklamalı bir alt klasörde hazırlanır.
 
+## İnsan merkezli sonuçları bilimsel değerlendirme
+
+NextLife ile ilgili araştırmalar, yalnızca kurumun kaç yanıt verdiğini, kaç görevi tamamladığını, kaç oy kullandırdığını veya kaç proje teslim ettiğini değil, **insanların yaşamında gerçekten neyin değiştiğini** incelemelidir. Uygun çalışmalarda başlangıç durumu, haklar ve kapsayıcılık, kısa/uzun vadeli yarar, eşitsizlik ve zarar, nedensellik belirsizliği ve sonuçların yayımlanabilirliği ele alınır. Kavramsal makalelerde bunlar **önerilen araştırma ölçütleridir**, yapılmış saha değerlendirmesi olarak sunulamaz.
+
+[Murat ve İbrahim'in Katılımcı Yönetişim makalesi](participatory-governance-to-institutional-transformation/README.tr.md), NextVoice ile bildirim, NextVote ile yetkili kişi/gruplardan karar alma, geri bildirimin üç etki değerlendirmesi ve **[NextResult](../../NextResult/README.tr.md) ile gerçek insan sonuçlarının doğrulanıp gerektiğinde anonim/toplulaştırılmış biçimde yayımlanması** modelini kapsayacak şekilde genişletildi. Ayrıntılı [araştırma tasarımı](participatory-governance-to-institutional-transformation/research-design.md) hazırdır. **Ham kişisel veri ve gizli oylar yayımlanmaz; anonim yayın öncesi hukuk ve yeniden kimliklendirme riski denetimi zorunludur.**
+
 ## Makale dizini
 
 - [Bilişim ve İnsan Merkezli Dönüşüm: Katılımcı Yönetişimden Kurumsal Dönüşüme](participatory-governance-to-institutional-transformation/README.tr.md) — Murat ve İbrahim'in birlikte geliştireceği makalenin ilk araştırma planı ve taslak iskeleti. [EN](participatory-governance-to-institutional-transformation/README.md) · [DE](participatory-governance-to-institutional-transformation/README.de.md)
