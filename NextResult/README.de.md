@@ -59,6 +59,14 @@ Aufgabe oder das Projekt
 
 Mögliche Zustände sind **nicht geprüft**, **Prüfung geplant**, **in Prüfung**, **unzureichende Belege**, **Verbesserung gestützt**, **gemischte Ergebnisse**, **Schaden gestützt** und **erneute Prüfung erforderlich**.
 
+## Öffentliche, anonymisierte menschliche Ergebnisse
+
+NextResult soll **zwei technisch getrennte Datenbereiche** verwalten: (1) vertrauliche Fallbewertungen, personenbezogene Daten und Belege mit beschränktem Zugang; (2) rechtmäßig freigegebene **hinreichend anonymisierte oder sicher aggregierte Berichte**. Öffentliche Kennungen dürfen weder auf interne Feedback-/Projektkennungen noch auf Personen oder geheime Einzelstimmen schließen lassen.
+
+**Freigabeprozess:** Rechtlicher Zweck und Zuständigkeit → Datenminimierung → Re-Identifizierungs- und Verknüpfungsrisiko prüfen (auch kleine Gruppen und verschiedene Berichtsversionen) → Aggregation/Verallgemeinerung/Unterdrückung → fachliche und menschenrechtliche Prüfung → **verantwortliche menschliche Freigabe** → versionierte Veröffentlichung und Einspruch/Korrektur. Wenn hinreichende Anonymität nicht erreicht werden kann, **keinen Einzelfall öffentlich machen**. Die Entfernung von Namen oder Hashes allein genügt nicht.
+
+**Regeln:** [PUBLICATION_POLICY.de.md](PUBLICATION_POLICY.de.md) · [EN](PUBLICATION_POLICY.md) · [TR](PUBLICATION_POLICY.tr.md). Eine tatsächliche Veröffentlichungsfunktion existiert noch nicht.
+
 ## Zuständigkeiten und mögliche Integrationen
 
 | Modul | Aufgabe |
