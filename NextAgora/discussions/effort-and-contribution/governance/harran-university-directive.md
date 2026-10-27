@@ -238,3 +238,63 @@ MADDE 17 – (1) Veri işleme, bilgi güvenliği ve yapay zekâ kullanımı ilgi
 ## Yerel pilot, ulusal aktarım ve Bakanlık Modeli
 
 MADDE 18 – (1) Yerelden ulusala çalışma zinciri; sorun doğrulama, araştırma, prototip, sınırlı pilot, ölçülebilir insan etkisi, başarı/başarısızlık kaydı, yeniden kullanılabilir çözüm ve ulusal aktarım dosyası esasına dayanır.
+
+\(2\) Üniversite araştırma, yöntem, tasarım, prototip, bilimsel doğrulama ve etki ölçümü işlevlerini; mahallî idareler ve ilgili kurumlar kendi yetkileri içindeki saha uygulaması ve hizmet işletimini yürütür.
+
+\(3\) Doğrulanmış başarılı çözümlerin başka kurumlarda ve ülke genelinde yeniden kullanılmasına katkı sağlanır. Yaygınlaştırma, geçmiş katkı kayıtlarını ve hak statüsünü ortadan kaldırmaz; yeni katkılar mevcut zincire eklenir.
+
+\(4\) Koordinatörlük, yerel ve sektörel kanıtlardan Türkiye ölçeğinde insan merkezli dönüşüm modeli ve Bakanlık Modeli geliştirebilir. Bakanlık Modeli bir araştırma ve politika çıktısıdır; kurulması ve kamu gücü kullanması ilgili yetkili hukuki düzenlemeye bağlıdır.
+
+\(5\) Yeni bir merkezi yapı önerilmeden önce mevcut kurumların güçlendirilmesi, kurumlar arası ağ veya daha hafif yönetişim seçenekleri; görev çakışması, maliyet, hesap verebilirlik ve kamu yararı açısından karşılaştırılır.
+
+## Dijital altyapı, proje ağları ve açık iş birliği
+
+MADDE 19 – (1) Koordinatörlükte kullanılan dijital altyapı; kimlik ve erişim yönetimi, proje ve katkı kayıtları, veri, süreç, iletişim, karar desteği, yazılım geliştirme ve kurumsal öğrenme işlevlerini güvenli, birlikte çalışabilir, izlenebilir ve mümkün olduğu ölçüde açık standartlara dayalı biçimde destekler.
+
+\(2\) Kimlik doğrulama ile rol, veri ve işlem yetkileri birbirinden ayrıştırılır; kullanıcıya yalnızca görev ve yetkisi kapsamındaki uygulama, veri ve işlemler açılır. Yetkilendirme yalnızca arayüz görünürlüğüne değil, sunucu tarafı erişim kontrollerine dayanır.
+
+\(3\) Yapay zekâ hizmetleri yalnızca yetkili veri bağlamında çalışır; kendi başına yeni erişim, görev, mali hak veya idari yetki yaratmaz. İnsan denetimi ve sorumluluğu korunur.
+
+\(4\) Dijital oylama, seçim, onay, geri bildirim veya benzeri yönetişim araçları ancak ilgili mevzuat, yetkili organ kararı ve tanımlı katılım/yetki kuralları çerçevesinde kullanılır; teknik sistem tek başına hukuki yetki veya bağlayıcılık doğurmaz.
+
+\(5\) Proje, kod, dokümantasyon ve katkı kayıtlarının ortak kimlikler ve sürümler üzerinden ilişkilendirilmesi; katkı geçmişinin geriye dönük doğrulanabilmesi ve proje sonuçlarının insan merkezli etkiyle bağlanması esastır.
+
+\(6\) Paylaşılabilir ve genellenebilir kod ile dokümantasyonun açık kaynak ve uluslararası katkıya uygun biçimde yayımlanması desteklenir. Platform yöneticiliği, hesap sahipliği veya barındırma yetkisi proje, kod veya katkı sahipliğini kendiliğinden değiştirmez.
+
+## İş birliği ve protokoller
+
+MADDE 20 – (1) Koordinatörlük; yurt içinde kamu kurumları, mahallî idareler, üniversiteler, meslek kuruluşları, özel sektör ve sivil toplum kuruluşları ile; ayrıca uygun uluslararası paydaşlarla insan merkezli dönüşüm, proje geliştirme ve benzer kurumsal yapıların oluşturulmasına yönelik iş birliği geliştirebilir.
+
+\(2\) Mali, hukuki, teknik veya kurumsal taahhüt; veri paylaşımı; fikrî hak devri; saha uygulaması veya dış kurum personeli üzerinde görev/otorite doğuran ilişkiler yetkili makam onayı ve gerektiğinde protokol/sözleşme ile yürütülür.
+
+\(3\) Protokoller; görev ve yetki, proje/personel sorumluluğu, kaynak, veri, fikrî hak, katkı kaydı, raporlama, süre, denetim ve sona erme şartlarını gösterir.
+
+\(4\) İlgili kurumun talebi ve Rektörlük onayıyla yapılacak iş birliği kapsamında Koordinatör; benzer dönüşüm yapılarının kuruluş koordinasyonu, pilotlarının başlatılması, proje ve etki sistemlerinin kurulması ve kuruluş sonrası izlenmesi görevlerini üstlenebilir. Bu düzenleme ilgili kurumun mevzuattan doğan karar ve icra yetkilerini devretmez.
+
+\(5\) Yurt içinden ve yurt dışından proje bazlı katılımda veri güvenliği, kişisel verilerin korunması, fikrî haklar, gizlilik, erişim sınırlamaları, mali yükümlülükler ve ilgili diğer hukuki şartlar ayrıca gözetilir.
+
+# ALTINCI BÖLÜM
+
+## İzleme, Düzenleme Hiyerarşisi ve Son Hükümler
+
+## İzleme ve değerlendirme
+
+MADDE 21 – (1) Koordinatörlük; alınan sorun ve geri bildirimleri, veri temelli analiz ve çözüm raporlarını, başlatılan projeleri, doğrulanan sorunları, insan merkezli etkiyi, tamamlanan veya durdurulan pilotları, yönetişim ve katılım süreçlerini, yeniden kullanımı, açık kaynak katkısını, katkı görünürlüğünü, şeffaf yayını, güvenlik ve veri olaylarını, bakım durumunu, başarısızlık ve öğrenme kayıtları ile ulusal aktarım sonuçlarını izler.
+
+\(2\) Yıllık faaliyet ve etki raporu Yürütme Kurulunun değerlendirmesinden sonra Rektörlüğe sunulur; hukuken ve teknik olarak paylaşılabilir bölümü kamuya yayımlanır.
+
+\(3\) Koordinatörlüğün yönetişim ve kontrol süreçleri en az iki yılda bir, incelenen projelerin doğrudan yürütücüsü olmayan kişi/birimlerce gözden geçirilir.
+
+## Uygulama Usul ve Esasları ile teknik belgeler
+
+MADDE 22 – (1) Bu Yönergenin uygulanmasına ilişkin süreç, sorumluluk, onay, kayıt ve kontrol mekanizmaları; ilgili birimlerin görüşü alınarak Yürütme Kurulunca hazırlanacak ve Rektörlük onayıyla yürürlüğe girecek Uygulama Usul ve Esaslarıyla düzenlenir.
+
+\(2\) Teknik standartlar, rehberler, formlar, şablonlar, proje kayıt yapıları ve geliştirici dokümantasyonu; Yönerge ve Uygulama Usul ve Esasları çerçevesinde Koordinatörlükçe hazırlanır ve sürümlü olarak güncellenir.
+
+\(3\) Teknik belge değişikliği; hak/yükümlülük, görev/yetki, onay mercii, risk sınıfı, veri erişimi, mali yükümlülük, personel sorumluluğu veya temel kontrol mekanizmasını değiştiremez. Böyle bir değişiklik ilgili üst düzenleme sürecine tabi olur.
+
+## Geçiş hükümleri
+
+MADDE 23 – (1) Üniversite bünyesinde mevcut bulunan Bilişim Koordinatörlüğü, bu Yönergenin yürürlüğe girmesiyle yeniden yapılandırılarak Bilişim ve İnsan Merkezli Dönüşüm Koordinatörlüğü adıyla aktif hâle getirilir. Bu düzenleme yeni bir idari birim kurulması niteliğinde olmayıp mevcut koordinatörlüğün ad, görev alanı ve çalışma modelinin dönüştürülmesidir.
+
+\(2\) Mevcut Bilişim Koordinatörlüğüne ait varsa devam eden veya önceki dönemde oluşturulmuş çalışma, proje, kayıt, doküman, teknik varlık ve uygun diğer süreçler; ilgili mevzuat, hak ve yükümlülükler saklı kalmak üzere yeniden faaliyete geçirilen Koordinatörlük bünyesinde değerlendirilir ve sürdürülecek olanlar altı ay içinde bu Yönergeye uyarlanır.
