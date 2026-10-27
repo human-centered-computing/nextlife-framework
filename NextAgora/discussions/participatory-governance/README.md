@@ -1,0 +1,57 @@
+# Participatory Governance
+
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+
+**Discussion topic:** How can individuals take part in institutional governance, influence decisions and verify that their participation leads to real improvements?
+
+This folder is a **NextAgora research and discussion space**, not an additional NextLife application. We will discuss human-centered, rights-respecting, inclusive methods for participation before refining ideas, writing articles or designing software.
+
+## Two complementary participation channels
+
+### NextVoice — Participation through feedback and proposals
+
+**NextVoice** is the envisioned NextLife channel for feedback: complaints, needs, ideas, suggestions, objections, observations and proposed solutions. Participants should be able to follow the response and see how their input was assessed and acted upon.
+
+**Each feedback must receive three distinct impact assessments:**
+
+1. **Response and information:** Acknowledge, provide a reasoned answer and communicate progress and outcomes.
+2. **Internal task:** Where action is needed under existing institutional authority, create and track work in [NextTask](../../../NextTask/README.md); otherwise document why no task was created.
+3. **Institutional transformation:** Where a recurring or structural issue requires change, assess and, subject to institutional approval, develop a project in [NextProject](../../../NextProject/README.md); otherwise document why no project is needed.
+
+**Three assessments do not mean every feedback automatically creates a task and a project.** Relevant actions may run in parallel; all decisions must link back to the original feedback record.
+
+**Implementation note:** A dedicated NextVoice application folder and working integration do **not** yet exist in this repository. This section defines a design objective.
+
+### NextVote — Participation through voting and collective decisions
+
+[NextVote](../../../NextVote/README.md) is the documented NextLife module planned for consultations, participatory polls, proposal prioritization and, where law and institutional authority permit, formal voting workflows.
+
+The decision's **legal and institutional authority**, electorate/eligibility, quorum, options, decision rule, publication of results and challenge procedure must be determined **before** voting. Distinguish a **non-binding consultation** from a **binding institutional decision**; a platform does not gain election authority simply by collecting votes. Protect ballot secrecy where applicable, while enabling independent verification and meaningful scrutiny.
+
+## Working questions
+
+1. **Inclusion and accessibility:** Who may participate, how are offline and low-connectivity participants included, and what barriers affect underrepresented groups?
+2. **Participation rights:** What can an individual propose, question, contest, vote on or monitor? Who has the formal decision-making responsibility?
+3. **Voice-to-action traceability:** How do responses, tasks, projects and decisions link to individual feedback without disclosing protected personal data?
+4. **Democratic legitimacy:** Which matters require consultation, deliberation, representation, institutional authorization or a vote?
+5. **Privacy, security and fairness:** How are identity, consent, anonymity where appropriate, ballot secrecy, manipulation, accessibility and conflicts of interest addressed?
+6. **AI-assisted governance:** How can AI support classification, summarization, translation and evidence review without replacing human decisions, suppressing minority positions or distorting votes?
+7. **Evaluation:** How do we measure meaningful inclusion, timely responses, contestability, tangible improvements and whether affected people actually benefited?
+
+## Suggested research and design progression
+
+1. **Discuss here:** Record the question, stakeholder groups, alternatives, evidence, counterarguments, legal limitations and outstanding decisions. Keep this README as the maintained topic index, and add a separate descriptively named Markdown note only for a substantial discussion.
+2. **Distill an idea:** Once an approach is sufficiently clear, register it in [NextAgora/ideas](../../ideas/README.md), linking back to this topic.
+3. **Explore scenarios:** If useful, reference **specific** [Human-Centered Universe](https://human-centered-computing.github.io/human-centered-universe/) story URLs here. Narrative scenarios can reveal risks but do not constitute empirical validation. No specific HCU story has been linked to this topic yet.
+4. **Develop outputs:** Place scientific manuscripts in [NextAgora/article](../../article/README.md) and research-origin project proposals in [NextAgora/projects](../../projects/README.md). Operational transformation projects belong to NextProject after the necessary authorization.
+5. **Review and return:** Track actual participation, decisions and results; preserve dissent and revise the original proposal when evidence changes. Broader GitHub Discussions may be opened after the topic matures; none has been opened for this topic.
+
+## Documentation and attribution
+
+Every future subfolder must include a descriptive `README.md` and a link from this README. English is the canonical documentation language; maintain `README.tr.md` and `README.de.md` as translations. Record meaningful human contributions and AI assistance separately; see [NextContribution](../../../NextContribution/README.md). Do not include identifiable feedback, confidential ballots or other private material in this public discussion without authorization.
+
+**Maintainers / participants:** Not yet assigned.
+
+**Status:** Initial discussion framework only. No new NextVoice, NextVote or participatory-governance service, election function, data transfer, or automated three-impact workflow was implemented by creating this folder.
+
+[Back to discussions](../README.md) · [NextAgora](../../README.md)
