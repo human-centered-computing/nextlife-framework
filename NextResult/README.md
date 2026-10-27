@@ -58,6 +58,14 @@ Findings return to the original feedback, vote, task or project
 
 Use statuses such as **not assessed**, **assessment planned**, **in progress**, **insufficient evidence**, **improvement supported**, **mixed outcomes**, **harm supported**, and **reassessment required**. No status may be set to “improvement supported” without adequate reviewed evidence.
 
+## Public, anonymized results — proposed release path
+
+NextResult must keep **two technically separated outputs**: (1) protected case-level evidence and human-centered evaluations accessible only under appropriate institutional authorization; (2) a public-facing, independently reviewed **anonymized/aggregated result** when disclosure is lawful and safe. Public result identifiers must not expose internal feedback/task/project IDs, personal identities or individual ballots.
+
+**Gate:** lawful purpose and authority → data minimization → re-identification and inference-risk review (including small groups and repeated releases) → safe aggregation/generalization/suppression → substantive rights/quality review → **authorized human sign-off** → versioned publication, correction and appeal. **If risk cannot be reduced sufficiently, publish only broader safe summaries or do not publish.** Hashing or removing names alone is not anonymization.
+
+**Publication policy:** [PUBLICATION_POLICY.md](PUBLICATION_POLICY.md) · [TR](PUBLICATION_POLICY.tr.md) · [DE](PUBLICATION_POLICY.de.md). No public reporting pipeline is operational. NextResult is an **outcome-validation and controlled-disclosure** layer rather than a public raw-case register.
+
 ## Responsibilities and proposed integrations
 
 | Module | Responsibility |
