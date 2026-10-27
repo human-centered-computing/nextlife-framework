@@ -8,6 +8,8 @@ NextLife; insanları, kurumları, araştırmaları ve modüler dijital hizmetler
 
 [**NextAgora**](NextAgora/README.tr.md) fikirlerin tartışıldığı, geliştirildiği, bilimsel makale ve proje çalışmalarının yürütüldüğü merkezdir. [**Human-Centered Universe**](https://github.com/human-centered-computing/human-centered-universe), seçilen fikirleri hikâyeler ve düşünce deneyleriyle farklı açılardan keşfetmemizi sağlar. Elde edilen sorular ve çıkarımlar NextAgora'ya geri döner; kurgusal sonuçlar bilimsel kanıt yerine geçmez.
 
+**İsimlendirme:** **NextLife** insan merkezli dijital platformun ve ekosistemin adıdır. **[NextLife Framework](https://github.com/human-centered-computing/nextlife-framework)** ise ortak mimariyi, modül tanımlarını, entegrasyon kurallarını ve araştırmadan uygulamaya geçiş çalışma alanlarını barındıran bu GitHub deposudur. Modüllerin çoğu henüz çalışan uygulama değil, tasarım ve belgelendirme aşamasındadır.
+
 ## Çalışma alanları
 
 - [NextAgora](NextAgora/README.tr.md) — fikirler, tartışmalar, makaleler ve projeler.
