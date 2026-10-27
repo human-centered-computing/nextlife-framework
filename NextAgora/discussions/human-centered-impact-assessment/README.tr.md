@@ -64,6 +64,10 @@ Her değerlendirmeyi aynı temel sorularla incelemek için [İnsan Merkezli Etki
 - [Human-Centered Universe](https://human-centered-computing.github.io/human-centered-universe/) — yalnızca düşünce deneyi. İlgili hikâye seçilirse kimliğiyle buraya eklenir; kurgu etki kanıtı değildir.
 - [NextContribution](../../../NextContribution/README.tr.md) — değerlendirmeye gerçek emek verenlerin kanıta dayalı katkı kayıtları.
 
+## NextResult — planlanan uygulama modülü
+
+Bu tartışmada geliştirilen araştırma soruları, ölçütler ve değerlendirme şablonları, NextLife'ta ayrı modül olarak açılan [NextResult](../../../NextResult/README.tr.md) projesinin bilimsel ve insan merkezli temelini oluşturacak. **Bu klasör tartışma ve yöntem geliştirme alanı olarak kalır; NextResult sonuçları kanıtla incelemeyi hedefleyen uygulama alanıdır.** Henüz çalışan yazılım veya doğrulanmış saha etkisi bulunmuyor.
+
 ## Belgelendirme, haklar ve mevcut durum
 
 Varsayımlar, ilgili kişiler, kanıt kaynakları, karşı görüşler, karar sorumlusu ve kontrol tarihleri korunur. Kişisel veriler, hassas bilgiler veya gizli oy kayıtları izinsiz yayımlanmaz. Yeni alt klasörün kendi açıklayıcı README'si ve burada bağlantısı olmalıdır. İngilizce temel, Türkçe ve Almanca ek belge dilleridir.
