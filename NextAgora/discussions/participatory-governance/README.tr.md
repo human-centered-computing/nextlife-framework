@@ -1,0 +1,57 @@
+# Katılımcı Yönetişim
+
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+
+**Tartışma konusu:** Bireylerin yönetim süreçlerine yalnızca görüş bildiren kişiler olarak değil, sorunların belirlenmesine, çözüm geliştirmeye, ortak kararlara ve sonuçların denetimine katılan **etkin paydaşlar** olarak nasıl dâhil olacağını araştırıyoruz.
+
+Bu klasör yeni bir uygulama değil, **NextAgora altında araştırma ve tartışma alanıdır**. Katılımın insan haklarına uygun, erişilebilir, adil ve denetlenebilir olması esastır.
+
+## Birbirini tamamlayan iki katılım kanalı
+
+### NextVoice — Geri bildirim ve önerilerle katılım
+
+**NextVoice**, bireylerin ihtiyaçlarını, sorunlarını, eleştirilerini, itirazlarını, fikirlerini ve çözüm önerilerini yönetim süreçlerine iletmesini sağlayacak **planlanan** NextLife modülüdür. Amaç yalnızca şikâyet toplamak değil; başvurunun nasıl değerlendirildiğinin ve neye dönüştüğünün izlenebilmesidir.
+
+**Her geri bildirim için üç etki alanı değerlendirilir:**
+
+1. **Yanıt ve bilgilendirme:** Başvuruyu kabul et, gerekçeli yanıt ver, sürecin ve sonucun bilgisini ilet.
+2. **Kurum içi görev:** Mevcut yetki ve imkânlarla yapılabilecek işlem varsa [NextTask](../../../NextTask/README.tr.md) üzerinden görev oluştur ve sonucunu takip et; gerekli değilse nedenini kaydet.
+3. **Kurumsal dönüşüm projesi:** Tekrarlanan veya yapısal sorun varsa [NextProject](../../../NextProject/README.tr.md) kapsamında kalıcı çözüm projesi değerlendir; yetkili onayı alındığında uygula, gerekmediğinde nedenini kaydet.
+
+**Her geri bildirim üç kez değerlendirilir; ancak her geri bildirim için otomatik olarak görev ve proje açılmaz.** Aynı sorun hem acil görev hem uzun vadeli dönüşüm projesi gerektirebilir. Her karar ve sonuç, kaynak geri bildirime bağlanır.
+
+**Mevcut durum:** Bu depoda henüz `NextVoice/` klasörü veya çalışan bir NextVoice entegrasyonu bulunmuyor. Burada uygulamanın hedeflenen rolü tartışılıyor.
+
+### NextVote — Oylama ve ortak karar süreçlerine katılım
+
+[NextVote](../../../NextVote/README.tr.md), katılımcı oylamalar, danışma anketleri, önerilerin önceliklendirilmesi ve hukuki/kurumsal yetki varsa resmî oylama süreçleri için planlanan modüldür.
+
+Bir oylamadan önce **kimlerin katılacağı, hangi kararın alınacağı, seçmen/katılımcı uygunluğu, kararın bağlayıcı olup olmadığı, gerekli çoğunluk ve usul, sonucun nasıl denetleneceği ve itiraz yöntemi** açıklığa kavuşturulmalıdır. **Danışma oylaması, hukuken bağlayıcı seçimle aynı değildir.** Oy gizliliği gereken durumlarda gizlilik korunurken sonucun güvenilirliği denetlenebilmelidir.
+
+## Tartışacağımız temel sorular
+
+1. **Erişim ve kapsayıcılık:** Kimler katılabilecek? İnternete erişimi olmayanlar ve dezavantajlı gruplar nasıl temsil edilecek?
+2. **Katılımın sınırları:** Bireyler hangi konularda görüş bildirebilir, öneri sunabilir, itiraz edebilir veya oy verebilir? Yetkili karar organının sorumluluğu nedir?
+3. **Geri bildirimden etkiye:** Yanıt, görev, proje ve sonuç ilk geri bildirimle nasıl ilişkilendirilecek? Kişisel bilgiler nasıl korunacak?
+4. **Karar meşruiyeti:** Hangi konularda istişare, hangilerinde temsilî karar, hangilerinde yetkili oylama gerekir?
+5. **Hukuk, etik ve güvenlik:** Katılım hakkı, KVKK, ayrımcılığın önlenmesi, oy gizliliği, manipülasyon, çıkar çatışması ve itiraz hakları nasıl ele alınacak?
+6. **Yapay zekânın rolü:** Yapay zekâ sınıflandırma, özetleme, tercüme ve analizde nasıl yardımcı olur; insanların karar yetkisinin yerine geçmesi veya azınlık görüşlerini bastırması nasıl önlenir?
+7. **Gerçek etki:** Katılımı yalnızca başvuru veya oy sayısıyla değil, sorunların çözümü, insanların deneyimleri ve kararların hesap verebilirliğiyle nasıl değerlendireceğiz?
+
+## Çalışma yöntemi
+
+1. **Önce tartışma:** Sorular, karşı görüşler, kaynaklar, paydaşlar, insan hakları ve belirsizlikleri burada ele alırız. README, konunun güncel özetini ve bağlantılarını tutar; kapsamlı tartışmalar için gerektiğinde İngilizce adlı ayrı Markdown notu açılır.
+2. **Tartışmadan fikre:** Olgunlaşan önerileri [NextAgora/ideas](../../ideas/README.tr.md) altında tanımlar ve buraya geri bağlarız.
+3. **Hikâyelerle düşünce deneyi:** Uygun [Human-Centered Universe](https://human-centered-computing.github.io/human-centered-universe/) hikâyelerini **kimliği ve doğrudan bağlantısıyla** burada kaydederiz. Henüz bu konu için seçilmiş bir hikâye bulunmuyor. Hikâyeler bilimsel kanıt yerine geçmez.
+4. **Makale ve proje:** Bilimsel çalışmalar [NextAgora/article](../../article/README.tr.md), proje fikirleri [NextAgora/projects](../../projects/README.tr.md) altında geliştirilir. Yetkilendirilmiş gerçek kurumsal uygulama projeleri NextProject'e bağlanır.
+5. **Yeniden değerlendirme:** Gerçek uygulama ve paydaş sonuçlarını tartışmaya geri taşır; itirazları ve karar geçmişini koruruz. GitHub Discussions ancak konu olgunlaşırsa ayrıca açılabilir.
+
+## Belgelendirme ve katkılar
+
+Yeni her alt klasörde açıklayıcı `README.md` bulunmalı ve bu dosyadan bağlantı verilmelidir. Dosya ve klasör adları İngilizce olur. `README.md` temel sürüm, `README.tr.md` ve `README.de.md` çevirileridir. İnsan katkıları, yapay zekâ desteği ve kaynaklar ayrı kaydedilir; [NextContribution](../../../NextContribution/README.tr.md) ilkelerine başvurulur. Yetkisiz kişisel veriler, gizli oy bilgileri veya kurumsal sırlar kamuya açık tartışmaya eklenmez.
+
+**Sorumlular ve katılımcılar:** Henüz atanmadı.
+
+**Durum:** Tartışma ve belgelendirme çerçevesi oluşturuldu. Bu klasörün açılmasıyla herhangi bir NextVoice/NextVote sistemi, seçim mekanizması veya otomatik görev/proje aktarımı uygulanmış değildir.
+
+[Tartışmalar ana sayfası](../README.tr.md) · [NextAgora](../../README.tr.md)
