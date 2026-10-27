@@ -1,0 +1,9 @@
+[submodule "Core/NextID-Core"]
+	path = Core/NextID-Core
+	url = https://github.com/muratdelen/NextID-Core.git
+[submodule "Core/NextRole-Core"]
+	path = Core/NextRole-Core
+	url = https://github.com/muratdelen/NextRole-Core.git
+[submodule "Core/NextLog-Core"]
+	path = Core/NextLog-Core
+	url = https://github.com/muratdelen/NextLog-Core.git
