@@ -15,6 +15,10 @@ Turn reviewed ideas into requirements, prototypes, software or institutional pro
 
 GitHub does not track empty folders: the initial README is also the file that establishes the project directory. Documentation and index updates are manual until automation is implemented.
 
+## From exploratory proposals to NextProject
+
+This folder develops **discussion- and research-based project proposals**, not live institutional project execution. After a proposal is evaluated and authorized for operational delivery, link it to [NextProject](../../NextProject/README.md), the proposed module responsible for institutional transformation projects. Keep the originating discussions, evidence and exploratory README here; do not duplicate histories or present proposal documents as deployed systems.
+
 ## Project directory
 
 _No individual project folder has been registered in this index yet. Add each real project here when created._
