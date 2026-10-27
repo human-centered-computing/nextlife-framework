@@ -1,17 +1,37 @@
-# NextVote
+# NextVote — Group Information Collection and Collective Decisions
 
-[English](README.md) | [Türkçe](README.tr.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
 
 ## Purpose
 
-NextVote is the NextLife application workspace for voting, participatory decisions, election workflows, and verifiable results.
+NextVote is the proposed NextLife application for **collecting structured information from a defined group** and, when appropriate, **obtaining votes or authorized decisions from eligible individuals or groups**. It supports two distinct modes:
 
-## Architecture
+1. **Group information / consultation:** Collect common questions, surveys, needs assessments, collective experience and perceptions from a specified population or selected participants. Responses may inform service improvements and human-centered evaluation. A survey result is **not** automatically a legally binding decision.
+2. **Voting / decision:** Present a defined question and options to a lawfully eligible person or group, under declared rules for eligibility, scope, process, secrecy, quorum, binding effect, result verification and appeal. Institutional authority cannot be delegated merely by offering an online ballot.
 
-Application-specific configuration, interfaces, and integrations belong here. Shared open-source Core components should remain independently versioned and be referenced through the central [Core catalog](../Core/README.md), rather than copied into this module.
+## Relationship to NextVoice and NextResult
 
-## Existing work
+| Input or outcome | Proposed owner |
+| --- | --- |
+| A single individual submits a concern, solution, or personal impact measurement | [NextVoice](../NextVoice/README.md) |
+| A designated cohort is surveyed in a coordinated round | **NextVote — information mode** |
+| Eligible group members express a formal/consultative preference or decision | **NextVote — decision mode** |
+| Combine lawful, suitable individual and group evidence with implementation records to assess actual effects on people's lives | [NextResult](../NextResult/README.md) |
 
-The personal NextLife repository contains an [existing NextVote app workspace](https://github.com/muratdelen/NextLife/tree/main/apps/NextVote). It is a reference for later assessment and migration; **its source code and configuration have not been copied here**. Review dependencies, licenses, privacy, and secrets before any migration.
+Group information collected by NextVote may include measurements **before and after** an intervention. Document population, selection method, nonresponse, questionnaire version, period, answer distribution and bias. **Do not treat a convenient respondent group as representative without evidence.**
 
-**Status:** Documentation scaffold only; this repository does not yet contain the migrated application implementation.
+## Data, law and safeguards
+
+The two modes have **different access rules**: group surveys may be confidential or pseudonymous depending on legitimate purpose; where ballot secrecy applies, vote choices must not be linked to identifiable NextVoice submissions or published in a way that reveals individual preferences. Separate participant eligibility verification from secret ballot data as required.
+
+Proposed event fields: `event_id`, `mode` (consultation / information / binding or non-binding vote as applicable), question set/version, defined cohort and eligibility authority, access/consent/legal basis, open/close times, tally and verification method, participation limits, objections, publication restrictions and result references.
+
+AI may assist accessible language, aggregate summaries, anomaly review and question quality; **human authorities set questions, approve decision rules and verify results**. AI does not select voters or make binding institutional decisions autonomously.
+
+## Architecture and current status
+
+Application-specific interfaces and integrations belong here. Shared open-source Core components should remain independently versioned and referenced through the [Core catalog](../Core/README.md).
+
+The personal NextLife repository has an [existing NextVote application workspace](https://github.com/muratdelen/NextLife/tree/main/apps/NextVote), available for later review. **Its code has not been copied here and these new modes are proposed requirements, not verified implemented features.** Review dependencies, rights, licences, privacy and secrets before migration.
+
+[NextResult evidence algorithm](../NextResult/EVALUATION_ALGORITHM.md) · [NextAgora Participatory Governance](../NextAgora/discussions/participatory-governance/README.md)
