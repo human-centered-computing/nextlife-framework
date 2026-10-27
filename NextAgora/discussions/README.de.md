@@ -13,6 +13,7 @@ Jedes Thema und Unterthema benötigt eine eigene erklärende README mit Ziel, Fr
 ### Themenverzeichnis
 
 - [Arbeit und Beiträge](effort-and-contribution/README.de.md) — Sichtbarkeit, Nachweis, Anerkennung, Registerintegrität und Governance menschlicher sowie KI-unterstützter Beiträge. [EN](effort-and-contribution/README.md) · [TR](effort-and-contribution/README.tr.md)
+- [Partizipative Governance](participatory-governance/README.de.md) — Beteiligung durch NextVoice-Rückmeldungen, NextVote-Abstimmungen und den Weg von Antworten über Aufgaben zu Transformationsprojekten. [EN](participatory-governance/README.md) · [TR](participatory-governance/README.tr.md)
 
 [Zurück zu NextAgora](../README.de.md)
 
