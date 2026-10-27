@@ -1,39 +1,41 @@
 # NextContribution
 
-**Her Emek Görünür, Her Katkı Değerli.**
+**Every Effort Visible. Every Contribution Valued.**
 
-NextContribution, NextLife içinde geliştirilen; projelerdeki insan emeğini kaydetmeyi, doğru kişilere atfetmeyi, doğrulamayı ve uygun yetkiler çerçevesinde görünür kılmayı amaçlayan bir çalışmadır.
+[English](README.md) | [Türkçe](README.tr.md)
 
-## Kapsam
+NextContribution is a NextLife initiative for recording, verifying, attributing, and appropriately recognizing human contributions across projects. It is designed to start within NextLife and eventually support deployment as an independent service.
 
-Yazılım geliştirme, fikir ve tasarım, araştırma, akademik çalışma, kitap ve içerik yazarlığı, çeviri, editörlük, test ve inceleme gibi farklı katkılar kayıt altına alınabilir. Bir projeye katkı yapan kişi ile dosyayı GitHub/GitLab'a yükleyen kişi aynı olmak zorunda değildir.
+## Scope
 
-## Önerilen mimari (henüz uygulamaya alınmadı)
+Contributions may include software development, ideas, architecture, research, scholarly work, book and content authorship, design, translation, editing, testing, and review. The person who uploads a file to GitHub or GitLab is not necessarily its author.
 
-- **NextContribution:** NextLife içinde başlayacak, ileride bağımsız servis olarak da çalışabilecek katkı ve eser sahipliği kayıt sistemi.
-- **Proje kaynakları:** GitHub, kurum içi GitLab ve gerektiğinde başka sistemlerle bağlayıcılar.
-- **Ana kayıt deposu:** Önerilen PostgreSQL veritabanı; proje, kişi, katkı, rol, kaynak ve onay kayıtları.
-- **İnceleme:** Katkı beyanı, dayanak bağlantıları ve yetkili kişilerce doğrulama; tartışmalı kayıtlar için düzeltme süreci.
-- **Blockchain doğrulaması (gelecek aşama):** Uygun onaylanmış kayıtların kriptografik özetlerini ve zaman damgalarını kaydetme. Gizli içerikler veya kişisel veriler doğrudan zincire yazılmaz.
+## Proposed architecture — not yet implemented
 
-## Temel ilkeler
+- **Contribution service:** A provider-independent registry of projects, people, roles, evidence, and reviewed contributions.
+- **Sources:** GitHub, self-hosted GitLab, and potentially other project or institutional systems.
+- **System of record:** A proposed PostgreSQL database, with access controls and audit history.
+- **Review:** Contribution declarations and evidence are checked by authorized reviewers. Corrections and disputes require traceable decisions.
+- **Future blockchain verification:** Approved record hashes and verification timestamps may be anchored to a blockchain. Confidential content and personal data should not be written directly on-chain.
 
-1. **Emek görünürlüğü:** Anlamlı katkı, yalnızca kod yazmakla sınırlı değildir.
-2. **Kanıta dayalı atıf:** Git geçmişi katkı için kanıt sağlayabilir, ancak tek başına fikrî eser sahipliğini kanıtlamaz.
-3. **Kurucu ve katkı ayrımı:** İlk fikir ve kurucu rolü ile sonraki çalışmalar ayrı kaydedilir.
-4. **Gizlilik:** Özel proje kayıtları otomatik olarak kamuya açılmaz.
-5. **İzlenebilir düzeltme:** Yanlış kayıtlarda açıklamalı düzeltme ve denetim izi korunur.
-6. **Platform bağımsızlığı:** GitHub ve GitLab veri kaynaklarıdır; katkı sistemi tek bir sağlayıcıya bağımlı tasarlanmaz.
+## Principles
 
-## İlk uygulama sırası
+1. **Recognition:** Meaningful work extends beyond code commits.
+2. **Evidence-based credit:** Version history may support attribution but does not by itself establish conceptual authorship or legal ownership.
+3. **Distinct roles:** Project originators, authors, maintainers, and later contributors are recorded separately.
+4. **Privacy:** Private-project contribution records are not published automatically.
+5. **Accountability:** Corrections leave an understandable, auditable trail.
+6. **Independence:** The contribution system must not depend on any single code-hosting provider.
 
-1. NextLife üzerinde katkı veri modelini ve katkı beyanı akışını tasarlamak.
-2. GitHub entegrasyonu ve kabul edilmiş katkıları otomatik özetleyen iş akışını geliştirmek.
-3. Human-Centered Universe kitabının mevcut bölüm bazlı yazarlık kayıtlarıyla uyum sağlamak.
-4. Yerel GitLab entegrasyonunu ve ardından blockchain bütünlük doğrulamasını eklemek.
+## Initial roadmap
 
-## Mevcut bağlantılar
+1. Define the contribution data model and declaration/review workflow in NextLife.
+2. Prototype GitHub integration and generation of reviewed contribution summaries.
+3. Align with the existing story-level authorship registry in Human-Centered Universe.
+4. Add local GitLab integration; evaluate blockchain integrity anchoring later.
 
-NextLife'ın mevcut kurucu ve katkı kayıtları [docs/attribution](../docs/attribution/README.md) altında tutulur. Bu klasör onların yerine geçmez; gelecekte otomatik kayıt ve doğrulama altyapısını geliştirmek için ayrılmıştır.
+## Existing records
 
-**Durum:** Mimari ve çalışma alanı oluşturuldu; servis, veritabanı, otomasyon ve blockchain entegrasyonları henüz kurulmadı.
+NextLife already keeps its initial origin and contribution documents in [docs/attribution](../docs/attribution/README.md). NextContribution will complement, rather than silently overwrite, those records.
+
+**Status:** Project workspace and documentation only. No service, database, automation, or blockchain integration has been deployed.
