@@ -1,0 +1,53 @@
+# Informatics and Human-Centered Transformation: From Participatory Governance to Institutional Transformation
+
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+
+**Status:** Early scientific manuscript — planning and outline stage, **not submitted or peer-reviewed**.
+
+## Purpose
+
+This article investigates a rights-respecting model of **participatory governance** that connects individuals' feedback and participation in collective decisions to traceable institutional action and measurable human outcomes.
+
+The proposed model brings together two complementary channels:
+- **NextVoice (proposed):** Feedback, needs, concerns, objections and solution proposals from individuals.
+- **[NextVote](../../../NextVote/README.md) (documented module):** Consultation, participatory priority-setting and — only where lawful and appropriately authorized — voting. Non-binding polls must not be mistaken for legally binding elections.
+
+Each feedback record is assessed for **three impacts**: (1) a reasoned response and information, (2) an operational [NextTask](../../../NextTask/README.md) assignment when needed, and (3) a structural [NextProject](../../../NextProject/README.md) proposal when justified and authorized. All three tracks must be evaluated; **not every submission must create a task or project**.
+
+## Planned collaboration and authorship
+
+- **Murat** — planned research collaborator; technical/system-design perspective.
+- **İbrahim** — planned research collaborator; human-rights, law and governance perspective.
+
+The names indicate an **intended joint article**, not confirmed submission-ready author order or attribution. Final authorship, institutional affiliations, CRediT roles, review approvals and acknowledgments will be established jointly based on actual contributions and academic publication policies.
+
+## Working research questions
+
+1. How can feedback and collective participation be translated into transparent, accountable responses, operational tasks and institutional transformation projects?
+2. What safeguards are required to protect participation rights, privacy, accessibility, fairness, challenge mechanisms and legally assigned decision authority?
+3. How should AI assist feedback triage and deliberation without replacing legitimate human judgment or manipulating voting?
+4. What indicators can distinguish meaningful improvement for participants from mere counts of replies, tasks, votes or projects?
+
+## Proposed scholarly approach — not yet conducted
+
+1. **Literature and comparative review:** Research participation, collaborative governance, civic technology, administrative law, rights protection and human-centered digital transformation. Sources and citations to be verified.
+2. **Conceptual / design-science modeling:** Define roles, decision rights, information flows and data records for NextVoice, NextVote, NextTask and NextProject; document alternative designs and assumptions.
+3. **Legal and ethical assessment:** Examine institutional authority, consultation versus binding votes, equality, accessibility, personal data protection, security, explainability, human oversight and avenues for appeal.
+4. **Evaluation design:** Define representative use cases and a possible authorized pilot, comparison criteria and human-outcome measures; **no pilot results or empirical validation are claimed**.
+5. **Revision:** Use evidence and critical feedback from the [originating discussion](../../discussions/participatory-governance/README.md), retaining disagreements and limitations.
+
+## Files and records
+
+- [manuscript.md](manuscript.md) — English working outline and preliminary manuscript structure. Not a completed paper.
+- [Source discussion / Participatory Governance](../../discussions/participatory-governance/README.md) — research questions, debate, rationale, and links to possible HCU narratives.
+- [NextAgora article index](../README.md) — canonical listing of manuscripts.
+- [NextAgora ideas](../../ideas/README.md) — an explicit idea proposal and stable identifier may be registered as the conceptual model matures.
+- [NextContribution](../../../NextContribution/README.md) — evidence-based contributor recognition and authorship distinction.
+
+## Next decisions
+
+Agree on the final title, one primary research question, research type (conceptual, design-science, comparative legal or mixed), jurisdiction and scope, literature search protocol, potential case/pilot boundaries, authorship roles and a publication target. References, ethics assessment and evaluation remain pending.
+
+**Documentation standard:** Each new subfolder must contain a descriptive README and be linked here. Do not publish confidential feedback, identifiable personal data or ballots without appropriate authorization. Record material AI assistance according to the target journal's policies.
+
+[Back to article index](../README.md) · [Back to topic discussion](../../discussions/participatory-governance/README.md)
