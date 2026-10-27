@@ -50,11 +50,11 @@ Vor jeder Abstimmung müssen **Teilnahmeberechtigung, Zuständigkeit, Bindungswi
 
 **Geplante Zusammenarbeit:** Murat und İbrahim planen, aus dieser Diskussion **gemeinsam einen wissenschaftlichen Artikel** zu entwickeln. Dies bedeutet nicht, dass bereits ein Manuskript vorliegt oder die endgültigen Autorenrollen feststehen; maßgeblich sind tatsächliche Beiträge und gegenseitige Abstimmung.
 
-**Vorläufiger Titel:** *Partizipative Governance: Die Verbindung von Rückmeldungen, Abstimmungen und institutioneller Transformation in menschenzentrierten digitalen Systemen.*
+**Vorläufiger Titel:** *Informatik und menschenzentrierte Transformation: Von partizipativer Governance zur institutionellen Transformation.*
 
 **Forschungsfokus:** Untersuchen, wie Beteiligung über NextVoice-Rückmeldungen und NextVote-Konsultationen beziehungsweise zulässige Abstimmungen mit einem Modell aus drei Wirkungsprüfungen (begründete Antwort, interne NextTask-Aufgabe, strukturelles NextProject-Vorhaben) verbunden werden könnte. Menschenrechte, Datenschutz, institutionelle Entscheidungskompetenzen, Transparenz, Widerspruchsmöglichkeiten, menschliche Aufsicht, KI-Unterstützung und messbaren Nutzen gemeinsam betrachten. Unverbindliche Konsultationen und rechtsverbindliche Wahlen sowie theoretische Vorschläge und empirisch belegte Befunde klar unterscheiden.
 
-**Nächster Schritt:** Forschungsfrage und Methodik zunächst in dieser Diskussion entwickeln; anschließend unter [NextAgora/article](../../article/README.de.md) einen eigenen Manuskriptordner anlegen und wechselseitig verlinken. Es gibt noch keinen entsprechenden Manuskriptordner oder Entwurf.
+**Artikelarbeitsbereich erstellt:** [Deutsche Artikel-README](../../article/participatory-governance-to-institutional-transformation/README.de.md) · [Erste englische Manuskriptgliederung](../../article/participatory-governance-to-institutional-transformation/manuscript.md). Der Ordner und eine anfängliche Gliederung liegen vor; Forschungsfrage, Methode, Literatur, Evidenz, Autorenschaft und Publikationsziel müssen gemeinsam ausgearbeitet werden. Diskussionen bleiben hier erhalten.
 
 ## Dokumentation und Beiträge
 
