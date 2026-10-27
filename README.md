@@ -1,4 +1,13 @@
-# nextlife
+# NextLife
+
+NextLife is a human-centered digital platform initiative. Development is organized into modular project workspaces.
+
+## Project Workspaces
+
+- [NextCode](NextCode/README.md) — proposed local-first GitLab development platform. [Türkçe](NextCode/README.tr.md)
+- [NextContribution](NextContribution/README.md) — recognition, evidence, and verification of contributions across projects. [Türkçe](NextContribution/README.tr.md)
+
+**Documentation language:** English is the canonical language for technical documentation; additional translations may be published as `README.<language>.md` (for example, `README.tr.md`).
 
 ## License
 
