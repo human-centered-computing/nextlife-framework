@@ -70,6 +70,10 @@ All three outcomes are assessed for each feedback, but **they need not all resul
 
 Report limitations, selection effects and alternative explanations. Do not equate counts of votes, tasks or projects with successful transformation.
 
+### 6.1 Human-centered impact validation and rights safeguards (proposed)
+
+For each study case, apply the [Human-Centered Impact Assessment framework](../../discussions/human-centered-impact-assessment/README.md) and the [case assessment template](../../discussions/human-centered-impact-assessment/ASSESSMENT_TEMPLATE.md): establish a baseline, define human outcomes and safeguards, seek the views of affected people, triangulate administrative and qualitative evidence, identify unintended harms and alternative explanations, and specify review or corrective action. Evaluate rights violations separately rather than hiding them in a composite score. **No evaluations have been executed or outcomes observed at this stage.**
+
 ## 7. Discussion
 
 **To develop after review and/or evidence:** transferability, authority constraints, costs and capacity, risk of performative participation, AI-induced bias, exclusion, resistance to change, and how dissent remains visible.
