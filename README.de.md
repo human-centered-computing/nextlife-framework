@@ -17,7 +17,7 @@ In [**NextAgora**](NextAgora/README.de.md) werden Ideen diskutiert, weiterentwic
 
 ## Anwendungsmodule
 
-Für die folgenden 25 Module sind Verzeichnisse und englische sowie türkische Beschreibungen vorbereitet. Der Quellcode und projektspezifische Konfigurationen wurden noch nicht migriert.
+Für die folgenden 26 Module sind Verzeichnisse und Beschreibungen vorbereitet. Die bestehenden Module besitzen vorwiegend englische und türkische READMEs; NextProject ist auch auf Deutsch dokumentiert. Der Quellcode und projektspezifische Konfigurationen wurden noch nicht migriert.
 
 - [NextAI](NextAI/README.md) · [Türkçe](NextAI/README.tr.md)
 - [NextApproval](NextApproval/README.md) · [Türkçe](NextApproval/README.tr.md)
@@ -37,6 +37,7 @@ Für die folgenden 25 Module sind Verzeichnisse und englische sowie türkische B
 - [NextNotify](NextNotify/README.md) · [Türkçe](NextNotify/README.tr.md)
 - [NextOrg](NextOrg/README.md) · [Türkçe](NextOrg/README.tr.md)
 - [NextPerson](NextPerson/README.md) · [Türkçe](NextPerson/README.tr.md)
+- [NextProject](NextProject/README.de.md) · [English](NextProject/README.md) · [Türkçe](NextProject/README.tr.md) — Projekte zur dauerhaften institutionellen Transformation aus ausgewerteten Rückmeldungen.
 - [NextReport](NextReport/README.md) · [Türkçe](NextReport/README.tr.md)
 - [NextRole](NextRole/README.md) · [Türkçe](NextRole/README.tr.md)
 - [NextSearch](NextSearch/README.md) · [Türkçe](NextSearch/README.tr.md)
@@ -44,6 +45,10 @@ Für die folgenden 25 Module sind Verzeichnisse und englische sowie türkische B
 - [NextTask](NextTask/README.md) · [Türkçe](NextTask/README.tr.md)
 - [NextView](NextView/README.md) · [Türkçe](NextView/README.tr.md)
 - [NextVote](NextVote/README.md) · [Türkçe](NextVote/README.tr.md)
+
+## Drei Wirkungen jeder Rückmeldung
+
+Jede Rückmeldung wird auf drei Wirkungen geprüft: **(1) begründete Antwort und Information**, **(2) bei Bedarf eine interne Aufgabe in [NextTask](NextTask/README.md)** und **(3) bei strukturellem Bedarf ein genehmigtes Transformationsprojekt in [NextProject](NextProject/README.de.md)**. Alle drei Prüfungen samt Begründung werden erfasst. Nicht benötigte Aufgaben oder Projekte werden nicht automatisch erzeugt. NextVoice ist als Rückmeldekanal vorgesehen, hat aber noch keinen eigenen Ordner in diesem Repository.
 
 ## Dokumentationssprachen
 
