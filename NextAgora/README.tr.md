@@ -25,7 +25,7 @@ Hikâyelerde gözlenen çelişkiler, beklenmedik sonuçlar veya eksik varsayıml
 1. **Tartışma:** Çalışmaya bir ihtiyaç veya soruyla [discussions](discussions/README.tr.md) altında, ilgili konu klasöründe başlıyoruz. Kanıtları, katkıları, farklı görüşleri ve açık soruları koruyoruz.
 2. **Fikir geliştirme:** Tartışma olgunlaştığında gerekçeli öneriyi, varsayımlarını ve çözümlenmemiş meseleleri [ideas](ideas/README.tr.md) altında kaydediyoruz; ilk tartışmaya bağlantı veriyoruz.
 3. **Hikâyeyle keşif:** Uygun durumlarda Human-Centered Universe senaryolarından düşünce deneyi olarak yararlanıyoruz; hikâyeleri bilimsel kanıt saymıyoruz.
-4. **Değerlendirme ve geliştirme:** Senaryo çıkarımlarını [scenario-reviews](scenario-reviews/README.tr.md) altında kaydedip tartışmaya ve fikre geri taşıyoruz.
+4. **Değerlendirme ve geliştirme:** Hikâye bağlantılarını, varsayımları ve çıkarımları ilgili konu README'sinde veya tartışma notunda kaydedip fikre geri taşıyoruz.
 5. **Bilimsel veya uygulamalı çıktı:** Fikirden [article](article/README.tr.md) altında makale ve/veya [projects](projects/README.tr.md) altında proje geliştiriyoruz. Kaynak tartışma ve fikir bağlantılarını koruyoruz.
 6. **Yeniden değerlendirme:** Yeni kanıt ve itirazlarla çalışmayı geliştiriyoruz. Konu olgunlaşıp erişim koşulları değerlendirildiğinde daha geniş katılım için GitHub Discussions kullanılabilir.
 
@@ -36,7 +36,6 @@ Hikâyelerde gözlenen çelişkiler, beklenmedik sonuçlar veya eksik varsayıml
 - [Fikirler](ideas/README.md)
 - [Tartışmalar](discussions/README.md)
 - [Emek ve Katkı](discussions/effort-and-contribution/README.tr.md) — ilk konu; görünürlük, doğrulama, onay, kayıt bütünlüğü ve yönetişim.
-- [Senaryo değerlendirmeleri](scenario-reviews/README.md)
 - [Makale geliştirme](article/README.tr.md) — bilimsel makalelerin tek ana geliştirme alanı; her makale ayrı klasörde.
 - [Projelendirme](projects/README.md)
 
