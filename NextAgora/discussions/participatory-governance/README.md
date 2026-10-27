@@ -20,7 +20,7 @@ This folder is a **NextAgora research and discussion space**, not an additional 
 
 **Three assessments do not mean every feedback automatically creates a task and a project.** Relevant actions may run in parallel; all decisions must link back to the original feedback record.
 
-**Implementation note:** A dedicated NextVoice application folder and working integration do **not** yet exist in this repository. This section defines a design objective.
+**Implementation note:** The [NextVoice application documentation](../../../NextVoice/README.md) now exists, covering individual participation **and human-centered measurement**. A working service and integration do **not** yet exist; this section describes intended functionality.
 
 ### NextVote — Participation through voting and collective decisions
 
