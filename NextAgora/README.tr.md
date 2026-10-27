@@ -6,6 +6,10 @@
 
 NextAgora, NextLife bünyesindeki ortak düşünme, tartışma ve bilimsel çalışma alanıdır. Burada fikirler kaydedilir; gerekçeleri, karşı görüşleri, araştırma kaynakları ve etik-hukuki etkileri tartışılır. Makale taslakları ve bilişim projeleri de bu alanda geliştirilir.
 
+## Neden “Agora” adı?
+
+**Agora**, Antik Yunan kentlerinde insanların buluştuğu; kamusal meseleleri tartıştığı, fikir alışverişinde bulunduğu, ticaret yaptığı ve toplumsal yaşamı paylaştığı meydandı. **NextAgora**, bu kamusal buluşma alanı fikrini NextLife'ın dijital dünyasına taşır. İnsanların ve yapay zekâ sistemlerinin birlikte düşündüğü, önerileri tartıştığı, katkıları kayıt altına aldığı ve fikirleri bilimsel araştırmalara veya uygulanabilir projelere dönüştürdüğü ortak bir alandır. Sıradan bir forumdan farklı olarak tartışmaların gerekçeleri, karşıt görüşleri ve katkı geçmişi izlenebilir biçimde korunur.
+
 ## Birbirini tamamlayan iki ortam
 
 **NextAgora — tartışma ve geliştirme merkezi.** Fikirler burada doğar, gerekçelendirilir, eleştirilir, yeniden değerlendirilir ve olgunlaştırılır.
