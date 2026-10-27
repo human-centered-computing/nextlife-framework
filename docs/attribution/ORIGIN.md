@@ -2,7 +2,7 @@
 
 **Project:** NextLife  
 **Organization:** [Human-Centered Computing](https://github.com/human-centered-computing)  
-**Repository:** [human-centered-computing/nextlife](https://github.com/human-centered-computing/nextlife)  
+**Repository:** [human-centered-computing/nextlife-framework](https://github.com/human-centered-computing/nextlife-framework)  
 **Founder / original project concept and design direction:** **Murat Delen** ([GitHub](https://github.com/muratdelen))
 
 ## Founding vision
