@@ -1,0 +1,31 @@
+# Article — Akademik ve bilimsel makaleler
+
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+
+Bu klasör, NextAgora'da konu bazlı yürütülen tartışma ve araştırmaların **bilimsel makaleye dönüştürüldüğü ana çalışma alanıdır**. İlk sorular ve tartışmalar ilgili konu klasörlerinde korunur; makale taslakları burada geliştirilir ve kaynak konulara bağlantı verilir.
+
+## Standart çalışma yöntemi
+
+1. **Araştırma sorusunu belirle:** Kaynak konu klasörüne, ilgili tartışma belgelerine ve varsa Human-Centered Universe senaryolarına bağlantı ekle.
+2. **Kanıtları topla:** Literatürü, yöntemleri, alternatif görüşleri, insan hakları ve etik boyutları değerlendir. Kurgu veya varsayımları bilimsel kanıt olarak gösterme.
+3. **Her makale için ayrı klasör aç:** `article/<article-slug>/` biçiminde, küçük harfli İngilizce kelimeler ve tire kullan.
+4. **README belgesini hazırla:** Her yeni makale klasörünün `README.md` dosyasında amacı, araştırma sorusu, kapsamı, mevcut aşaması, ilgili materyaller, gerçek katkı sahipleri ve değerlendirilmekte olan yazarlık rolleri açıklanır. Gerekirse `README.tr.md` ve `README.de.md` çevirileri eklenir.
+5. **Makaleyi geliştir:** `manuscript.md` veya `manuscript.tex` dosyasında taslak oluştur; kaynak ve atıfları kaydet. Hipotezleri, yapay zekâ katkılarını ve doğrulanmış bulguları birbirinden ayır.
+6. **İncele ve yayıma hazırla:** Düzeltmeleri, araştırma etiği denetimlerini, yazar onaylarını, gönderim durumunu ve varsa DOI bilgisini kaydet. Yayınlama otomatik değildir.
+7. **Konuya geri bağla:** Makalenin bağlantısını ve temel bulgularını kaynak konu klasörünün README dosyasına ekle. Karşı görüşlerin tarihçesini koru.
+
+## Klasör ve katkı standartları
+
+- **Her makale ayrı klasörde** geliştirilir. Oluşturulan her alt klasörde açıklayıcı `README.md` bulunur ve üst klasör README'sinden bağlantı verilir.
+- Başlatılan her makaleyi aşağıdaki **Makale dizinine** bağlantı ve kısa açıklamayla ekle.
+- Tartışma geçmişini makaleye kopyalamak yerine ilgili belgelere bağlantı ver.
+- İnsan emeğini, yapay zekâ desteğini ve gerçek katkıları kayıt altına al. [NextContribution](../../NextContribution/README.tr.md) ilkelerini ve akademik yazarlık, gizlilik, telif ve etik kurallarını uygula. Katkı tanınması akademik yazarlıkla aynı şey değildir.
+- Önceden oluşturulan [papers](../papers/README.tr.md) klasörü bağlantıların bozulmaması için korunur; **yeni makaleler burada hazırlanır**.
+
+## Makale dizini
+
+_Henüz ayrı bir makale kaydedilmedi._
+
+[NextAgora ana sayfası](../README.tr.md)
+
+**Durum:** Belgelendirme standardı oluşturulmuştur. Henüz makale, otomatik aktarım veya yayın altyapısı kurulmamıştır.
