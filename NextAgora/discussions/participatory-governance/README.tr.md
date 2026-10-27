@@ -50,11 +50,11 @@ Bir oylamadan önce **kimlerin katılacağı, hangi kararın alınacağı, seçm
 
 **Planlanan ortak çalışma:** Murat ve İbrahim bu tartışmadan **birlikte bilimsel makale geliştirmeyi** planlıyor. Bu kayıt henüz makalenin yazıldığı, gönderildiği veya yazar rollerinin kesinleştiği anlamına gelmez; nihai yazarlık, fiilî katkı ve karşılıklı mutabakata göre belirlenecektir.
 
-**Geçici başlık:** *Katılımcı Yönetişim: İnsan Merkezli Dijital Sistemlerde Geri Bildirim, Oylama ve Kurumsal Dönüşümün Bütünleştirilmesi.*
+**Geçici başlık:** *Bilişim ve İnsan Merkezli Dönüşüm: Katılımcı Yönetişimden Kurumsal Dönüşüme.*
 
 **Araştırma odağı:** NextVoice üzerinden bireylerin görüş, sorun ve çözüm önerileriyle; NextVote üzerinden danışma, önceliklendirme ve uygun durumlarda oylama yoluyla katılımını birlikte incelemek. Her geri bildirimin gerekçeli yanıt, gerektiğinde NextTask görevi ve gerektiğinde NextProject dönüşüm projesi biçimindeki **üç etki değerlendirmesine** nasıl bağlanacağını modellemek. İnsan hakları, hukuk, veri koruma, kurumların karar yetkisi, denetlenebilirlik, itiraz, yapay zekâ destekli analiz ve ölçülebilir insan yararını disiplinler arası değerlendirmek. Bağlayıcı seçimlerle danışma oylamalarını, kuramsal önerilerle bilimsel olarak doğrulanmış bulguları ayırmak.
 
-**Sonraki aşama:** Araştırma sorusunu ve bilimsel yöntemi önce bu tartışmada olgunlaştırmak; ardından [NextAgora/article](../../article/README.tr.md) altında tek bir makale klasörü oluşturup buraya karşılıklı bağlantı vermek. Henüz ayrı makale klasörü veya taslak oluşturulmadı.
+**Makale çalışma alanı oluşturuldu:** [Ortak makalenin Türkçe README dosyası](../../article/participatory-governance-to-institutional-transformation/README.tr.md) · [İlk İngilizce makale iskeleti](../../article/participatory-governance-to-institutional-transformation/manuscript.md). Makale klasörü ve ilk iskelet hazırdır; araştırma sorusu, yöntem, kaynakça, veri, yazar rolleri ve yayın hedefi ortak çalışmayla netleşecektir. Tartışmalar burada sürdürülecek.
 
 ## Belgelendirme ve katkılar
 
