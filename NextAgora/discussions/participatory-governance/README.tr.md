@@ -46,6 +46,10 @@ Bir oylamadan önce **kimlerin katılacağı, hangi kararın alınacağı, seçm
 6. **Yapay zekânın rolü:** Yapay zekâ sınıflandırma, özetleme, tercüme ve analizde nasıl yardımcı olur; insanların karar yetkisinin yerine geçmesi veya azınlık görüşlerini bastırması nasıl önlenir?
 7. **Gerçek etki:** Katılımı yalnızca başvuru veya oy sayısıyla değil, sorunların çözümü, insanların deneyimleri ve kararların hesap verebilirliğiyle nasıl değerlendireceğiz?
 
+## Şeffaflık, gizlilik ve çatışan insan hakları — güncel tartışma
+
+[Şeffaflık ve Gizlilik Paradoksu: İnsan Haklarını Korurken Hesap Verebilirliği Sağlamak](transparency-confidentiality-paradox.tr.md) başlıklı ayrıntılı notta, bireyi koruyan gizliliğin hak aramayı nasıl zorlaştırabileceğini ve kamusal açıklamanın üçüncü kişilere nasıl zarar verebileceğini tartışıyoruz. Karşı görüşler, varsayımsal NextVoice olayı, denetlenebilir gizlilik önerisi ve **doğrudan okunabilecek 11 akademik/hukuki/resmî kaynak** yer almaktadır. [İngilizce tartışma ve kaynakça](transparency-confidentiality-paradox.md). Tartışma sonuçlandırılmış değildir; ortak makalenin Discussion bölümüne bağlanmıştır.
+
 ## Çalışma yöntemi
 
 1. **Önce tartışma:** Sorular, karşı görüşler, kaynaklar, paydaşlar, insan hakları ve belirsizlikleri burada ele alırız. README, konunun güncel özetini ve bağlantılarını tutar; kapsamlı tartışmalar için gerektiğinde İngilizce adlı ayrı Markdown notu açılır.
