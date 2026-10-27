@@ -118,3 +118,63 @@ MADDE 7 – (1) Koordinatörlüğün faaliyet alanları; kurumsal dijital dönü
 \(3\) Dijital sistemlerin kamuya açık tanıtım yüzleri ile yetkilendirilmiş kullanıcı çalışma alanları birbirinden ayrılabilir; kimlik doğrulama, rol ve erişim kontrolü sunucu tarafında ve asgari yetki ilkesiyle uygulanır.
 
 \(4\) Koordinatörlük; Üniversitenin tüm akademik ve idari birimlerinde ve görev/yetki sınırları ile gerekli iş birliği mekanizmaları çerçevesinde yerel sahada sorunların ortaya çıktığı noktalara erişebilen yaygın bir çalışma ağı kurabilir.
+
+# ÜÇÜNCÜ BÖLÜM
+
+## Teşkilat ve Yönetişim
+
+## Organizasyon
+
+MADDE 8 – (1) Koordinatörlük; sorumlu Rektör Yardımcısı, Koordinatör, ihtiyaca göre Koordinatör yardımcıları, Yürütme Kurulu, Bilişim ve İnsan Merkezli Dönüşüm Kurulu, birim temsilcileri, süreli proje takımları ve sekretaryadan oluşur.
+
+\(2\) İhtiyaç hâlinde süreli çalışma grupları ve laboratuvarlar Rektörlük onayıyla oluşturulabilir; görev, süre, sorumlular ve beklenen çıktı yazılı olarak belirlenir.
+
+## Sorumlu Rektör Yardımcısı, Koordinatör ve yardımcıları
+
+MADDE 9 – (1) Rektör, Koordinatörlüğün faaliyetlerini gözetmek üzere bir Rektör Yardımcısını görevlendirir.
+
+\(2\) Koordinatör, Üniversite personeli arasından bilişim, dönüşüm, proje yönetimi veya ilgili alanlardaki yetkinlik ve deneyim gözetilerek Rektör tarafından üç yıl için görevlendirilir; yeniden görevlendirilebilir.
+
+\(3\) İhtiyaca göre bir veya birden fazla Koordinatör yardımcısı görevlendirilebilir.
+
+\(4\) Bu görevlendirmeler tek başına kadro, unvan veya mali hak değişikliği doğurmaz.
+
+## Koordinatörün görevleri
+
+MADDE 10 – (1) Koordinatör; Koordinatörlüğü temsil eder, stratejik plan ve yıllık çalışma programını hazırlar, proje portföyünü koordine eder, Yürütme Kurulu ve Bilişim ve İnsan Merkezli Dönüşüm Kurulunun sekretarya ve takip süreçlerini yönetir, birimler arası görev çakışmasını önler, proje takımlarını önerir ve yıllık faaliyet-etki raporunu Rektörlüğe sunar.
+
+\(2\) Koordinatör, sorun ve geri bildirimlerden elde edilen veri temelli analiz ve çözüm raporlarını değerlendirir; uygun gördüğü sorunlar için proje kaydı açarak araştırma, projelendirme ve proje çalışmalarını ayrıca Yürütme Kurulu veya başka bir makamın ön onayına ihtiyaç olmaksızın başlatır ve ilgili kurumlarla çözüm sürecini koordine eder. Proje kapsamında mevzuat gereği yetkili başka bir birim veya makamın kararını gerektiren veri erişimi, bütçe, satın alma, üretim ortamına geçiş, saha uygulaması, kurumlar arası taahhüt veya benzeri işlemler gerekli yetki alınmadan gerçekleştirilemez.
+
+\(3\) Koordinatör; Rektörlüğün onayı, ilgili kurumun talebi ve gerekli protokol, görevlendirme veya yetkilendirme mekanizmaları çerçevesinde, kamu kurumları, mahallî idareler, üniversiteler ve uygun diğer kuruluşlarda kurulması planlanan bilişim ve insan merkezli dönüşüm yapılarının ihtiyaç analizi, organizasyon modeli, görev ve süreç tasarımı, proje sistemi, pilot uygulama, insan merkezli etki ölçümü, izleme ve geliştirme çalışmalarını koordine edebilir. Bu görev başka kurum adına idari işlem, bütçe kullanımı veya hiyerarşik amirlik yetkisi doğurmaz.
+
+\(4\) İlgili mevzuata uygun görevlendirme ve kurumlar arası yükümlülükler saklı kalmak üzere, Koordinatörün bu kapsamda başka bir kurumun kuruluş veya dönüşüm çalışmalarını koordine etmesi Harran Üniversitesindeki Koordinatörlük görevinin kendiliğinden sona ermesi veya başka kurumun personeli hâline gelmesi sonucunu doğurmaz.
+
+\(5\) Koordinatör, ulusal dönüşüm modeli ve Bakanlık Modeline ilişkin yerel, bölgesel ve kurumsal kanıtları, proje sonuçlarını, uzman katkılarını ve ulusal aktarım dosyalarını bütünleştirir.
+
+## Yürütme Kurulu
+
+MADDE 11 – (1) Yürütme Kurulu; sorumlu Rektör Yardımcısı başkanlığında Koordinatör, bir Koordinatör yardımcısı ve Üniversitenin bilişim, veri, kalite/toplumsal katkı, akademik, idari ve öğrenci temsilini sağlayacak üyelerden oluşur. Üyelerin ayrıntılı belirlenmesi Uygulama Usul ve Esaslarında gösterilir.
+
+\(2\) Kurul yılda en az dört kez toplanır; proje portföyü ve öncelikleri, risk sınıfları, pilotlar, açık kaynak ve katkı ilkelerinin uygulanması, yıllık faaliyet ve etki raporu ile kurumsal öğrenme kayıtlarını değerlendirir.
+
+\(3\) Çıkar çatışması bulunan üye ilgili değerlendirme ve oylamaya katılmaz.
+
+## Bilişim ve İnsan Merkezli Dönüşüm Kurulu
+
+MADDE 12 – (1) Kurul; Üniversite içinde veya yerel, bölgesel ve ulusal düzeyde insanı etkileyen sorunları ilgili kurum ve uzmanların katılımıyla ele alan, sabit üyeliği ve icrai karar yetkisi bulunmayan danışma ve iş birliği platformudur.
+
+\(2\) Toplantılar yüz yüze, uzaktan veya hibrit yapılabilir; yurt içinden ve yurt dışından uzmanlar süreli katkı sunabilir.
+
+\(3\) Her çalışma ölçülebilir bir sonuca yönelir ve gerektiğinde sorumlu kurum, hedef, takvim, kaynak, risk ve etki göstergelerini içeren Sonuç ve Eylem Raporuna dönüştürülür.
+
+\(4\) Kurul çıktıları yetkili makamlarca kabul edilmedikçe bağlayıcı idari karar veya bütçe taahhüdü oluşturmaz.
+
+## Birim temsilcileri ve proje takımları
+
+MADDE 13 – (1) Birimler, Koordinatörlük ile iletişimi sağlamak üzere temsilci belirleyebilir.
+
+\(2\) Proje takımları süreli ve disiplinler arası olarak oluşturulur. Proje başlangıcında süreç sahibi, yürütücü, ekip, hak statüsü, risk, kaynak, ölçülebilir insan merkezli çıktı, bakım ve başarı ölçütleri kaydedilir.
+
+\(3\) Projelere; ihtiyaç duyulan uzmanlık, yetkinlik ve katkı doğrultusunda Üniversite içinden veya dışından, yurt içinden veya yurt dışından gerçek kişiler ile kurum ve kuruluş temsilcileri proje bazlı olarak katılabilir. Katılım; ilgili mevzuat, proje şartları ve gerekli sözleşme, protokol, görevlendirme veya kararlar çerçevesinde ücretli, ücretsiz, gönüllü, kurumsal görevlendirme veya diğer uygun katılım modelleriyle gerçekleştirilebilir; bu hüküm tek başına ücret, mali hak, kadro, istihdam veya sürekli görev hakkı doğurmaz.
+
+\(4\) Proje katılımcılarının kimliği, kurumsal ve proje rolleri, erişim kapsamı, yetki süresi ve yetki dayanağı güvenli ve izlenebilir biçimde yönetilir. Proje katılım türü ve katkı alanı proje kayıtlarıyla ilişkilendirilir; erişim yalnızca tanımlı görev ve yetki kapsamında sağlanır.
