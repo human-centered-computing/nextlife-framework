@@ -8,6 +8,8 @@ NextLife unterstützt eine **digitale und menschenzentrierte Transformation**, i
 
 In [**NextAgora**](NextAgora/README.de.md) werden Ideen diskutiert, weiterentwickelt und in wissenschaftlichen Arbeiten oder Projektvorschlägen vertieft. Im [**Human-Centered Universe**](https://github.com/human-centered-computing/human-centered-universe) lassen sich ausgewählte Ideen durch Geschichten und Gedankenexperimente aus verschiedenen Blickwinkeln betrachten. Die dabei gewonnenen Fragen fließen zurück in NextAgora. Fiktive Ergebnisse sind kein empirischer Beleg.
 
+**Benennung:** **NextLife** bezeichnet die menschenzentrierte digitale Plattform und das gesamte Ökosystem. **[NextLife Framework](https://github.com/human-centered-computing/nextlife-framework)** ist dieses GitHub-Repository für gemeinsame Architektur, Modulbeschreibungen, Integrationsregeln und den Übergang von Forschung zur Anwendung. Die meisten Module sind derzeit dokumentierte Konzepte und noch keine laufenden Anwendungen.
+
 ## Arbeitsbereiche
 
 - [NextAgora](NextAgora/README.de.md) — Ideen, Diskussionen, wissenschaftliche Arbeiten und Projekte.
