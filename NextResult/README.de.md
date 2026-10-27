@@ -18,20 +18,22 @@
 ## Stellung im NextLife-System
 
 ```text
-Beteiligung / Rückmeldungen (geplantes NextVoice, NextVote, weitere Kanäle)
-  ├─ 1. Begründete Antwort und Information
-  ├─ 2. NextTask — interne Aufgabe
-  └─ 3. NextProject — Transformationsprojekt
-                        ↓
-NextResult — Überprüfung realer menschenzentrierter Ergebnisse
-  ├─ Ausgangslage und menschliche Ziele
-  ├─ Belege und Erfahrungen Betroffener
-  ├─ Menschenrechte, Barrierefreiheit, Gleichheit und Risiken
-  ├─ Menschliche Beurteilung und Unsicherheit
-  └─ Korrekturvorschläge und erneute Prüfung
-                        ↓
-Ergebnisse zurück an die ursprüngliche Rückmeldung, Entscheidung,
-Aufgabe oder das Projekt
+NextVoice: individuelle Rückmeldungen + menschenzentrierte Messungen
+  └─ Drei getrennte Bewertungen tatsächlicher Rückmeldungen:
+       1. Antwort / Information
+       2. Bei Bedarf NextTask-Aufgabe
+       3. Bei Bedarf genehmigtes NextProject-Vorhaben
+
+NextVote (separat): Gruppenbefragung + zulässige Abstimmung
+NextTask / NextProject: überprüfbare Umsetzungsbelege
+                       ↓
+NextResult: rechtmäßige, methodisch begründete Evidenzverknüpfung
+  individuelle Erfahrungen + Gruppenwerte + Verwaltungsdaten
+  KI-gestützte Analyse → menschliche Prüfung von Nutzen/Rechten/Schäden
+  genehmigte Algorithmusversion → Unsicherheit und Nachprüfung
+                       ↓
+Geschützter Fallbericht → Datenschutzprüfung → sicherer öffentlicher Bericht
+                       ↘ Rückmeldung an Betroffene und Institutionen
 ```
 
 **NextResult ist keine automatisch für jede Rückmeldung erzeugte vierte Maßnahme.** Die ursprünglichen drei Wirkungsdimensionen (Antwort, gegebenenfalls Aufgabe, gegebenenfalls Projekt) bleiben bestehen. NextResult bewertet die daraus entstandenen Resultate abhängig von Bedeutung, Risiken und verfügbarer Evidenz.
