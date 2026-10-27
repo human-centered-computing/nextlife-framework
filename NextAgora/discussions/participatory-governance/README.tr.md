@@ -20,7 +20,7 @@ Bu klasör yeni bir uygulama değil, **NextAgora altında araştırma ve tartı�
 
 **Her geri bildirim üç kez değerlendirilir; ancak her geri bildirim için otomatik olarak görev ve proje açılmaz.** Aynı sorun hem acil görev hem uzun vadeli dönüşüm projesi gerektirebilir. Her karar ve sonuç, kaynak geri bildirime bağlanır.
 
-**Mevcut durum:** Bu depoda henüz `NextVoice/` klasörü veya çalışan bir NextVoice entegrasyonu bulunmuyor. Burada uygulamanın hedeflenen rolü tartışılıyor.
+**Mevcut durum:** [NextVoice uygulama belgeleri](../../../NextVoice/README.tr.md) oluşturuldu; bireysel geri bildirimlerin **yanında insan merkezli etki ölçümü** de kapsamda. Çalışan uygulama veya entegrasyon henüz yoktur.
 
 ### NextVote — Oylama ve ortak karar süreçlerine katılım
 
