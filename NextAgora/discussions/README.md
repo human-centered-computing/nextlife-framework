@@ -4,6 +4,16 @@
 
 Record arguments, counterarguments, evidence, stakeholder positions, unresolved questions, and decisions. Link each discussion to a proposal; maintain dissent rather than rewriting history.
 
+## Discussion workflow and topic index
+
+**The agreed starting point is discussion, not immediate project creation.** Participants examine questions, evidence, arguments, alternatives and disagreements in topic folders. When a reasoned proposal emerges, register and link it under [Ideas](../ideas/README.md). From there, develop an academic manuscript under [Article](../article/README.md), an implementation proposal under [Projects](../projects/README.md), or both. Link outputs back to their originating discussions.
+
+Each topic and subtopic must have a descriptive README explaining its purpose, research questions, contributors/maintenance responsibility (if assigned), source records and next steps. Use a separate named Markdown note for an extensive individual question when needed. The README is an index and current summary, not a raw conversation transcript. GitHub Discussions may be enabled later for broader debate after appropriate access and privacy review; no such feature is assumed active.
+
+### Topic directory
+
+- [Effort and Contribution](effort-and-contribution/README.md) — recognition, traceability, evidence, approval, record integrity and governance of human and AI-assisted contributions. [TR](effort-and-contribution/README.tr.md) · [DE](effort-and-contribution/README.de.md)
+
 [Back to NextAgora](../README.md)
 
 **Status:** Workspace documentation; no research or implementation files have been migrated automatically.
