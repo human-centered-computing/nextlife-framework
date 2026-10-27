@@ -22,6 +22,12 @@ Dies ist der **zentrale Arbeitsbereich für wissenschaftliche Artikel in NextAgo
 - Tatsächliche menschliche Beiträge und KI-Unterstützung dokumentieren. [NextContribution](../../NextContribution/README.md) sowie Richtlinien zu Autorenschaft, Datenschutz und Forschungsethik beachten. Beitragsanerkennung ist nicht identisch mit wissenschaftlicher Autorenschaft.
 - **Dies ist der einzige zentrale Bereich für wissenschaftliche Manuskripte in NextAgora.** Jeder Artikel erhält hier einen eigenen dokumentierten Unterordner.
 
+## Menschenzentrierte Wirkungen als Forschungskriterium
+
+Forschungsartikel zu NextLife sollen nicht nur Antworten, erledigte Aufgaben, Stimmen und Projekte zählen, sondern **tatsächliche Veränderungen für betroffene Menschen** untersuchen. Wo passend, müssen Ausgangslage, Rechte und Zugang, kurz- und langfristiger Nutzen, ungleiche Folgen, unbeabsichtigte Schäden, Unsicherheit der Kausalität und sichere Veröffentlichung bewertet werden. Bei konzeptioneller Forschung sind dies **geplante Prüfmaßstäbe**, keine bereits erhobenen Ergebnisse.
+
+Der [gemeinsame Artikel über Partizipative Governance](participatory-governance-to-institutional-transformation/README.de.md) berücksichtigt NextVoice, NextVote, die drei Bewertungen jeder Rückmeldung sowie [NextResult](../../NextResult/README.de.md) als Schicht für den Nachweis menschlicher Ergebnisse und gegebenenfalls **rechtmäßig anonymisierte/aggregierte öffentliche Berichte**. Das [Forschungsdesign](participatory-governance-to-institutional-transformation/research-design.md) beschreibt die Trennung geschützter Fälle von Veröffentlichungen. **Personendaten und geheime Stimmabgaben werden nicht publiziert.**
+
 ## Artikelverzeichnis
 
 - [Informatik und menschenzentrierte Transformation: Von partizipativer Governance zur institutionellen Transformation](participatory-governance-to-institutional-transformation/README.de.md) — geplante gemeinsame wissenschaftliche Arbeit von Murat und İbrahim mit erster Manuskriptgliederung. [EN](participatory-governance-to-institutional-transformation/README.md) · [TR](participatory-governance-to-institutional-transformation/README.tr.md)
