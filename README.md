@@ -8,6 +8,8 @@ NextLife aims to support human-centered digital transformation by connecting peo
 
 A key research-to-practice loop connects **NextAgora**, where ideas are discussed and developed, with [Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe), where selected ideas can be explored through narrative thought experiments. Insights return to NextAgora for critical discussion before becoming research papers or implementation proposals. Fictional scenarios generate questions, not empirical proof.
 
+**Naming:** **NextLife** is the human-centered digital platform and ecosystem; **[NextLife Framework](https://github.com/human-centered-computing/nextlife-framework)** is this repository for shared architecture, modular application specifications, integration conventions and research-to-practice workspaces. Most modules are currently documented proposals rather than running software.
+
 NextLife is a human-centered digital platform initiative. Development is organized into modular project workspaces.
 
 ## Project Workspaces
