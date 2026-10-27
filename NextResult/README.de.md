@@ -1,0 +1,81 @@
+# NextResult — Menschenzentrierte Ergebnisse und Wirkungsnachweis
+
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+
+**Zweck:** NextResult ist ein geplantes NextLife-Anwendungsmodul, das die **tatsächlichen Auswirkungen** von Rückmeldungen, Entscheidungen, Aufgaben, Projekten und partizipativen Abstimmungen auf Menschen untersucht, evidenzbasiert dokumentiert und die verantwortliche Überprüfung unterstützt. Entscheidend ist nicht nur „Wurde die Maßnahme erledigt?“, sondern **„Was hat sich für die Betroffenen verbessert, wurden Rechte geschützt und wer könnte Schaden erlitten haben?“**
+
+**Status:** Bisher nur Konzept und Dokumentation; noch kein laufender Dienst, keine Datenbank, API oder automatische Integration.
+
+## Tätigkeiten sind keine nachgewiesenen Wirkungen
+
+- **Tätigkeit:** Antworten, abstimmen, Aufgaben verteilen oder Projekte starten.
+- **Output:** Antwort zugestellt, Aufgabe abgeschlossen, Produkt oder Maßnahme bereitgestellt.
+- **Menschliches Ergebnis:** Probleme werden nachweislich verringert, Menschen erhalten gerechteren Zugang, Belastungen sinken oder Rechte werden besser geschützt.
+- **Mögliche negative Folgen:** Ausschluss von Gruppen, Datenschutzverletzungen, Ungleichheit oder neue Belastungen.
+
+**Zahlen abgeschlossener Aufgaben, Projekte oder Abstimmungen belegen allein keinen menschlichen Nutzen.** Fehlende Ausgangsdaten, Messgrenzen und alternative Erklärungen sind offen zu benennen.
+
+## Stellung im NextLife-System
+
+```text
+Beteiligung / Rückmeldungen (geplantes NextVoice, NextVote, weitere Kanäle)
+  ├─ 1. Begründete Antwort und Information
+  ├─ 2. NextTask — interne Aufgabe
+  └─ 3. NextProject — Transformationsprojekt
+                        ↓
+NextResult — Überprüfung realer menschenzentrierter Ergebnisse
+  ├─ Ausgangslage und menschliche Ziele
+  ├─ Belege und Erfahrungen Betroffener
+  ├─ Menschenrechte, Barrierefreiheit, Gleichheit und Risiken
+  ├─ Menschliche Beurteilung und Unsicherheit
+  └─ Korrekturvorschläge und erneute Prüfung
+                        ↓
+Ergebnisse zurück an die ursprüngliche Rückmeldung, Entscheidung,
+Aufgabe oder das Projekt
+```
+
+**NextResult ist keine automatisch für jede Rückmeldung erzeugte vierte Maßnahme.** Die ursprünglichen drei Wirkungsdimensionen (Antwort, gegebenenfalls Aufgabe, gegebenenfalls Projekt) bleiben bestehen. NextResult bewertet die daraus entstandenen Resultate abhängig von Bedeutung, Risiken und verfügbarer Evidenz.
+
+## Vorgeschlagener Prüfablauf
+
+1. **Ursprung verknüpfen:** Rückmeldung, Abstimmung, Aufgabe oder Projekt und die rechtlich verantwortliche Stelle erfassen.
+2. **Menschliche Ziele bestimmen:** Betroffene Gruppen, Verbesserungsbedarf, erwartete Ergebnisse und mögliche Schäden definieren.
+3. **Ausgangslage belegen:** Bedingungen **vor** der Maßnahme nachvollziehbar und rechtmäßig dokumentieren; fehlende Daten offenlegen.
+4. **Belege sammeln:** Geeignete Verwaltungsdaten und freiwillige, zugängliche Erfahrungen betroffener Menschen unter Datenschutz- und Einwilligungsbedingungen auswerten.
+5. **Überprüfen:** Nutzen, Vergleichsdaten, Verteilungseffekte, Grundrechte, alternative Ursachen, Schäden und Unsicherheit durch verantwortliche Menschen beurteilen lassen.
+6. **Zurückmelden:** Begründete Entscheidung dokumentieren: **fortsetzen, korrigieren, neu gestalten, pausieren oder beenden**; Zuständigkeit und erneuten Prüftermin bestimmen.
+
+**Menschenrechte sind verbindliche Grenzen, keine Punkte, die ein hoher Gesamtnutzen ausgleichen kann.** KI darf unterstützend analysieren, aber nicht abschließend über Rechte oder institutionelle Befugnisse entscheiden.
+
+## Vorgeschlagenes Ergebnismodell
+
+- `result_id`, `source_type`, `source_id` und Verknüpfungen zu Rückmeldung, Abstimmung, Aufgabe oder Projekt;
+- zuständige Institution, verantwortliche Person, betroffene Gruppen und Berechtigungen;
+- Zielzustand, Ausgangsdaten, Indikatoren und Prüfzeitraum;
+- nachvollziehbare Datenquellen, Methoden, Erfahrungen, Einschränkungen und Unsicherheit;
+- Menschenrechts-, Barrierefreiheits- und Gleichbehandlungsprüfung sowie dokumentierte Schäden und Widersprüche;
+- menschliche Bewertung, Begründung, Korrekturmaßnahmen und erneuter Prüftermin;
+- Datenschutz, Aufbewahrung, Audit-Verlauf und zulässige Veröffentlichung.
+
+Mögliche Zustände sind **nicht geprüft**, **Prüfung geplant**, **in Prüfung**, **unzureichende Belege**, **Verbesserung gestützt**, **gemischte Ergebnisse**, **Schaden gestützt** und **erneute Prüfung erforderlich**.
+
+## Zuständigkeiten und mögliche Integrationen
+
+| Modul | Aufgabe |
+| --- | --- |
+| Geplantes **NextVoice** | Rückmeldungen erfassen und zulässige Ergebnisse an die Beteiligten zurückmelden |
+| [NextVote](../NextVote/README.md) | Konsultation und zulässige Abstimmungen bei Wahrung des Wahlgeheimnisses |
+| [NextTask](../NextTask/README.md) | Einzelaufgaben und Nachweis ihrer Durchführung |
+| [NextProject](../NextProject/README.de.md) | Institutionelle Transformationsprojekte planen und steuern |
+| **NextResult** | Menschliche Wirkungen, Belege, Schäden und die verantwortliche Überprüfung zusammenführen |
+| [NextReport](../NextReport/README.md), [NextLog](../NextLog/README.md), [NextApproval](../NextApproval/README.md) | Künftig Berichte, Audit-Trail und formale Freigaben unterstützen |
+
+## Wissenschaftlicher Kontext
+
+Grundsatzfragen und Vorlagen werden im Diskussionsthema [Menschenzentrierte Wirkungsbewertung](../NextAgora/discussions/human-centered-impact-assessment/README.de.md) und in dessen [Fallvorlage](../NextAgora/discussions/human-centered-impact-assessment/ASSESSMENT_TEMPLATE.de.md) entwickelt. Der [geplante gemeinsame Artikel von Murat und İbrahim](../NextAgora/article/participatory-governance-to-institutional-transformation/README.de.md) kann diese Architektur untersuchen, ohne eine bereits validierte Software oder Wirkung zu behaupten.
+
+Wissenschaftliche Diskussionen verbleiben in NextAgora; die operative Implementierung wird hier dokumentiert. Neue Unterordner benötigen eine eigene erklärende README und einen Verweis in der übergeordneten Dokumentation. Datenschutz, Teilnahme, Einspruch und menschliche Aufsicht bleiben verbindlich.
+
+**Nächster Schritt:** Gemeinsam mit Betroffenen, Institutionen und Rechtsexperten ein Ergebnismodell, eine zulässige Evaluationsmethodik und Verantwortlichkeiten entwickeln, bevor eine begrenzte Pilotimplementierung begonnen wird.
+
+[NextLife](../README.de.md) · [Wirkungsbewertung in NextAgora](../NextAgora/discussions/human-centered-impact-assessment/README.de.md)
