@@ -37,7 +37,6 @@ Hikâyelerde gözlenen çelişkiler, beklenmedik sonuçlar veya eksik varsayıml
 - [Tartışmalar](discussions/README.md)
 - [Senaryo değerlendirmeleri](scenario-reviews/README.md)
 - [Makale geliştirme](article/README.tr.md) — bilimsel makalelerin tek ana geliştirme alanı; her makale ayrı klasörde.
-- [Önceki araştırma belgeleri](papers/README.tr.md) — eski `papers` alanı korunur; yeni makaleler `article` altında geliştirilir.
 - [Projelendirme](projects/README.md)
 
 ## Klasör ve proje belgelendirme standardı
