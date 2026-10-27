@@ -1,12 +1,12 @@
 # Informatics and Human-Centered Transformation: From Participatory Governance to Institutional Transformation
 
-> **Working academic outline — v0.2 (not submitted).** This is a research plan and manuscript skeleton, not a literature review or set of validated findings. All claims, citations and author approvals must be verified before submission.
+> **Working academic outline — v0.3 (not submitted).** This is a research plan and manuscript skeleton, not a literature review or set of validated findings. All claims, citations and author approvals must be verified before submission.
 
 **Planned collaborators:** Murat; İbrahim. Final authorship order, affiliation, declarations and roles: **to be agreed by both collaborators**.
 
 ## Abstract — draft framework (not final)
 
-This paper proposes to investigate a human-centered approach to participatory institutional governance by connecting structured public or institutional feedback with consultative participation, accountable administrative action, and longer-term transformation. The framework envisions NextVoice as a feedback channel and NextVote as a distinct participation and voting channel, subject to the limits of lawful institutional authority. Every feedback is assessed in three distinct institutional dimensions: a reasoned response, a task if justified, and a structural project if justified and approved. NextVote may separately collect decisions or consultation responses from lawfully eligible individuals or groups. NextResult is proposed as the layer evaluating actual changes for affected people, with public release restricted to safely anonymized or aggregated, lawfully approved outcome reports. The investigation will explore how rights, procedural fairness, transparency, privacy, human oversight and impact evaluation can be embedded in this process. A conceptual model, legal analysis, and evaluation protocol are proposed; **no empirical findings or operational deployment are claimed at this stage**.
+This paper proposes to investigate a human-centered approach to participatory institutional governance by connecting structured public or institutional feedback with consultative participation, accountable administrative action, and longer-term transformation. The framework envisions NextVoice as an individual participation **and human-centered measurement** channel, while NextVote provides both **collective information gathering** from defined groups and authorized voting/decision processes, each subject to applicable legal and institutional authority. Every feedback is assessed in three distinct institutional dimensions: a reasoned response, a task if justified, and a structural project if justified and approved. NextVote may separately collect decisions or consultation responses from lawfully eligible individuals or groups. NextResult is proposed as an evidence-synthesis and **iteratively improved human–AI evaluation** layer, combining legally collected individual experiences, group information and independent implementation data. Responsible human reviewers validate multidimensional outcomes, harms, causal uncertainty and each algorithm version; only appropriately anonymized or aggregated and legally approved findings can be published. The investigation will explore how rights, procedural fairness, transparency, privacy, human oversight and impact evaluation can be embedded in this process. A conceptual model, legal analysis, and evaluation protocol are proposed; **no empirical findings or operational deployment are claimed at this stage**.
 
 **Keywords (provisional):** Participatory governance; human-centered transformation; digital participation; institutional accountability; civic technology; human rights; feedback-to-action.
 
@@ -28,7 +28,9 @@ This paper proposes to investigate a human-centered approach to participatory in
 
 **RQ4:** How can meaningful human and institutional outcomes be evaluated beyond the completion of replies, tasks, projects and votes?
 
-**RQ5:** How can NextResult publish verified human-centered findings in a safe, legally compliant and meaningfully non-identifying form without leaking private feedback or ballot choices?
+**RQ5:** How can NextResult synthesize individual NextVoice measurements, collective NextVote surveys and institutional evidence using an iteratively improved, independently validated human–AI algorithm?
+
+**RQ6:** How can scientifically supported human-centered findings be released safely without disclosing sensitive personal feedback or protected ballot choices?
 
 **Candidate approach:** A design-science / conceptual model supported by comparative and doctrinal legal analysis. A future authorized pilot or expert review may be proposed, but has not been carried out.
 
@@ -36,11 +38,11 @@ This paper proposes to investigate a human-centered approach to participatory in
 
 ### 4.1 NextVoice — Input and reasoned feedback
 
-Capture concerns, proposals, requests and objections through an accessible channel. Consider consent, confidential and anonymous submissions where lawful and useful, identity/role policies, non-digital alternatives, and responses to the source participant. **NextVoice is envisioned, not implemented in this repository.**
+Collect individual concerns, proposals, requests and objections **as well as distinct human-centered measurement records** (baseline/follow-up experiences, service burdens, access, rights concerns, unexpected harms and recurrence) through accessible channels. A measurement response need not be a new complaint. Consider lawful purpose, consent where relevant, protected identity/role records, non-digital alternatives and communication back to the participant. **NextVoice is envisioned, not implemented in this repository.**
 
 ### 4.2 NextVote — Deliberation and voting
 
-NextVote may collect views or decisions of **specific lawfully eligible people or groups**; define the selection rule, competence and legitimate decision purpose before inviting participants. Separate consultations, non-binding preference polls, participatory budgeting/priority discussions (where permitted), and legally binding votes. Before any vote, specify competence, eligibility, secrecy as required, decision rules, audits and appeals. **The module is a documentation workspace; no working election implementation is claimed.**
+NextVote has **two distinct modes**: (1) structured collective information gathering, such as targeted group surveys, common questions and before/after measurements, and (2) consultative or legally binding decisions/votes by eligible persons or groups under pre-established lawful rules. Record sampling, representativeness and nonresponse for surveys; define eligibility, competence, secrecy and legitimate decision purpose before voting. Separate consultations, non-binding preference polls, participatory budgeting/priority discussions (where permitted), and legally binding votes. Before any vote, specify competence, eligibility, secrecy as required, decision rules, audits and appeals. **The module is a documentation workspace; no working election implementation is claimed.**
 
 ### 4.3 Three-impact feedback model
 
@@ -58,13 +60,17 @@ All three outcomes are assessed for each feedback, but **they need not all resul
 
 ### 4.5 NextResult — Human-centered outcomes and evidence verification (proposed)
 
-The proposed [NextResult](../../../NextResult/README.md) component evaluates whether actions and institutional changes **actually improved human outcomes** rather than merely meeting administrative milestones. It would link baseline evidence, affected people's experiences, rights/accessibility checks, unintended harms, human reviewer decisions, corrective measures and reassessment to their originating feedback, vote, task or project. NextResult **does not create a fourth mandatory feedback action**: it is a cross-cutting verification layer over the three assessed impact tracks. This module is currently a documentation proposal, and no empirical validation or production integration is claimed. Evaluation definitions and objections are developed in the [Human-Centered Impact Assessment discussion](../../discussions/human-centered-impact-assessment/README.md).
+The proposed [NextResult](../../../NextResult/README.md) component combines **lawfully collected NextVoice individual measurements**, **NextVote collective survey/decision records** (never identifiable secret ballot choices), and independently verifiable NextTask/NextProject evidence to evaluate whether actions **actually improved human outcomes** rather than merely meeting administrative milestones. It would link baseline evidence, affected people's experiences, rights/accessibility checks, unintended harms, human reviewer decisions, corrective measures and reassessment to their originating feedback, vote, task or project. NextResult **does not create a fourth mandatory feedback action**: it is a cross-cutting verification layer over the three assessed impact tracks. This module is currently a documentation proposal, and no empirical validation or production integration is claimed. Evaluation definitions and objections are developed in the [Human-Centered Impact Assessment discussion](../../discussions/human-centered-impact-assessment/README.md).
 
 ### 4.6 Protected evidence versus public NextResult reports (proposed)
 
 **Protected internal record:** Identifiable or sensitive NextVoice submissions, internal task/project links, evidence, detailed human-outcome assessments and individual secret ballots where applicable stay behind access controls. Preserve institutionally accountable traceability without exposing persons publicly.
 
 **Public result:** NextResult may generate a separate **non-identifying release identifier** and publish an evidence-based, safely aggregated/anonymized summary with baseline/follow-up comparisons, method, uncertainty, rights/harm findings and corrections **only after legal authority, re-identification-risk analysis and accountable human approval**. Small groups, exact dates/locations, rare incidents, repeated releases and outside datasets can permit identity inference even when names are removed. Suppress or generalize details, or do not publish when protection cannot be ensured. Pseudonymization and hash-based identifiers alone are not anonymization. See the [NextResult publication policy](../../../NextResult/PUBLICATION_POLICY.md) and [research design](research-design.md). No publication mechanism is implemented or tested.
+
+### 4.7 Human–AI co-development and algorithm validation (proposed)
+
+The impact assessment algorithm is designed as a **continuously scrutinized, versioned human–AI collaboration**, not an autonomous welfare-scoring authority. Affected people and human specialists co-define relevant outcomes, safeguards and assessment criteria. AI may assist multilingual analysis, classification, qualitative coding, pattern discovery and uncertainty summaries; human reviewers verify evidence, compare alternative explanations and examine disparate harms. Algorithm changes require offline testing, independent review, fairness/privacy checks, documented human approval, release versions, rollback and possible re-evaluation of old results. A numerical estimate is not causal proof without appropriate methods and evidence. [Algorithm and validation protocol](../../../NextResult/EVALUATION_ALGORITHM.md).
 
 ## 5. Legal, Social and Ethical Analysis
 
