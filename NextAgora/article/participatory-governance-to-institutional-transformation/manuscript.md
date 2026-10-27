@@ -107,7 +107,25 @@ Use study designs proportionate to institutional authority and available evidenc
 
 ## 7. Discussion
 
-**To develop after review and/or evidence:** transferability, authority constraints, costs and capacity, risk of performative participation, AI-induced bias, exclusion, resistance to change, and how dissent remains visible.
+### 7.1 The transparency–confidentiality and human-rights paradox (conceptual)
+
+The proposed governance model must not equate more public information with greater justice in every case. **Rights-protective confidentiality** may secure complainants' safety, private life, and freedom to participate, while the same restriction can impede access to information, effective remedy, and institutional accountability. Conversely, unqualified publication can expose private persons and third parties who did not choose to disclose their data. Research on organizational transparency describes circumstances in which increased observation may prompt concealment and reduce learning (Bernstein, 2012); these organizational findings motivate a hypothesis rather than demonstrating an effect within NextAgora. Contextual integrity theory further suggests that privacy depends on the appropriateness of information flows within a given social context (Nissenbaum, 2004).
+
+The most demanding conflict arises when an individual **asks to disclose their own story**, but the narrative also contains data about others. Neither the narrator's autonomy nor the institution's invocation of third-party privacy should automatically prevail. The analysis should distinguish verified and unverified allegations, public-interest facts, unnecessary identifiers, third-party risks, procedural fairness and applicable disclosure duties. Human-rights jurisprudence requires context-specific balancing between private life and expression rather than assuming either right is absolute; compare *Von Hannover v. Germany* (ECtHR, 2004) and the Turkish Constitutional Court's *Ayhan Deniz and Others* decision (2023).
+
+### 7.2 Reviewable confidentiality as a candidate safeguard
+
+A proposed **reviewable confidentiality** approach separates restricted underlying evidence from public reasoning and lawfully releasable, non-identifying outcomes. It compares full lawful release, partial redaction, sufficiently safe aggregation, limited lawful independent review, and justified non-publication. Each decision should record its legal basis, necessity, scope, foreseeable harms, conflicts of interest, reviewability, remedies and correction pathway. A newly established ethics panel does not displace legally competent authorities or courts. An affected person's wish to publicize information does not, by itself, authorize disclosure of other people's protected records. OECD deliberative-process principles inform the participatory governance of *general standards*, not majority-rule exceptions to individual rights.
+
+For the NextLife architecture, **NextVoice** must protect contributors and third parties while collecting purpose-limited impact measurements; **NextVote** must distinguish permissible public consultation from binding legal competence and protect ballot secrecy; **NextResult** must make its methods, uncertainties, failures and safely publishable results open to scrutiny without asserting that pseudonymization is anonymization. **NextAI** can assist risk flagging and summaries, but no AI output should autonomously authorize release or secrecy. The evaluation should test whether these procedures improve willingness to report and public accountability without increasing unjustified suppression or re-identification harms.
+
+### 7.3 Open questions and research limits
+
+The paradox is intentionally **not resolved** by a universal transparency score or a fixed hierarchy among rights. Further questions include: Who carries the burden of justifying secrecy? Who reviews an ethics board when it is conflicted? How is an accused person's procedural fairness preserved alongside source protection? Can independent verification of restricted evidence be sufficient to support public NextResult claims? When does privacy language become a pretext for institutional concealment? These questions must be studied within a defined jurisdiction using applicable law, case-based ethical review, design alternatives, and—only with authorization—empirical testing.
+
+The originating NextAgora [English discussion with an annotated 11-source reading list](../../discussions/participatory-governance/transparency-confidentiality-paradox.md) and [Turkish discussion and links](../../discussions/participatory-governance/transparency-confidentiality-paradox.tr.md) preserve the dilemma, dissent, hypothetical case, legal sources and unresolved issues. The underlying framework remains conceptual: no observed outcomes, permissions, or implementation are claimed.
+
+**Other discussion topics pending review or evidence:** transferability, costs and institutional capacity, performative participation, AI-induced bias, exclusion, resistance to change, and the visibility of minority dissent.
 
 ## 8. Conclusion and Future Work
 
@@ -115,7 +133,20 @@ Use study designs proportionate to institutional authority and available evidenc
 
 ## References
 
-**Pending literature search and source verification.** No references are asserted yet.
+**Selected readings verified for the conceptual discussion; complete literature review, full case-law analysis and journal formatting remain pending.** These references support background arguments, not empirical efficacy claims about the proposed framework.
+
+1. Bernstein, E. S. (2012). The transparency paradox: A role for privacy in organizational learning and operational control. *Administrative Science Quarterly, 57*(2), 181–216. [DOI](https://doi.org/10.1177/0001839212453028) · [Harvard open record](https://dash.harvard.edu/entities/publication/73120378-fdcc-6bd4-e053-0100007fdf3b).
+2. Nissenbaum, H. (2004). Privacy as contextual integrity. *Washington Law Review, 79*, 119–157. [Journal / free text](https://digitalcommons.law.uw.edu/wlr/vol79/iss1/10/).
+3. OECD. (2020). *Innovative Citizen Participation and New Democratic Institutions: Catching the Deliberative Wave.* [Official report](https://www.oecd.org/en/publications/innovative-citizen-participation-and-new-democratic-institutions_339306da-en.html).
+4. European Court of Human Rights. (2004). *Von Hannover v. Germany* (no. 59320/00). [HUDOC judgment](https://hudoc.echr.coe.int/?i=001-61853).
+5. Constitutional Court of Türkiye. (2023). *Ayhan Deniz and Others* (application no. 2019/10975, judgment 14 June 2023). [Court's Turkish case summary](https://anayasa.gov.tr/tr/haberler/bireysel-basvuru-basin-duyurulari/is-sozlesmesinin-feshi-nedeniyle-ozel-hayata-saygi-hakkinin-ve-ifade-ozgurlugunun-ihlal-edilmesi).
+6. Republic of Türkiye. *Law No. 4982 on the Right to Information.* [TBMM](https://www.tbmm.gov.tr/Yasama/Kanun/f72877bd-9d2f-037b-e050-007f01005610).
+7. Republic of Türkiye. *Law No. 6698 on the Protection of Personal Data* (as amended). [Government-hosted legislation](https://www.aile.gov.tr/kvkk/mevzuat/) · [KVKK anonymization guidance](https://www.kvkk.gov.tr/Icerik/2038/kisisel-verilerin-silinmesi-yok-edilmesi-veya-anonim-hale-getirilmesi).
+8. European Union. (2016). *Regulation (EU) 2016/679 (GDPR).* [EUR-Lex](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679).
+9. NIST. (2023). *Artificial Intelligence Risk Management Framework (AI RMF 1.0).* [Official report](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10).
+10. Council of Europe. (2024). *Framework Convention on Artificial Intelligence and Human Rights, Democracy and the Rule of Law (CETS 225).* [Treaty overview](https://www.coe.int/en/web/artificial-intelligence/the-framework-convention-on-artificial-intelligence).
+
+See the [annotated discussion bibliography](../../discussions/participatory-governance/transparency-confidentiality-paradox.md#reading-list-and-verified-links) for reading purposes and limitations.
 
 ## Author Contributions, Ethics and AI Assistance
 
