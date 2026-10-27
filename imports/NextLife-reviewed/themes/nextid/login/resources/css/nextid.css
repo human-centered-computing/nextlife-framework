@@ -1,0 +1,376 @@
+:root {
+  --nextid-ink: #0f172a;
+  --nextid-ink-soft: #334155;
+  --nextid-muted: #64748b;
+  --nextid-primary: #087f76;
+  --nextid-primary-hover: #065f59;
+  --nextid-accent: #5eead4;
+  --nextid-surface: #ffffff;
+  --nextid-surface-soft: #f8fafc;
+  --nextid-border: #d7e0e8;
+  --nextid-danger: #b91c1c;
+  --nextid-focus: rgba(13, 148, 136, 0.28);
+  --nextid-shadow: 0 28px 80px rgba(2, 8, 23, 0.38);
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body,
+.login-pf {
+  min-height: 100vh !important;
+  margin: 0;
+  color: var(--nextid-ink);
+  background:
+    radial-gradient(circle at 10% 10%, rgba(94, 234, 212, 0.15), transparent 27rem),
+    radial-gradient(circle at 88% 88%, rgba(20, 184, 166, 0.2), transparent 31rem),
+    linear-gradient(145deg, #07101d 0%, #111c2e 52%, #103f3d 100%) !important;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif !important;
+}
+
+.login-pf-page,
+.pf-v5-c-login {
+  min-height: 100vh !important;
+}
+
+.pf-v5-c-login {
+  align-items: center;
+  padding: 32px 24px;
+}
+
+.pf-v5-c-login__container {
+  width: min(1060px, 100%) !important;
+  min-height: auto !important;
+  margin: auto !important;
+  align-items: center !important;
+  grid-template-columns: minmax(0, 520px) minmax(300px, 1fr) !important;
+  gap: clamp(48px, 7vw, 92px) !important;
+}
+
+#kc-header {
+  width: 100% !important;
+  margin: 0 !important;
+  align-self: center !important;
+}
+
+#kc-header-wrapper {
+  padding: 0 !important;
+  color: #ffffff;
+  font-size: 0 !important;
+  text-align: left !important;
+}
+
+#kc-header-wrapper::before {
+  content: "";
+  display: block;
+  width: min(390px, 100%);
+  height: 104px;
+  margin: 0 0 22px;
+  background: #ffffff url("../img/nextid-logo.svg") center / calc(100% - 44px) auto no-repeat;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 20px;
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.24);
+}
+
+#kc-header-wrapper::after {
+  content: "NextID Merkezi Giriş Sistemi";
+  display: block;
+  color: #ffffff;
+  font-size: clamp(22px, 2.4vw, 30px);
+  font-weight: 760;
+  line-height: 1.22;
+  letter-spacing: -0.5px;
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+.card-pf,
+.pf-v5-c-login__main {
+  width: 100% !important;
+  max-width: 520px !important;
+  min-height: auto !important;
+  color: var(--nextid-ink) !important;
+  background: var(--nextid-surface) !important;
+  border: 1px solid rgba(255, 255, 255, 0.82) !important;
+  border-radius: 24px !important;
+  box-shadow: var(--nextid-shadow) !important;
+  overflow: hidden !important;
+}
+
+#kc-content,
+#kc-content-wrapper,
+.pf-v5-c-login__main-body {
+  color: var(--nextid-ink) !important;
+  background-color: var(--nextid-surface) !important;
+}
+
+.pf-v5-c-login__main-header,
+.pf-v5-c-login__main-body {
+  padding-right: clamp(28px, 4vw, 48px) !important;
+  padding-left: clamp(28px, 4vw, 48px) !important;
+}
+
+.pf-v5-c-login__main-header {
+  padding-top: 42px !important;
+}
+
+.pf-v5-c-login__main-body {
+  padding-bottom: 42px !important;
+}
+
+#kc-page-title,
+.pf-v5-c-title {
+  color: var(--nextid-ink) !important;
+  font-size: clamp(25px, 3vw, 32px) !important;
+  font-weight: 760 !important;
+  line-height: 1.15 !important;
+  letter-spacing: -0.65px !important;
+}
+
+#kc-info,
+#kc-info-wrapper,
+.instruction,
+.subtitle,
+.pf-v5-c-form__helper-text,
+.pf-v5-c-helper-text {
+  color: var(--nextid-muted) !important;
+}
+
+label,
+.pf-v5-c-form__label-text {
+  color: var(--nextid-ink-soft) !important;
+  font-weight: 650 !important;
+}
+
+select,
+input[type="text"],
+input[type="password"],
+input[type="email"],
+.pf-v5-c-form-control {
+  min-height: 48px !important;
+  color: var(--nextid-ink) !important;
+  background-color: #ffffff !important;
+  border: 1px solid var(--nextid-border) !important;
+  border-radius: 12px !important;
+  box-shadow: none !important;
+}
+
+select {
+  width: 100%;
+  padding: 0 38px 0 12px;
+  color-scheme: light;
+}
+
+input::placeholder {
+  color: #94a3b8 !important;
+  opacity: 1;
+}
+
+select:focus,
+input[type="text"]:focus,
+input[type="password"]:focus,
+input[type="email"]:focus,
+.pf-v5-c-form-control:focus-within {
+  border-color: #0d9488 !important;
+  box-shadow: 0 0 0 3px var(--nextid-focus) !important;
+  outline: none !important;
+}
+
+input[type="submit"],
+button[type="submit"],
+.pf-v5-c-button.pf-m-primary,
+#kc-login {
+  width: 100% !important;
+  min-height: 50px !important;
+  color: #ffffff !important;
+  background: linear-gradient(135deg, var(--nextid-primary), var(--nextid-primary-hover)) !important;
+  border: 1px solid var(--nextid-primary-hover) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 10px 24px rgba(15, 118, 110, 0.26) !important;
+  font-weight: 750 !important;
+  letter-spacing: 0.1px !important;
+  transition: background 0.18s ease, box-shadow 0.18s ease, transform 0.18s ease !important;
+}
+
+input[type="submit"]:hover,
+button[type="submit"]:hover,
+.pf-v5-c-button.pf-m-primary:hover,
+#kc-login:hover {
+  background: linear-gradient(135deg, #0d6f68, #134e4a) !important;
+  box-shadow: 0 12px 28px rgba(15, 118, 110, 0.34) !important;
+  transform: translateY(-1px);
+}
+
+a,
+.pf-v5-c-button.pf-m-link {
+  color: var(--nextid-primary) !important;
+  font-weight: 650 !important;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+a:hover,
+.pf-v5-c-button.pf-m-link:hover {
+  color: var(--nextid-primary-hover) !important;
+}
+
+:focus-visible {
+  outline: 3px solid var(--nextid-accent) !important;
+  outline-offset: 2px !important;
+}
+
+input[type="checkbox"] {
+  accent-color: var(--nextid-primary);
+}
+
+.pf-v5-c-check__label {
+  color: var(--nextid-ink-soft) !important;
+}
+
+.pf-v5-c-alert,
+.alert {
+  border-radius: 12px !important;
+}
+
+.pf-v5-c-alert.pf-m-danger,
+.alert-error {
+  color: #7f1d1d !important;
+  background-color: #fef2f2 !important;
+  border-left: 5px solid var(--nextid-danger) !important;
+}
+
+.pf-v5-c-input-group button,
+.pf-c-input-group button {
+  min-width: 48px;
+  color: #ffffff !important;
+  background-color: var(--nextid-ink-soft) !important;
+  border-radius: 0 11px 11px 0 !important;
+}
+
+#kc-info-wrapper {
+  color: var(--nextid-muted) !important;
+  background: var(--nextid-surface-soft) !important;
+  border-top: 1px solid var(--nextid-border) !important;
+}
+
+#kc-social-providers {
+  margin-top: 26px !important;
+}
+
+#kc-social-providers hr {
+  margin: 0 0 22px !important;
+  border-color: #e2e8f0 !important;
+}
+
+#kc-social-providers ul {
+  display: grid !important;
+  gap: 10px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+#kc-social-providers li {
+  padding: 0 !important;
+  list-style: none !important;
+}
+
+#kc-social-providers .pf-v5-c-button {
+  position: relative;
+  justify-content: center !important;
+  min-height: 48px !important;
+  padding: 10px 44px !important;
+  color: var(--nextid-ink-soft) !important;
+  background: #ffffff !important;
+  border: 1px solid var(--nextid-border) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.04) !important;
+  font-weight: 680 !important;
+  text-decoration: none !important;
+}
+
+#kc-social-providers .pf-v5-c-button:hover {
+  color: var(--nextid-primary-hover) !important;
+  background: #f8fffe !important;
+  border-color: #5eead4 !important;
+  box-shadow: 0 8px 20px rgba(15, 118, 110, 0.1) !important;
+  transform: translateY(-1px);
+}
+
+#kc-social-providers svg {
+  position: absolute !important;
+  top: 50% !important;
+  left: 16px !important;
+  width: 22px !important;
+  height: 22px !important;
+  max-width: 22px !important;
+  max-height: 22px !important;
+  transform: translateY(-50%) !important;
+  flex: 0 0 22px !important;
+}
+
+#kc-locale {
+  margin-left: auto !important;
+}
+
+@media (max-width: 768px) {
+  .pf-v5-c-login {
+    padding: 22px 14px;
+  }
+
+  .pf-v5-c-login__container {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 22px !important;
+  }
+
+  #kc-header {
+    order: -1;
+    max-width: 520px;
+  }
+
+  #kc-header-wrapper {
+    text-align: center !important;
+  }
+
+  #kc-header-wrapper::before {
+    width: min(320px, 82vw);
+    height: 78px;
+    margin: 0 auto 12px;
+    border-radius: 15px;
+    background-size: calc(100% - 34px) auto;
+  }
+
+  #kc-header-wrapper::after {
+    font-size: 19px;
+  }
+
+  .card-pf,
+  .pf-v5-c-login__main {
+    margin: 0 !important;
+    border-radius: 19px !important;
+  }
+
+  .pf-v5-c-login__main-header,
+  .pf-v5-c-login__main-body {
+    padding-right: 24px !important;
+    padding-left: 24px !important;
+  }
+
+  .pf-v5-c-login__main-header {
+    padding-top: 30px !important;
+  }
+
+  .pf-v5-c-login__main-body {
+    padding-bottom: 30px !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}
