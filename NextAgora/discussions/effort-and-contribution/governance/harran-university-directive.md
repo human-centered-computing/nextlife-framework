@@ -298,3 +298,29 @@ MADDE 22 – (1) Bu Yönergenin uygulanmasına ilişkin süreç, sorumluluk, ona
 MADDE 23 – (1) Üniversite bünyesinde mevcut bulunan Bilişim Koordinatörlüğü, bu Yönergenin yürürlüğe girmesiyle yeniden yapılandırılarak Bilişim ve İnsan Merkezli Dönüşüm Koordinatörlüğü adıyla aktif hâle getirilir. Bu düzenleme yeni bir idari birim kurulması niteliğinde olmayıp mevcut koordinatörlüğün ad, görev alanı ve çalışma modelinin dönüştürülmesidir.
 
 \(2\) Mevcut Bilişim Koordinatörlüğüne ait varsa devam eden veya önceki dönemde oluşturulmuş çalışma, proje, kayıt, doküman, teknik varlık ve uygun diğer süreçler; ilgili mevzuat, hak ve yükümlülükler saklı kalmak üzere yeniden faaliyete geçirilen Koordinatörlük bünyesinde değerlendirilir ve sürdürülecek olanlar altı ay içinde bu Yönergeye uyarlanır.
+
+\(3\) Ad ve görev alanı değişikliği tek başına mevcut görevlendirmeleri sona erdirmez. Mevcut görevlendirmeler, yetkili makamca aksi kararlaştırılmadıkça kendi süreleri ve hukuki dayanakları çerçevesinde devam eder.
+
+\(4\) Sorumlu Rektör Yardımcısı, Yürütme Kurulu ve sekretarya üç ay içinde görevlendirilir; ilk Uygulama Usul ve Esasları Yürütme Kurulunun oluşturulmasını izleyen üç ay içinde Rektörlük onayına sunulur.
+
+\(5\) Mevcut projeler altı ay içinde insan merkezli çıktı, ölçüm planı, hak statüsü ve değişmez katkı geçmişi bakımından gözden geçirilir; doğrulanamayan geçmiş kayıtlar varsayımla tamamlanamaz.
+
+## Hüküm bulunmayan hâller
+
+MADDE 24 – (1) Bu Yönergede hüküm bulunmayan hâllerde ilgili mevzuat ile Üniversitenin yetkili kurul ve makamlarının kararları uygulanır.
+
+## Yürürlük
+
+MADDE 25 – (1) Bu Yönerge Harran Üniversitesi Senatosu tarafından kabul edildiği tarihte yürürlüğe girer.
+
+## Yürütme
+
+MADDE 26 – (1) Bu Yönerge hükümlerini Harran Üniversitesi Rektörü yürütür.
+
+# EK — ÜÇ KATMANLI DÜZENLEME YAPISI
+
+| **Belge**                  | **Onay / Yetki**                              | **Düzenlediği alan**                                                                                                                  |
+|----------------------------|-----------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------|
+| Yönerge                    | Senato                                        | Kuruluş, organlar, temel ilkeler, yetki sınırları ve kalıcı yönetişim kuralları                                                       |
+| Uygulama Usul ve Esasları  | Yürütme Kurulunca hazırlanır; Rektörlük onayı | Proje akışı, risk, onay, kayıt, etki, şeffaflık, açık kaynak, iş birliği ve kontrol süreçleri                                         |
+| Teknik Rehber ve Şablonlar | Koordinatörlük                                | Dijital sistemlerin teknik mimarisi, uygulama sorumlulukları, proje/geliştirme standartları, kayıt, erişim, ölçüm, form ve şablonlar. |
