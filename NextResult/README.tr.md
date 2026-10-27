@@ -58,6 +58,14 @@ Sonuçlar kaynak geri bildirime, oylamaya, göreve veya projeye geri bağlanır.
 
 Örnek durumlar: **değerlendirilmedi**, **değerlendirme planlandı**, **inceleniyor**, **kanıt yetersiz**, **iyileşme kanıtla destekleniyor**, **karma sonuç**, **zarar destekleniyor**, **yeniden inceleme gerekli**.
 
+## Anonim insan merkezli sonuçların kamuya açıklanması
+
+NextResult'da **iki ayrı veri alanı** bulunması planlanır: (1) yalnızca yetkili kurum ve değerlendiricilerin erişebileceği kişisel veri, ham kanıt ve ayrıntılı sonuçlar; (2) hukuken uygun ve yeniden tanımlama riski denetlenmiş **anonim/toplulaştırılmış kamusal sonuçlar**. Kamuya açık kayıtlar, bireylerin başvuru numaralarını, gizli oylarını veya kişisel bilgilerine ulaşmayı sağlayan eşleştirmeleri içermeyecektir.
+
+**Yayın süreci:** Hukuki amaç ve yetki → veri minimizasyonu → küçük gruplar ve dış veriyle eşleştirme dâhil **yeniden tanımlama risk analizi** → güvenli toplulaştırma/genelleştirme/bastırma → içerik, insan hakları ve doğruluk denetimi → **yetkili insan onayı** → sürümlü yayın, itiraz ve düzeltme. Yeterince güvenli bir anonim çıktı sağlanamıyorsa **tekil vaka kamuya yayımlanmaz**. Yalnızca isim silmek veya hash kullanmak anonimleştirme değildir.
+
+**Yayın ilkeleri:** [PUBLICATION_POLICY.tr.md](PUBLICATION_POLICY.tr.md) · [EN](PUBLICATION_POLICY.md) · [DE](PUBLICATION_POLICY.de.md). **Henüz çalışan bir anonim yayın altyapısı yoktur.** NextResult kamusal ham başvuru arşivi değildir; gerçek etkilerin incelenmesi ve yalnızca güvenli sonuçların paylaşılması için planlanmıştır.
+
 ## Modüllerle görev ayrımı
 
 | Yapı | Sorumluluk |
