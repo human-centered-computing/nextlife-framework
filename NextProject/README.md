@@ -1,0 +1,73 @@
+# NextProject — Institutional Transformation and Project Delivery
+
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+
+**Purpose:** NextProject is the proposed NextLife application for turning validated, structural needs and stakeholder feedback into accountable institutional transformation projects. It owns the **project lifecycle**, not the intake or routine task queues.
+
+## Three impacts of every feedback
+
+Every feedback record must expose **three evaluated impact tracks**. Each track has its own status, evidence, rationale, assigned responsibility, and an outcome visible to the authorized requester:
+
+| Impact | Action | Primary responsibility | Rule |
+| --- | --- | --- | --- |
+| **1. Response / information** | Acknowledge the feedback, explain what is known and what will happen; communicate the eventual result. | Feedback intake / responsible unit | Always assessed, with a meaningful response and follow-up. |
+| **2. Institutional task** | Where the issue is solvable through existing authority and resources, create one or more assigned, time-bound tasks. | [NextTask](../NextTask/README.md) | Create when warranted; otherwise record why no task is needed. |
+| **3. Transformation project** | Where the cause is structural, recurring or requires process, policy, technology or organizational change, evaluate and launch a project subject to authorization. | **NextProject** | Create when warranted and approved; otherwise record why no project is needed. |
+
+**Three impacts are three required assessments, not three automatically created actions.** A simple information request must not generate artificial tasks or projects. A recurring issue may generate both tasks for immediate mitigation **and** a longer-term transformation project. A single project can consolidate multiple related feedback records, without merging away their sources and individual responses.
+
+### Example
+
+Feedback: *"Our building floods repeatedly during rain."*
+
+1. **Response:** Confirm receipt, explain known conditions, responsible unit, next review and status.
+2. **Task:** Assign site inspection, drain cleaning or temporary protection with due dates; report what was actually done.
+3. **Project:** If the underlying cause is inadequate infrastructure, prepare and seek approval for a permanent drainage redesign with scope, budget, owner, milestones, risk and measurable results.
+
+## Workflow and system boundaries
+
+```text
+Feedback (future NextVoice intake, NextForm or other authorized channel)
+   ├── Response / information → recorded communication and follow-up
+   ├── Task assessment → NextTask → execution and outcome
+   └── Project assessment → NextProject → approval → delivery → impact evaluation
+                ↘ all three tracks report back to the original feedback
+```
+
+- **Feedback intake:** The envisioned **NextVoice** module would capture feedback. It is not yet present as a folder in this repository; existing inputs may be described generically and must not be presented as a deployed integration.
+- **NextTask:** Owns small, actionable assignments and deadlines. A NextProject project can create tasks in NextTask, but task ownership and project governance remain distinct.
+- **NextProject:** Owns project intake, prioritization, feasibility, sponsorship, budget assumptions, approvals, implementation, risk, change control and post-implementation measurement.
+- **NextApproval / NextFlow:** Proposed integrations for authorization, conflict-of-interest checks, routing and workflow; not wired in this repository.
+- **NextLog / NextReport / NextContribution:** Proposed audit trail, outcome reporting and evidenced contribution recognition. Keep privacy controls and attribution review.
+- **NextAgora:** The research-oriented [projects workspace](../NextAgora/projects/README.md) holds drafts and exploratory proposals, **not** the live operational project register. A mature research proposal may be referenced by a NextProject project without copying its history.
+
+## Minimum feedback-to-impact record
+
+- **Feedback:** Stable identifier, submission channel, consent/visibility, category, affected people and organizations, urgency, submission date, assigned unit.
+- **Response impact:** Status, responder, acknowledgment, reasoned response, notification timestamps, citizen follow-up.
+- **Task impact:** Assessment status, reason for creating or declining tasks, linked task IDs, owner, due date, completion evidence.
+- **Project impact:** Assessment status, structural root cause, reason for approval/rejection, linked project IDs, sponsor, funding/approval status, milestones and measurable human outcomes.
+- **Accountability:** Audit trail for each decision, revisions and appeals; links to supporting evidence, data minimization, access control and human oversight.
+
+For all three assessments, initial status is **pending evaluation**. Each is closed only by a documented decision; “not needed” is a valid result for task or project assessment. Completing a task does not, by itself, settle the original feedback or demonstrate structural improvement.
+
+## Proposed NextProject lifecycle
+
+1. **Candidate:** Connect one or more original feedback records; describe the recurring/structural problem.
+2. **Assessment:** Identify affected groups, root causes, alternatives, feasibility, risks, human rights and accessibility implications.
+3. **Approval and planning:** Designate an accountable owner; approve scope, resources, milestones and success indicators, subject to institutional authority.
+4. **Delivery:** Coordinate milestones and project-generated tasks through NextTask; document decisions and changes.
+5. **Impact assessment:** Verify with affected people whether the underlying issue improved, and record unintended effects.
+6. **Closure or iteration:** Report results back to every originating feedback record; reopen or revise if needed.
+
+### First measurable indicators
+
+Response quality and timeliness; share of feedback with documented task/project assessments; task completion and verified results; recurrence of the original problem; affected people's reported outcomes; projects delivered with post-implementation evaluation. **Do not equate activity volume with human benefit.**
+
+## Documentation and status
+
+This README is the authoritative explanation of the `NextProject/` folder. All future subfolders need their own descriptive README and a link from their parent. English is the canonical documentation language; Turkish and German versions are maintained here.
+
+**Status: proposed architecture and documentation only.** No NextProject service, database, API, authorization rule, NextVoice integration, or automatic feedback-to-task/project creation is implemented in this repository.
+
+[NextLife overview](../README.md) · [NextTask](../NextTask/README.md) · [NextAgora projects](../NextAgora/projects/README.md)
