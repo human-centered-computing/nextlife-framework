@@ -58,6 +58,16 @@ The names indicate an **intended joint article**, not confirmed submission-ready
 - [NextAgora ideas](../../ideas/README.md) — an explicit idea proposal and stable identifier may be registered as the conceptual model matures.
 - [NextContribution](../../../NextContribution/README.md) — evidence-based contributor recognition and authorship distinction.
 
+## Refined individual / collective evidence and human–AI learning model
+
+**NextVoice is not limited to reporting complaints or solutions.** It also collects people's first-hand, purpose-specific **human-centered evidence** (for example, baseline/follow-up experience, burden, access, fairness and harm) as a distinct measurement input. [NextVoice specification](../../../NextVoice/README.md).
+
+**NextVote has two modes:** **(a)** structured group information collection/consultation and **(b)** authorized voting and collective decisions by lawfully defined eligible persons/groups. A group survey is not automatically a legally binding vote; secret individual ballots are never linked to identifiable personal experiences. [NextVote specification](../../../NextVote/README.md).
+
+**NextResult is the joint evidence-evaluation and learning layer:** It triangulates lawful NextVoice individual data, NextVote group survey/decision records and corroborated NextTask/NextProject outcomes. Its proposed [human–AI evaluation algorithm](../../../NextResult/EVALUATION_ALGORITHM.md) develops continuously through documented feedback, offline validation, comparison across affected groups, human rights and ethics review, **human approval**, versioning and rollback. It reports **separate** outcome domains, evidence quality and uncertainty; it does not claim exact causal effects from unvalidated scores.
+
+Public findings remain behind the [privacy-preserving release safeguards](../../../NextResult/PUBLICATION_POLICY.md). **This is research architecture, not a validated algorithm or live data pipeline.**
+
 ## Human-centered outcome validation
 
 **Human-centered impact assessment is a required research dimension:** Distinguish system activity (feedback answered, votes collected, tasks closed or projects launched) from actual human outcomes. Use the separate [Human-Centered Impact Assessment discussion](../../discussions/human-centered-impact-assessment/README.md) and its [case template](../../discussions/human-centered-impact-assessment/ASSESSMENT_TEMPLATE.md) to define baseline conditions, rights safeguards, affected people's perspectives, comparative evidence, potential harms and corrective decisions. This is a proposed evaluation protocol; **no real outcomes have yet been verified**.
