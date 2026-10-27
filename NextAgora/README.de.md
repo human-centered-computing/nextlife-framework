@@ -36,6 +36,7 @@ Aus Geschichten können übersehene Voraussetzungen, Konflikte und neue Fragen h
 - [Ideen](ideas/README.md)
 - [Diskussionen](discussions/README.md)
 - [Arbeit und Beiträge](discussions/effort-and-contribution/README.de.md) — erstes Thema zu Sichtbarkeit, Nachweis, Anerkennung, Registerintegrität und Governance.
+- [Partizipative Governance](discussions/participatory-governance/README.de.md) — zweites Thema zu Beteiligung über NextVoice und NextVote sowie zur institutionellen Wirkung von Rückmeldungen.
 - [Artikelentwicklung](article/README.de.md) — zentraler Arbeitsbereich für wissenschaftliche Manuskripte; ein Ordner pro Artikel.
 - [Projekte](projects/README.md)
 
