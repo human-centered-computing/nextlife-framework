@@ -46,6 +46,16 @@ Vor jeder Abstimmung müssen **Teilnahmeberechtigung, Zuständigkeit, Bindungswi
 4. **Ergebnisse entwickeln:** Wissenschaftliche Artikel gehören nach [NextAgora/article](../../article/README.de.md), Forschungs- und Projektvorschläge nach [NextAgora/projects](../../projects/README.de.md). Genehmigte operative Transformationsvorhaben können mit NextProject verbunden werden.
 5. **Erneut bewerten:** Erkenntnisse aus der Praxis, Kritik und Ergebnisse zurückführen und abweichende Ansichten erhalten. GitHub Discussions kann erst nach weiterer Reifung genutzt werden.
 
+## Geplanter gemeinsamer wissenschaftlicher Artikel mit İbrahim
+
+**Geplante Zusammenarbeit:** Murat und İbrahim planen, aus dieser Diskussion **gemeinsam einen wissenschaftlichen Artikel** zu entwickeln. Dies bedeutet nicht, dass bereits ein Manuskript vorliegt oder die endgültigen Autorenrollen feststehen; maßgeblich sind tatsächliche Beiträge und gegenseitige Abstimmung.
+
+**Vorläufiger Titel:** *Partizipative Governance: Die Verbindung von Rückmeldungen, Abstimmungen und institutioneller Transformation in menschenzentrierten digitalen Systemen.*
+
+**Forschungsfokus:** Untersuchen, wie Beteiligung über NextVoice-Rückmeldungen und NextVote-Konsultationen beziehungsweise zulässige Abstimmungen mit einem Modell aus drei Wirkungsprüfungen (begründete Antwort, interne NextTask-Aufgabe, strukturelles NextProject-Vorhaben) verbunden werden könnte. Menschenrechte, Datenschutz, institutionelle Entscheidungskompetenzen, Transparenz, Widerspruchsmöglichkeiten, menschliche Aufsicht, KI-Unterstützung und messbaren Nutzen gemeinsam betrachten. Unverbindliche Konsultationen und rechtsverbindliche Wahlen sowie theoretische Vorschläge und empirisch belegte Befunde klar unterscheiden.
+
+**Nächster Schritt:** Forschungsfrage und Methodik zunächst in dieser Diskussion entwickeln; anschließend unter [NextAgora/article](../../article/README.de.md) einen eigenen Manuskriptordner anlegen und wechselseitig verlinken. Es gibt noch keinen entsprechenden Manuskriptordner oder Entwurf.
+
 ## Dokumentation und Beiträge
 
 Jeder künftig angelegte Unterordner erhält eine eigene beschreibende `README.md` und wird hier verlinkt. Dateinamen sind englisch; `README.md` ist die maßgebliche Fassung, `README.tr.md` und `README.de.md` sind Übersetzungen. Menschliche Beiträge, KI-Hilfe und Quellen werden getrennt dokumentiert; siehe [NextContribution](../../../NextContribution/README.md). Ohne Berechtigung keine personenbezogenen Daten, vertraulichen Stimmabgaben oder anderen internen Informationen öffentlich teilen.
