@@ -44,6 +44,10 @@ Dies bezeichnet eine beabsichtigte Zusammenarbeit; endgültige Reihenfolge der A
 - [Ideenverzeichnis](../../ideas/README.de.md)
 - [NextContribution](../../../NextContribution/README.md)
 
+## Validierung menschenzentrierter Ergebnisse
+
+**Maßstab der wissenschaftlichen Bewertung soll die tatsächliche Verbesserung für Menschen sein.** Antworten, Stimmen, abgeschlossene Aufgaben oder Projekte sind für sich genommen kein Wirkungsnachweis. Im eigenständigen Thema [Menschenzentrierte Wirkungsbewertung](../../discussions/human-centered-impact-assessment/README.de.md) mit [Fallvorlage](../../discussions/human-centered-impact-assessment/ASSESSMENT_TEMPLATE.de.md) werden Ausgangslage, Erfahrungen Betroffener, Rechte, mögliche Schäden, Vergleichsdaten und Korrekturen als Prüfrahmen entwickelt. **Bisher wurden keine realen Wirkungen bestätigt.**
+
 ## Offene Entscheidungen
 
 Endgültigen Titel, präzise Forschungsfrage, Methode, untersuchten Rechtsrahmen, Literaturprotokoll, mögliche Evaluation, Autorenschaftsrollen und Zielpublikation gemeinsam festlegen. Quellen, Ethikprüfung, empirische Befunde und Peer-Review stehen aus.
