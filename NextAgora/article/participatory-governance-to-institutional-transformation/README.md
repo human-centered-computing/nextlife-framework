@@ -14,6 +14,20 @@ The proposed model brings together two complementary channels:
 
 Each feedback record is assessed for **three impacts**: (1) a reasoned response and information, (2) an operational [NextTask](../../../NextTask/README.md) assignment when needed, and (3) a structural [NextProject](../../../NextProject/README.md) proposal when justified and authorized. All three tracks must be evaluated; **not every submission must create a task or project**.
 
+## Extended scope — human-centered results and safe publication
+
+The article examines the **full feedback-to-human-outcome chain**, not only participation or institutional outputs.
+
+- **NextVoice (proposed):** Individuals communicate problems, solution proposals, service needs, objections and observations.
+- **NextVote:** An identified *eligible/authorized individual or group* may be consulted or asked to decide within pre-established institutional and legal competence; group selection, purpose, secrecy and binding effect must be explicit.
+- **Three separate feedback assessments:** Every NextVoice submission is evaluated for (1) reasoned information/response, (2) the need for an operational NextTask task, and (3) the need for an approved structural NextProject transformation. **Evaluation is universal; creating a task/project is conditional.**
+- **NextResult:** Review what each implemented response/task/project **actually changed for affected people**, including dignity, inclusion, rights, burden, access, durability and unintended harms, while recording gaps and uncertain causal attribution.
+- **Public result:** Release only lawfully publishable, **anonymized or sufficiently aggregated findings** after a documented re-identification assessment and human approval. Sensitive evidence, personal feedback, private link tables and secret individual ballots stay restricted. **No safe publication means no case-level publication.**
+
+**Research distinction:** Institutional **activities/outputs** (responded, task completed, project delivered, vote counted) must be contrasted against evidence-based **human outcomes** (problem mitigated, equitable access, rights respected, effects persisting). A NextVote consultation may influence the choices, but a vote does not automatically trigger all feedback tracks.
+
+**New protocols:** [Research design and evaluation plan](research-design.md) · [NextResult public release and privacy policy](../../../NextResult/PUBLICATION_POLICY.md). The linked documents propose a methodology and privacy safeguards; neither real-world effectiveness nor actual anonymization has been tested.
+
 ## Planned collaboration and authorship
 
 - **Murat** — planned research collaborator; technical/system-design perspective.
