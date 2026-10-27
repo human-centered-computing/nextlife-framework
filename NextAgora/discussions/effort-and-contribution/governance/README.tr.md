@@ -16,9 +16,9 @@ Katkıların tanınmasında katılımcı rolleri, haklar, sorumluluklar, adil ka
 
 Burada soruları ve çözüm seçeneklerini, kaynakları, katkı sahiplerini, karşı görüşleri ve açık kararları ele alacağız. README sabit rehber olacak; kapsamlı bir soru olgunlaşınca gerekirse İngilizce isimli ayrı bir `*.md` dosyasında tarihler ve gerekçelerle tutulacak. Doğrulama sonucu kendiliğinden onay veya hukuki hak doğurmaz. Olgun fikirler [ideas](../../../ideas/README.tr.md), makaleler [article](../../../article/README.tr.md), projeler [projects](../../../projects/README.tr.md) altında geliştirilecek. Geniş katılımlı GitHub Discussions daha sonra açılabilir; şu anda açık değildir.
 
-## Yönerge çalışmaları
+## Yönetişim ve Kurumsal Tasarım
 
-Harran Üniversitesi **Bilişim ve İnsan Merkezli Dönüşüm Koordinatörlüğü Yönergesi** için güncel çalışma metni [harran-university-directive.md](harran-university-directive.md) dosyasında tutulur. Bundan sonraki yönerge tartışmaları ve revizyonları bu metin üzerinden sürdürülür. Bu dosya çalışma taslağıdır; resmî yürürlük, Üniversitenin yetkili kurul ve makamlarının kararına bağlıdır.
+Koordinatörlük, başkanlık, bakanlık ve diğer kurumsal model çalışmaları [governance-and-institutional-design](governance-and-institutional-design/README.tr.md) altında yürütülür. Bilişim ve İnsan Merkezli Dönüşüm çalışmaları bu yapının altındadır.
 
 ## Sorumluluk ve bağlantılar
 
