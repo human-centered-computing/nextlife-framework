@@ -14,6 +14,7 @@ Her konu ve alt konunun, amacını, sorularını, belgelerini, varsa sorumlular�
 
 - [Emek ve Katkı](effort-and-contribution/README.tr.md) — insan emeği ve yapay zekâ destekli katkıların görünürlüğü, doğrulanması, onayı, kayıt güvenliği ve yönetişimi. [EN](effort-and-contribution/README.md) · [DE](effort-and-contribution/README.de.md)
 - [Katılımcı Yönetişim](participatory-governance/README.tr.md) — NextVoice üzerinden geri bildirim, NextVote üzerinden ortak karar süreçleri ve katılımın yanıt, görev ve dönüşüm projesine etkisi. [EN](participatory-governance/README.md) · [DE](participatory-governance/README.de.md)
+- [İnsan Merkezli Etki Değerlendirmesi](human-centered-impact-assessment/README.tr.md) — yanıt, görev, oylama ve projelerin insanlara gerçek faydasını, haklara etkisini ve olası zararlarını değerlendirme. [EN](human-centered-impact-assessment/README.md) · [DE](human-centered-impact-assessment/README.de.md)
 
 [NextAgora ana sayfası](../README.tr.md)
 
