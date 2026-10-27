@@ -28,6 +28,14 @@ Bu klasör yeni bir uygulama değil, **NextAgora altında araştırma ve tartı�
 
 Bir oylamadan önce **kimlerin katılacağı, hangi kararın alınacağı, seçmen/katılımcı uygunluğu, kararın bağlayıcı olup olmadığı, gerekli çoğunluk ve usul, sonucun nasıl denetleneceği ve itiraz yöntemi** açıklığa kavuşturulmalıdır. **Danışma oylaması, hukuken bağlayıcı seçimle aynı değildir.** Oy gizliliği gereken durumlarda gizlilik korunurken sonucun güvenilirliği denetlenebilmelidir.
 
+## Bireysel, toplu ve insan merkezli veri döngüsü
+
+**NextVoice** üzerinden bireylerin sorunları ve önerilerinin **yanında**, hizmetin hayatlarına etkisini gösterecek **başlangıç/izlem ölçümleri, yaşanmış deneyimler, zaman/maliyet yükü, erişilebilirlik, haklar ve olası zararlar** da alınır. Her ölçüm cevabı yeni şikâyet değildir. [NextVoice](../../../NextVoice/README.tr.md).
+
+**NextVote**, bir kişi veya gruba yönelik **toplu bilgi alma/anket/danışma** ve ayrı bir işlem olan **yetkili oy/karar toplama** amacıyla çalışır. Toplu anket sonucu otomatik bağlayıcı karar sayılmaz. [NextVote](../../../NextVote/README.tr.md).
+
+**NextResult** kişisel, toplu ve kurumsal kanıtları yalnızca uygun hukukî dayanak ve yöntemle bir araya getirir; [insan–yapay zekâ ortaklığıyla sürekli geliştirilen, test edilen ve insan tarafından onaylanan değerlendirme algoritması](../../../NextResult/EVALUATION_ALGORITHM.tr.md) ile **gerçek insani yarar, zarar ve belirsizliği** değerlendirir. Yalnızca [gizliliği koruyan yayın koşullarından](../../../NextResult/PUBLICATION_POLICY.tr.md) geçen sonuçlar kamuya açılabilir. Henüz veri toplanmadı veya algoritma doğrulanmadı.
+
 ## Tartışacağımız temel sorular
 
 1. **Erişim ve kapsayıcılık:** Kimler katılabilecek? İnternete erişimi olmayanlar ve dezavantajlı gruplar nasıl temsil edilecek?
