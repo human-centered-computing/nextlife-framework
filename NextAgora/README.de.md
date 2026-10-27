@@ -27,7 +27,7 @@ Aus Geschichten können übersehene Voraussetzungen, Konflikte und neue Fragen h
 3. **Narrativ erkunden:** Eine geeignete Fragestellung in HCU als Geschichte oder Szenario untersuchen und den betreffenden Erzählknoten verlinken.
 4. **Reflektieren:** Risiken, übersehene Gesichtspunkte und neue Fragen unter [scenario-reviews](scenario-reviews/README.md) festhalten.
 5. **Zu NextAgora zurückkehren:** Die Idee erneut diskutieren, überarbeiten oder verwerfen.
-6. **Ergebnisse erarbeiten:** Wissenschaftliche Artikel unter [papers](papers/README.md), Umsetzungs- und IT-Projekte unter [projects](projects/README.md) oder beides entwickeln.
+6. **Ergebnisse erarbeiten:** Wissenschaftliche Artikel unter [article](article/README.de.md), Umsetzungs- und IT-Projekte unter [projects](projects/README.md) oder beides entwickeln.
 
 **Der Prozess ist ein Lernkreislauf und keine einmalige Abfolge.**
 
@@ -36,7 +36,8 @@ Aus Geschichten können übersehene Voraussetzungen, Konflikte und neue Fragen h
 - [Ideen](ideas/README.md)
 - [Diskussionen](discussions/README.md)
 - [Szenarioanalysen](scenario-reviews/README.md)
-- [Wissenschaftliche Arbeiten](papers/README.md)
+- [Artikelentwicklung](article/README.de.md) — zentraler Arbeitsbereich für wissenschaftliche Manuskripte; ein Ordner pro Artikel.
+- [Bisherige Forschungsdokumentation](papers/README.de.md) — bestehender `papers`-Ordner bleibt erhalten; neue Manuskripte liegen unter `article`.
 - [Projekte](projects/README.md)
 
 ## Standard für Ordner- und Projektdokumentation
@@ -44,6 +45,8 @@ Aus Geschichten können übersehene Voraussetzungen, Konflikte und neue Fragen h
 **Jeder neue Ordner unter NextAgora** muss eine eigene `README.md` enthalten. Sie beschreibt **Zweck**, Inhalte, Nutzung und Verantwortliche des Ordners. Jeder neue Ordner wird in der README seines übergeordneten Verzeichnisses verlinkt. Englisch ist die maßgebliche Dokumentationssprache; nach Möglichkeit werden `README.tr.md` und `README.de.md` als Übersetzungen ergänzt. Undokumentierte oder leere Ordner werden nicht angelegt.
 
 **Jedes Projekt** erhält einen eigenen Ordner unter [projects](projects/README.de.md) mit einem kurzen, eindeutigen Namen in Kleinbuchstaben und `kebab-case` (z. B. `projects/citizen-feedback/`). Eine `README.md` auf Basis der [Projektvorlage](projects/PROJECT_TEMPLATE.de.md) erläutert Ziel, Umfang, Verantwortliche, Status, verknüpfte Ideen, Diskussionen, Forschung und Szenarien sowie Beiträge. Neue Projekte werden im [Projektverzeichnis](projects/README.de.md) eingetragen. Ideen und Diskussionen bleiben in ihren jeweiligen Arbeitsbereichen und werden verlinkt statt dupliziert.
+
+**Artikelstandard:** Jeder wissenschaftliche Artikel wird im eigenen Verzeichnis `article/<article-slug>/` mit erklärender README, Manuskript, Quellen, nachgewiesenen Beiträgen und Verweisen auf die Diskussionen seines Ursprungsthemas erarbeitet. Jeder Artikel wird im [Artikelverzeichnis](article/README.de.md) aufgeführt und relevante Ergebnisse werden beim Ursprungsthema verlinkt. Zuerst wird im Themenordner gearbeitet; eine breitere GitHub-Discussions-Runde ist erst bei hinreichender Reife vorgesehen.
 
 Ordner, README-Dateien und Verzeichniseinträge werden derzeit manuell in GitHub angelegt und gepflegt; eine automatische Synchronisierung ist nicht implementiert.
 
