@@ -58,3 +58,63 @@ i\) Ulusal aktarım dosyası: Doğrulanmış bir çözümün başka kurumlara ve
 j\) Bakanlık Modeli: Kurulmuş bir bakanlığı ifade etmeksizin, Türkiye ölçeğinde bilişim ve insan merkezli dönüşümün nasıl koordine edilebileceğine ilişkin bilimsel, teknik ve idari model önerisini ifade eder.
 
 k\) Dijital çalışma ekosistemi: Koordinatörlük faaliyetlerinde kimlik ve erişim, geri bildirim, proje yönetimi, veri, süreç, iletişim, yapay zekâ, kod ve dokümantasyon gibi işlevleri bütünleşik ve izlenebilir biçimde destekleyen; ayrıntıları alt düzenlemelerde belirlenen dijital sistemler bütününü ifade eder.
+
+# İKİNCİ BÖLÜM
+
+## Kuruluş, İlkeler ve Faaliyet Alanları
+
+## Kuruluş, bağlılık ve yetki sınırı
+
+MADDE 5 – (1) Koordinatörlük Rektörlüğe bağlı olarak faaliyet gösterir.
+
+\(2\) Üniversite bünyesinde mevcut bulunan ancak fiilen etkin faaliyet yürütmeyen Bilişim Koordinatörlüğü, yeni bir idari birim kurulmadan yeniden yapılandırılır; adı Bilişim ve İnsan Merkezli Dönüşüm Koordinatörlüğü olarak değiştirilir ve bu Yönergenin yürürlüğe girmesiyle aktif hâle getirilir. Koordinatörlüğün görev alanı, bilişim çalışmalarını insan merkezli dönüşüm yaklaşımıyla bütünleştirecek şekilde genişletilir.
+
+\(3\) Koordinatörlük; Bilgi İşlem, Büyük Veri, Kalite, TTO, hukuk, etik, veri koruma ve diğer birimlerin mevzuattan doğan görevlerini devralmaz; ortak hedef, proje, yöntem ve standartlar bakımından koordinasyon sağlar.
+
+\(4\) Koordinatörlük, ilgili birim veya yetkili makamın yazılı onayı olmadan bağlayıcı görev, bütçe yükümlülüğü, veri erişimi veya dış kurum adına idari işlem tesis edemez.
+
+\(5\) Başka kurumlarda yürütülecek kuruluş, pilot veya dönüşüm çalışmaları protokol, görevlendirme veya yetkilendirme çerçevesinde yürütülür.
+
+## Temel ilkeler
+
+MADDE 6 – (1) Koordinatörlük çalışmalarında aşağıdaki ilkeler esastır:
+
+a\) Teknoloji amaç değil, insanın yaşamını ve kurumların insana sunduğu hizmeti iyileştiren araçtır.
+
+b\) Her çalışma insan için doğrudan veya dolaylı ölçülebilir bir çıktı üretir; başlangıç durumu, hedef, ölçüm yöntemi ve sonuç mümkün olduğu ölçüde kayıt altına alınır.
+
+c\) Teknik olarak çalışan bir sistem, insan veya kamu yararı üretmiyorsa tek başına başarılı sayılmaz.
+
+ç) Yapay zekâ, insanın nihai sorumluluğunu ortadan kaldıran karar mercii değil, insanı destekleyen çalışma ortağı olarak kullanılır.
+
+d\) Sorun, çözüm ve kaynak kararları doğrulanabilir verilere ve kullanıcı/çalışan etkisine dayandırılır; tekil bildirimler yeterli kanıt bulunmadıkça kendiliğinden genel sorun kabul edilmez.
+
+e\) Yapay zekâ destekli sınıflandırma, ilgili kurum önerisi, analiz ve çözüm raporları karar destek niteliğindedir; kullanılan veri kaynakları, belirsizlikler ve mümkün olduğunda güven düzeyi kayıt altına alınır.
+
+f\) Makam ve unvan değil doğrulanabilir emek ve sorumluluk görünür kılınır; geçmiş katkılar silinemez, yeni katkılar eklenir.
+
+g\) Başarılar kadar başarısızlık, hedef sapması ve öğrenmeler de kayıt altına alınır.
+
+ğ) Kişisel veriler, kurumsal sır ve güvenlik açısından korunması gereken unsurlar ayrıştırıldıktan sonra hukuken paylaşılabilir sonuçların kamuya açıklanması esastır; gizlilik gerekçeli istisnadır.
+
+h\) Genellenebilir ve paylaşılmasında hukuki veya güvenlik engeli bulunmayan yazılım çekirdeklerinde açık kaynak ve açık standart yaklaşımı esastır.
+
+ı) Mevcut çözümlerin yeniden kullanımı, birlikte çalışabilirlik, veri taşınabilirliği, sürdürülebilirlik ve tedarikçiden çıkış imkânı gözetilir.
+
+i\) Katkı odaklı çalışma, öğrenme, erişilebilirlik, kapsayıcılık, etik, güvenlik ve çevresel sürdürülebilirlik gözetilir.
+
+j\) Koordinatörlük; Üniversitenin akademik ve idari bütününde ve gerekli iş birliği mekanizmaları çerçevesinde yerel, bölgesel, ulusal veya proje gereğinin ortaya çıktığı çalışma alanlarında dağıtık biçimde faaliyet gösterebilir; çalışmalar belirli bir bina veya kampüsle sınırlı değildir.
+
+k\) İşin niteliği ve ilgili mevzuat elverdiği ölçüde çalışmalar yüz yüze, sahada, uzaktan veya hibrit yöntemlerle yürütülebilir; bilgi güvenliği, kişisel verilerin korunması, hizmet sürekliliği ve yetki sınırları gözetilir.
+
+l\) Mevzuattan doğan çalışma süresi, görev, izin, disiplin ve personel yükümlülükleri saklı kalmak üzere; Koordinatörlük çalışmalarının değerlendirilmesinde yalnızca fiziksel mevcudiyet veya geçirilen süre değil, doğrulanabilir katkı, üretilen çıktı, verimlilik, problem çözme kapasitesi ve insanlar üzerinde oluşturulan ölçülebilir fayda esas alınır.
+
+## Faaliyet alanları
+
+MADDE 7 – (1) Koordinatörlüğün faaliyet alanları; kurumsal dijital dönüşüm, süreç ve hizmet tasarımı, yerel sorunların çözümü, yazılım ve yapay zekâ, açık kaynak, veri yönetişimi, insan kaynağı gelişimi, eğitim, hukuk, sağlık, tarım, sanayi, afet yönetimi, çevre, kültür ve diğer insan merkezli sektörel dönüşüm alanlarıdır.
+
+\(2\) Koordinatörlük faaliyetlerinde kullanılan dijital sistemler; ortak kimlik ve erişim yönetimi, sorun ve geri bildirim toplama, proje yaşam döngüsü, veri ve süreç yönetimi, iletişim, karar desteği, yazılım geliştirme, dokümantasyon, şeffaflık ve insan merkezli etki ölçümü işlevlerini bütünleşik biçimde destekleyebilir. Uygulama adları, teknik mimari ve ayrıntılı sorumluluk sınırları Uygulama Usul ve Esasları ile Teknik Rehber ve Şablonlarda belirlenir.
+
+\(3\) Dijital sistemlerin kamuya açık tanıtım yüzleri ile yetkilendirilmiş kullanıcı çalışma alanları birbirinden ayrılabilir; kimlik doğrulama, rol ve erişim kontrolü sunucu tarafında ve asgari yetki ilkesiyle uygulanır.
+
+\(4\) Koordinatörlük; Üniversitenin tüm akademik ve idari birimlerinde ve görev/yetki sınırları ile gerekli iş birliği mekanizmaları çerçevesinde yerel sahada sorunların ortaya çıktığı noktalara erişebilen yaygın bir çalışma ağı kurabilir.
