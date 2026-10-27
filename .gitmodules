@@ -7,3 +7,7 @@
 [submodule "Core/NextLog-Core"]
 	path = Core/NextLog-Core
 	url = https://github.com/muratdelen/NextLog-Core.git
+
+[submodule "imports/NextLife-original"]
+	path = imports/NextLife-original
+	url = https://github.com/muratdelen/NextLife.git
