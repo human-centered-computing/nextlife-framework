@@ -34,7 +34,7 @@ Rückmeldung (künftig NextVoice, NextForm oder autorisierte Kanäle)
                ↘ Alle drei Dimensionen bleiben mit der Rückmeldung verknüpft.
 ```
 
-- **NextVoice (geplant):** Erfassung von Rückmeldungen. In diesem Repository gibt es noch keinen NextVoice-Ordner und keine laufende Integration.
+- **NextVoice (dokumentiertes Konzept):** [NextVoice](../NextVoice/README.de.md) verfügt jetzt über Dokumentation für individuelle Rückmeldungen **und menschenzentrierte Messdaten**. Eine laufende Integration besteht noch nicht. Gruppenbefragungen und zulässige Abstimmungen gehören zu [NextVote](../NextVote/README.de.md).
 - **NextTask:** Einzelaufgaben, Zuständigkeiten und Fristen; auch Projektaufgaben können verknüpft werden.
 - **NextProject:** Struktureller Bedarf, Projektkandidaten, Priorisierung, Machbarkeit, Finanzierung, Genehmigung, Umsetzung, Risiken und Wirkung.
 - **NextApproval / NextFlow:** Vorgesehene Freigabe- und Prozesssteuerung; noch keine technische Anbindung.
