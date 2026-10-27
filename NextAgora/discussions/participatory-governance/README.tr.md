@@ -56,6 +56,10 @@ Bir oylamadan önce **kimlerin katılacağı, hangi kararın alınacağı, seçm
 
 **Makale çalışma alanı oluşturuldu:** [Ortak makalenin Türkçe README dosyası](../../article/participatory-governance-to-institutional-transformation/README.tr.md) · [İlk İngilizce makale iskeleti](../../article/participatory-governance-to-institutional-transformation/manuscript.md). Makale klasörü ve ilk iskelet hazırdır; araştırma sorusu, yöntem, kaynakça, veri, yazar rolleri ve yayın hedefi ortak çalışmayla netleşecektir. Tartışmalar burada sürdürülecek.
 
+## Katılımın insana etkisini doğrulama
+
+Bir NextVoice yanıtı verilmesi, NextTask görevinin tamamlanması, NextVote oylaması veya NextProject projesinin bitirilmesi **insanlar için başarılı sonuç elde edildiğini tek başına göstermez**. Başlangıç koşulları, etkilenen bireylerin deneyimleri, katılım hakkı, istenmeyen zararlar ve düzeltici kararlar ayrı [İnsan Merkezli Etki Değerlendirmesi](../human-centered-impact-assessment/README.tr.md) tartışmasında ve [değerlendirme şablonunda](../human-centered-impact-assessment/ASSESSMENT_TEMPLATE.tr.md) ele alınacaktır. Murat ve İbrahim'in ortak makalesinde de bu boyut bilimsel değerlendirme modeline bağlanacak; henüz saha doğrulaması yapılmış değildir.
+
 ## Belgelendirme ve katkılar
 
 Yeni her alt klasörde açıklayıcı `README.md` bulunmalı ve bu dosyadan bağlantı verilmelidir. Dosya ve klasör adları İngilizce olur. `README.md` temel sürüm, `README.tr.md` ve `README.de.md` çevirileridir. İnsan katkıları, yapay zekâ desteği ve kaynaklar ayrı kaydedilir; [NextContribution](../../../NextContribution/README.tr.md) ilkelerine başvurulur. Yetkisiz kişisel veriler, gizli oy bilgileri veya kurumsal sırlar kamuya açık tartışmaya eklenmez.
