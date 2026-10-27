@@ -22,6 +22,12 @@ This is **NextAgora's primary workspace for developing research articles** from 
 - Document actual contributions and any use of AI; apply [NextContribution](../../NextContribution/README.md), publication ethics, confidentiality and authorship policies. Contribution acknowledgement is distinct from academic authorship.
 - **This is NextAgora's only manuscript-development directory.** Place every new scientific article in a separate documented subdirectory here.
 
+## Human-centered outcomes and public-results research
+
+Manuscripts studying NextLife governance and interventions should explicitly analyze **what changed for people**, not only whether the institution replied, completed tasks, held votes or delivered projects. Where relevant, describe (i) a pre-action baseline, (ii) rights and inclusion, (iii) evidence about immediate and longer-term outcomes, (iv) unequal or unintended harms, (v) causal uncertainty and (vi) safeguards for public reporting. For conceptual papers, treat these as **proposed evaluation dimensions**, not observed results.
+
+The existing [Participatory Governance → Institutional Transformation article](participatory-governance-to-institutional-transformation/README.md) now includes the NextVoice/NextVote participation model, three assessed feedback impacts and [NextResult](../../NextResult/README.md) as an **evidence and controlled anonymous-result publication layer**. Its [research design](participatory-governance-to-institutional-transformation/research-design.md) specifies these boundaries. **Anonymized publication requires legal and re-identification-risk review; personal records or secret votes must not be published.**
+
 ## Article index
 
 - [Informatics and Human-Centered Transformation: From Participatory Governance to Institutional Transformation](participatory-governance-to-institutional-transformation/README.md) — joint Murat–İbrahim manuscript planning and initial outline; feedback, NextVoice/NextVote participation and three institutional impacts. [TR](participatory-governance-to-institutional-transformation/README.tr.md) · [DE](participatory-governance-to-institutional-transformation/README.de.md)
