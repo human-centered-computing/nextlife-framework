@@ -1,3 +1,34 @@
 # Common Institutional Framework
 
-Shared principles for coordination-office, presidency and ministry models, including human-centered impact, contribution visibility, participation, accountability, data governance, AI governance, open source and institutional learning.
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+
+This folder develops the shared institutional principles of **Information Technology and Human-Centered Transformation** that should remain stable across coordination-office, presidency and ministry models.
+
+## Core question
+
+> What did this work improve in human life, and with what evidence can we demonstrate that improvement?
+
+The framework does not itself establish a public body or grant legal authority. Each institutional model requires its own lawful basis, mandate and competent decision-making structure.
+
+## Working documents
+
+- [Core Principles](core-principles.md)
+- [Authority and Accountability](authority-and-accountability.md)
+- [Contribution and Human Impact](contribution-and-human-impact.md)
+- [Institutional Scaling](institutional-scaling.md)
+- [Digital and AI Governance](digital-and-ai-governance.md)
+
+## Shared lifecycle
+
+Problem / need / feedback  
+→ validation and evidence-based analysis  
+→ authorized human review  
+→ research or project formation  
+→ prototype / pilot / implementation  
+→ human-centered impact measurement  
+→ contribution, result, failure and learning records  
+→ transfer to another institution or scale when justified
+
+Coordination-office, presidency and ministry models are not an automatic hierarchy. Each is a separate institutional-design option that must be justified by need, lawful authority, evidence, human impact, cost and accountability.
+
+[Back](../README.md)
