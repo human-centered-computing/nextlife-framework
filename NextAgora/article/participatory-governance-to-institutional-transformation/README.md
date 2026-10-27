@@ -48,6 +48,8 @@ The names indicate an **intended joint article**, not confirmed submission-ready
 
 **Human-centered impact assessment is a required research dimension:** Distinguish system activity (feedback answered, votes collected, tasks closed or projects launched) from actual human outcomes. Use the separate [Human-Centered Impact Assessment discussion](../../discussions/human-centered-impact-assessment/README.md) and its [case template](../../discussions/human-centered-impact-assessment/ASSESSMENT_TEMPLATE.md) to define baseline conditions, rights safeguards, affected people's perspectives, comparative evidence, potential harms and corrective decisions. This is a proposed evaluation protocol; **no real outcomes have yet been verified**.
 
+**Proposed evaluation module:** [NextResult](../../../NextResult/README.md) is documented as the NextLife application for evidence-based verification of human outcomes. In this paper, it remains an architectural proposal, not a deployed or validated system.
+
 ## Next decisions
 
 Agree on the final title, one primary research question, research type (conceptual, design-science, comparative legal or mixed), jurisdiction and scope, literature search protocol, potential case/pilot boundaries, authorship roles and a publication target. References, ethics assessment and evaluation remain pending.
