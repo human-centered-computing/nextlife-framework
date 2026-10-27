@@ -1,0 +1,47 @@
+# NextAgora
+
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+
+**Fikirden hikâyeye, hikâyeden çıkarıma; çıkarımdan araştırmaya ve uygulamaya.**
+
+NextAgora, NextLife bünyesindeki ortak düşünme, tartışma ve bilimsel çalışma alanıdır. Burada fikirler kaydedilir; gerekçeleri, karşı görüşleri, araştırma kaynakları ve etik-hukuki etkileri tartışılır. Makale taslakları ve bilişim projeleri de bu alanda geliştirilir.
+
+## Birbirini tamamlayan iki ortam
+
+**NextAgora — tartışma ve geliştirme merkezi.** Fikirler burada doğar, gerekçelendirilir, eleştirilir, yeniden değerlendirilir ve olgunlaştırılır.
+
+**[Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe) — hikâye temelli düşünce laboratuvarı.** Uygun fikirler burada alternatif durumlara, bağlantılı hikâyelere ve okuyucu seçimlerine dönüştürülebilir. Evrenin HUMAN, LIGHT ve DARK merkezleriyle kurduğu ilişki, farklı bakış açılarından olası sonuçları düşünmemizi sağlar.
+
+[**Human-Centered Universe canlı uygulaması**](https://human-centered-computing.github.io/human-centered-universe/) · [Projenin ana açıklaması](https://github.com/human-centered-computing/human-centered-universe/blob/main/README.md)
+
+Hikâyelerde gözlenen çelişkiler, beklenmedik sonuçlar veya eksik varsayımlar NextAgora'ya geri taşınır. **Bir hikâyenin sonucu, fikrin gerçekte doğru ya da yanlış olduğunun bilimsel kanıtı değildir.** Gerçek uygulanabilirlik için araştırma, prototip, etik değerlendirme ve saha testleri gereklidir.
+
+## Birlikte geliştirme döngüsü
+
+1. **Fikir üretimi:** [ideas](ideas/README.md) altında ihtiyaç, öneri ve sorular kaydedilir.
+2. **Tartışma:** [discussions](discussions/README.md) altında kanıtlar, itirazlar, paydaşlar ve alternatif çözümler ele alınır.
+3. **Hikâyeleştirme:** Uygun fikir, Human-Centered Universe'de bir hikâye ya da senaryoyla keşfedilir; ilgili hikâye kimliği kaydedilir.
+4. **Çıkarım:** Hikâyenin ortaya çıkardığı riskler, eksikler ve yeni sorular [scenario-reviews](scenario-reviews/README.md) altında not edilir.
+5. **Geri dönüş:** Bulgular NextAgora'da yeniden tartışılır; fikir değiştirilir, geliştirilir veya gerektiğinde bırakılır.
+6. **Bilimsel ve uygulamalı çıktı:** Gelişen fikir [papers](papers/README.md) altında makaleye, [projects](projects/README.md) altında projeye ya da her ikisine dönüşebilir.
+
+**Bu süreç tek yönlü değil, tekrarlanan bir öğrenme döngüsüdür.**
+
+## Çalışma alanları
+
+- [Fikirler](ideas/README.md)
+- [Tartışmalar](discussions/README.md)
+- [Senaryo değerlendirmeleri](scenario-reviews/README.md)
+- [Makaleler ve araştırmalar](papers/README.md)
+- [Projelendirme](projects/README.md)
+
+## İlkeler
+
+- Her fikrin tanımlayıcı numarası, gerekçesi, sürümleri ve bağlantılı hikâye, araştırma veya proje kayıtları olmalıdır.
+- İlk fikir sahibi ve sonraki katkı sahipleri ayrı kaydedilir; [NextContribution](../NextContribution/README.md) ilkeleri esas alınır.
+- Farklı görüşler, belirsizlikler ve karar gerekçeleri korunur.
+- Kurgu yoluyla ortaya çıkan çıkarımlarla bilimsel olarak doğrulanan sonuçlar açıkça ayrılır.
+- Gizli çalışmalar, izin ve hak değerlendirmesi yapılmadan kamuya açık hikâyelerde paylaşılmaz.
+- Uygulamaya alınacak işler [NextTask](../NextTask/README.md) üzerinden takip edilebilir.
+
+**Durum:** Klasörler ve açıklamalar hazırdır. HCU ile otomatik eşitleme, yayın, görev aktarımı ve otomatik inceleme henüz geliştirilmedi.

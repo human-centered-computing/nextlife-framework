@@ -1,0 +1,59 @@
+# NextLife
+
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+
+## Vizyon
+
+NextLife; insanları, kurumları, araştırmaları ve modüler dijital hizmetleri bir araya getirerek **bilişim ve insan merkezli dönüşümü** desteklemeyi amaçlar. Katılım, hesap verebilirlik, insan hakları, emeğin görünürlüğü, açık kaynak bileşenlerle birlikte çalışabilirlik ve sorumlu araştırma temel ilkelerdir.
+
+[**NextAgora**](NextAgora/README.tr.md) fikirlerin tartışıldığı, geliştirildiği, bilimsel makale ve proje çalışmalarının yürütüldüğü merkezdir. [**Human-Centered Universe**](https://github.com/human-centered-computing/human-centered-universe), seçilen fikirleri hikâyeler ve düşünce deneyleriyle farklı açılardan keşfetmemizi sağlar. Elde edilen sorular ve çıkarımlar NextAgora'ya geri döner; kurgusal sonuçlar bilimsel kanıt yerine geçmez.
+
+## Çalışma alanları
+
+- [NextAgora](NextAgora/README.tr.md) — fikirler, tartışmalar, makaleler ve projeler.
+- [NextCode](NextCode/README.tr.md) — yerel yazılım geliştirme ortamı planı.
+- [NextContribution](NextContribution/README.tr.md) — emek ve katkıların kayıt altına alınması.
+- [Core](Core/README.tr.md) — ortak çekirdek bileşenlerin kataloğu.
+
+## Uygulama modülleri
+
+Aşağıdaki 25 modülün klasörleri ve açıklamaları hazırlanmıştır. Kaynak kodu ve özel yapılandırmalar kişisel NextLife deposundan henüz taşınmadı.
+
+- [NextAI](NextAI/README.md) · [Türkçe](NextAI/README.tr.md)
+- [NextApproval](NextApproval/README.md) · [Türkçe](NextApproval/README.tr.md)
+- [NextArchive](NextArchive/README.md) · [Türkçe](NextArchive/README.tr.md)
+- [NextAudit](NextAudit/README.md) · [Türkçe](NextAudit/README.tr.md)
+- [NextData](NextData/README.md) · [Türkçe](NextData/README.tr.md)
+- [NextDeveloper](NextDeveloper/README.md) · [Türkçe](NextDeveloper/README.tr.md)
+- [NextDocs](NextDocs/README.md) · [Türkçe](NextDocs/README.tr.md)
+- [NextFlow](NextFlow/README.md) · [Türkçe](NextFlow/README.tr.md)
+- [NextForm](NextForm/README.md) · [Türkçe](NextForm/README.tr.md)
+- [NextID](NextID/README.md) · [Türkçe](NextID/README.tr.md)
+- [NextIntegration](NextIntegration/README.md) · [Türkçe](NextIntegration/README.tr.md)
+- [NextKnowledge](NextKnowledge/README.md) · [Türkçe](NextKnowledge/README.tr.md)
+- [NextLog](NextLog/README.md) · [Türkçe](NextLog/README.tr.md)
+- [NextMessage](NextMessage/README.md) · [Türkçe](NextMessage/README.tr.md)
+- [NextMonitor](NextMonitor/README.md) · [Türkçe](NextMonitor/README.tr.md)
+- [NextNotify](NextNotify/README.md) · [Türkçe](NextNotify/README.tr.md)
+- [NextOrg](NextOrg/README.md) · [Türkçe](NextOrg/README.tr.md)
+- [NextPerson](NextPerson/README.md) · [Türkçe](NextPerson/README.tr.md)
+- [NextReport](NextReport/README.md) · [Türkçe](NextReport/README.tr.md)
+- [NextRole](NextRole/README.md) · [Türkçe](NextRole/README.tr.md)
+- [NextSearch](NextSearch/README.md) · [Türkçe](NextSearch/README.tr.md)
+- [NextStorage](NextStorage/README.md) · [Türkçe](NextStorage/README.tr.md)
+- [NextTask](NextTask/README.md) · [Türkçe](NextTask/README.tr.md)
+- [NextView](NextView/README.md) · [Türkçe](NextView/README.tr.md)
+- [NextVote](NextVote/README.md) · [Türkçe](NextVote/README.tr.md)
+
+## Belgelendirme dilleri
+
+Ana dil İngilizcedir. Türkçe ve Almanca ek belgelendirme dilleridir. Modüllerde henüz hazırlanmış olmayan dil sürümleri bağlantılandırılmaz; diğer diller daha sonra eklenebilir.
+
+## Lisans ve katkı kayıtları
+
+- Yazılım lisansı: [AGPL-3.0](LICENSE).
+- [Kurucu ve başlangıç kayıtları](docs/attribution/ORIGIN.md)
+- [Katkı kayıtları](docs/attribution/CONTRIBUTORS.md)
+- [Atıf bilgileri](CITATION.cff)
+
+Kurucu rolü, daha sonraki katılımcıların yazarlığı ve haklarından ayrı değerlendirilir.

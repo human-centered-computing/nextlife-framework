@@ -1,13 +1,22 @@
 # NextLife
 
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+
+## Vision
+
+NextLife aims to support human-centered digital transformation by connecting people, organizations, research, and modular digital services. The platform prioritizes participation, accountability, human rights, transparent contributions, interoperable open-source components, and responsible experimentation.
+
+A key research-to-practice loop connects **NextAgora**, where ideas are discussed and developed, with [Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe), where selected ideas can be explored through narrative thought experiments. Insights return to NextAgora for critical discussion before becoming research papers or implementation proposals. Fictional scenarios generate questions, not empirical proof.
+
 NextLife is a human-centered digital platform initiative. Development is organized into modular project workspaces.
 
 ## Project Workspaces
 
+- [NextAgora](NextAgora/README.md) — collaborative ideas, deliberation, academic research, and iterative story-based inquiry with Human-Centered Universe. [TR](NextAgora/README.tr.md) · [DE](NextAgora/README.de.md)
 - [NextCode](NextCode/README.md) — proposed local-first GitLab development platform. [Türkçe](NextCode/README.tr.md)
 - [NextContribution](NextContribution/README.md) — recognition, evidence, and verification of contributions across projects. [Türkçe](NextContribution/README.tr.md)
 
-**Documentation language:** English is the canonical language for technical documentation; additional translations may be published as `README.<language>.md` (for example, `README.tr.md`).
+**Documentation languages:** English is the canonical language; Turkish (`README.tr.md`) and German (`README.de.md`) are supported translations. Additional languages may be added later.
 
 ## Shared Core
 
