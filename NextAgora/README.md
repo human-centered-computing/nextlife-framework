@@ -37,7 +37,6 @@ A story can reveal overlooked assumptions, conflicts, unintended consequences, o
 - [Discussions](discussions/README.md) — reasoned dialogue, evidence, and decision history.
 - [Scenario reviews](scenario-reviews/README.md) — documented observations from HCU and other thought experiments.
 - [Article](article/README.md) — canonical workspace for writing and reviewing scientific articles, with one directory per manuscript.
-- [Papers](papers/README.md) — legacy research documentation; new manuscripts are developed in Article.
 - [Projects](projects/README.md) — project briefs, prototypes, implementation planning, and evaluation.
 
 ## Folder and project documentation standard
