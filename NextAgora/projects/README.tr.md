@@ -4,6 +4,21 @@
 
 Tartışılarak olgunlaştırılan fikirler gereksinimlere, prototiplere, bilişim veya kurumsal proje önerilerine, kilometre taşlarına ve değerlendirme planlarına dönüştürülür. Görevler gerektiğinde NextTask ile takip edilir.
 
+## Yeni proje nasıl açılır?
+
+1. Projenin amacı belirlenir; varsa `../ideas/`, `../discussions/`, `../scenario-reviews/` ve `../papers/` altındaki ilgili kayıtlar bağlantılanır.
+2. Her proje için `projects/<proje-adi>/` biçiminde **ayrı bir klasör** oluşturulur. Adlar küçük harfli, benzersiz, açıklayıcı, Türkçe karakter içermeyen ve kelimeleri tire ile ayıran biçimde olur (örnek: `projects/citizen-feedback/`). Bağlantılar oluşturulduktan sonra klasör adı değiştirilmez.
+3. Yeni klasöre [PROJECT_TEMPLATE.tr.md](PROJECT_TEMPLATE.tr.md) ve [PROJECT_TEMPLATE.md](PROJECT_TEMPLATE.md) şablonlarından yararlanılarak `README.md` eklenir. README; **bu klasörün neyle ilgili olduğunu**, projenin amacını, ele aldığı sorunu, hedef kitlesini, kapsamını, sorumlularını, katkı sahiplerini, durumunu, ilgili kayıtları ve sonraki adımları açıklar. Gerçek projede şablon yer tutucuları bırakılmaz.
+4. Gerekirse `README.tr.md` ve `README.de.md` çevirileri eklenir. Mevcut belgelendirme standardına göre İngilizce README temel sürümdür.
+5. Proje, aşağıdaki **Proje dizini** bölümüne bağlantı ve kısa açıklamayla kaydedilir. Sonradan açılan her alt klasörün de kendi README'si bulunmalı ve üst klasörünün README'sinden erişilmelidir.
+6. Katkı geçmişi ve karar gerekçeleri korunur. Gerekli görevler NextTask üzerinden izlenir. Özel bilgiler yetkisiz paylaşılmaz.
+
+GitHub boş klasörleri saklamaz; projeyi açan ilk dosya aynı zamanda `README.md` olmalıdır. Klasör oluşturma ve dizin güncelleme işlemleri, otomasyon geliştirilinceye kadar elle yapılır.
+
+## Proje dizini
+
+_Henüz bu dizine kaydedilmiş ayrı bir proje klasörü yoktur. Oluşturulan her gerçek proje buraya eklenir._
+
 [NextAgora ana sayfası](../README.tr.md)
 
 **Durum:** Çalışma alanı açıklamasıdır; araştırma veya uygulama dosyaları otomatik aktarılmadı.
