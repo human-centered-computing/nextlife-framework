@@ -36,6 +36,7 @@ Hikâyelerde gözlenen çelişkiler, beklenmedik sonuçlar veya eksik varsayıml
 - [Fikirler](ideas/README.md)
 - [Tartışmalar](discussions/README.md)
 - [Emek ve Katkı](discussions/effort-and-contribution/README.tr.md) — ilk konu; görünürlük, doğrulama, onay, kayıt bütünlüğü ve yönetişim.
+- [Katılımcı Yönetişim](discussions/participatory-governance/README.tr.md) — ikinci tartışma konusu; NextVoice ve NextVote ile yönetime katılım, geri bildirimden kurumsal etkiye geçiş.
 - [Makale geliştirme](article/README.tr.md) — bilimsel makalelerin tek ana geliştirme alanı; her makale ayrı klasörde.
 - [Projelendirme](projects/README.md)
 
