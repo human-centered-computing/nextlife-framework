@@ -27,7 +27,7 @@ Hikâyelerde gözlenen çelişkiler, beklenmedik sonuçlar veya eksik varsayıml
 3. **Hikâyeleştirme:** Uygun fikir, Human-Centered Universe'de bir hikâye ya da senaryoyla keşfedilir; ilgili hikâye kimliği kaydedilir.
 4. **Çıkarım:** Hikâyenin ortaya çıkardığı riskler, eksikler ve yeni sorular [scenario-reviews](scenario-reviews/README.md) altında not edilir.
 5. **Geri dönüş:** Bulgular NextAgora'da yeniden tartışılır; fikir değiştirilir, geliştirilir veya gerektiğinde bırakılır.
-6. **Bilimsel ve uygulamalı çıktı:** Gelişen fikir [papers](papers/README.md) altında makaleye, [projects](projects/README.md) altında projeye ya da her ikisine dönüşebilir.
+6. **Bilimsel ve uygulamalı çıktı:** Gelişen fikir [article](article/README.tr.md) altında makaleye, [projects](projects/README.md) altında projeye ya da her ikisine dönüşebilir.
 
 **Bu süreç tek yönlü değil, tekrarlanan bir öğrenme döngüsüdür.**
 
@@ -36,7 +36,8 @@ Hikâyelerde gözlenen çelişkiler, beklenmedik sonuçlar veya eksik varsayıml
 - [Fikirler](ideas/README.md)
 - [Tartışmalar](discussions/README.md)
 - [Senaryo değerlendirmeleri](scenario-reviews/README.md)
-- [Makaleler ve araştırmalar](papers/README.md)
+- [Makale geliştirme](article/README.tr.md) — bilimsel makalelerin tek ana geliştirme alanı; her makale ayrı klasörde.
+- [Önceki araştırma belgeleri](papers/README.tr.md) — eski `papers` alanı korunur; yeni makaleler `article` altında geliştirilir.
 - [Projelendirme](projects/README.md)
 
 ## Klasör ve proje belgelendirme standardı
@@ -44,6 +45,8 @@ Hikâyelerde gözlenen çelişkiler, beklenmedik sonuçlar veya eksik varsayıml
 **NextAgora altında açılan her yeni klasörde**, klasörün **ne amaçla oluşturulduğunu**, hangi içeriği barındırdığını, nasıl kullanılacağını ve sorumlusunu açıklayan bir `README.md` bulunur. Her yeni klasör üst klasörün README dosyasından bağlantılanır. İngilizce temel belgedir; mümkün olduğunda `README.tr.md` ve `README.de.md` çevirileri eklenir. Açıklamasız veya boş klasör oluşturulmaz.
 
 **Her proje için** [projects](projects/README.tr.md) altında ayrı bir klasör açılır. Klasör adı kısa, benzersiz, küçük harfli ve `kebab-case` biçiminde olur (örnek: `projects/citizen-feedback/`). Proje klasörü, [proje şablonundan](projects/PROJECT_TEMPLATE.tr.md) yararlanılarak hazırlanmış bir `README.md` ile başlar. Bu dosya projenin amacını, kapsamını, sorumlularını, durumunu, ilgili fikir/tartışma/araştırma/senaryo bağlantılarını ve katkı kayıtlarını açıklar. Yeni proje [proje dizinine](projects/README.tr.md) de eklenir. Fikir ve tartışma geçmişi kendi çalışma alanında korunur; proje içinden bağlantı verilir.
+
+**Makale standardı:** Her bilimsel makale `article/<makale-adi>/` altında ayrı klasörde, açıklayıcı README, makale taslağı, kaynaklar, gerçek katkı sahipleri ve ilgili konu/tartışma bağlantılarıyla geliştirilir. Her makale [makale dizinine](article/README.tr.md) eklenir ve bulguları ilgili konu README'sine geri bağlanır. Öncelikle konu klasörlerinde çalışılır; daha geniş GitHub Discussions tartışması ancak konu olgunlaşınca açılabilir.
 
 Klasör oluşturma, README yazma ve dizin güncelleme işlemleri şimdilik GitHub üzerinde elle yapılır; otomatik eşitleme henüz yoktur.
 
