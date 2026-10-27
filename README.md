@@ -26,7 +26,7 @@ NextLife is a human-centered digital platform initiative. Development is organiz
 
 ## Application Modules
 
-The following 27 folders are documentation scaffolds for NextLife application modules. Application code and configuration have not yet been migrated from the personal NextLife repository.
+The following 28 folders are documentation scaffolds for NextLife application modules. Application code and configuration have not yet been migrated from the personal NextLife repository.
 
 - [NextAI](NextAI/README.md) · [TR](NextAI/README.tr.md)
 - [NextApproval](NextApproval/README.md) · [TR](NextApproval/README.tr.md)
@@ -54,11 +54,12 @@ The following 27 folders are documentation scaffolds for NextLife application mo
 - [NextStorage](NextStorage/README.md) · [TR](NextStorage/README.tr.md)
 - [NextTask](NextTask/README.md) · [TR](NextTask/README.tr.md)
 - [NextView](NextView/README.md) · [TR](NextView/README.tr.md)
-- [NextVote](NextVote/README.md) · [TR](NextVote/README.tr.md)
+- [NextVoice](NextVoice/README.md) · [TR](NextVoice/README.tr.md) · [DE](NextVoice/README.de.md) — individual problems, proposals and human-centered outcome measurements.
+- [NextVote](NextVote/README.md) · [TR](NextVote/README.tr.md) · [DE](NextVote/README.de.md) — collective information gathering and authorized voting.
 
 ## Feedback-to-impact model
 
-Every feedback is evaluated for three impacts: **(1) a reasoned response**, **(2) an internal operational task in [NextTask](NextTask/README.md)** when required, and **(3) a structural transformation project in [NextProject](NextProject/README.md)** when justified and authorized. Each assessment is recorded, including reasons for not creating a task or project. Project execution is not an automatic consequence of every feedback. [NextResult](NextResult/README.md) is the proposed cross-cutting module for verifying actual human outcomes, rights safeguards and adverse impacts after the relevant interventions. Feedback intake via NextVoice is envisioned but not yet scaffolded in this repository.
+Every feedback is evaluated for three impacts: **(1) a reasoned response**, **(2) an internal operational task in [NextTask](NextTask/README.md)** when required, and **(3) a structural transformation project in [NextProject](NextProject/README.md)** when justified and authorized. Each assessment is recorded, including reasons for not creating a task or project. Project execution is not an automatic consequence of every feedback. [NextResult](NextResult/README.md) is the proposed cross-cutting module for verifying actual human outcomes, rights safeguards and adverse impacts after the relevant interventions. [NextVoice](NextVoice/README.md) now has a **documentation scaffold** for individuals' feedback **and baseline/follow-up human-centered experience data**; [NextVote](NextVote/README.md) is designed for **group surveys/information collection and authorized voting**. [NextResult](NextResult/EVALUATION_ALGORITHM.md) will bring these legally collected inputs together with institutional evidence using a continuously evaluated, **human-approved AI-assisted algorithm**. No service or validated impact algorithm has been implemented.
 
 ## License
 
