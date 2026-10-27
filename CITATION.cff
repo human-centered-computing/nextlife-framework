@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use NextLife in research or publications, please cite this project and the specific version or release used."
+type: software
+title: "NextLife"
+authors:
+  - family-names: Delen
+    given-names: Murat
+    affiliation: "Human-Centered Computing"
+    orcid: ""
+repository-code: "https://github.com/human-centered-computing/nextlife"
+url: "https://github.com/human-centered-computing/nextlife"
+license: "AGPL-3.0"
+abstract: >-
+  NextLife is a human-centered digital software platform initiative
+  for institutional digital workflows, participation, and responsible
+  integration of artificial intelligence.
