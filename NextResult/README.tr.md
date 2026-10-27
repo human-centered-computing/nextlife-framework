@@ -1,0 +1,80 @@
+# NextResult — İnsan Merkezli Sonuç ve Etki Doğrulama
+
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+
+**Amaç:** NextResult, NextLife'ta geri bildirimlerin, kararların, görevlerin, projelerin ve katılımcı oylamaların **insanlar üzerinde oluşturduğu gerçek sonuçları değerlendiren, kanıtlarla doğrulayan ve izleyen** uygulama modülü olarak tasarlanacaktır. Temel sorumuz yalnızca “İş yapıldı mı?” değildir: **“İnsanın hayatında ne iyileşti, hakları korundu mu, kim yarar gördü ve kim zarar gördü?”**
+
+**Mevcut durum:** Yalnızca mimari ve belgelendirme hazırdır. Bu depoda çalışan NextResult servisi, API, veritabanı, otomatik değerlendirme veya kurumsal entegrasyon henüz yoktur.
+
+## Faaliyet, çıktı ve insani sonuç arasındaki fark
+
+- **Faaliyet:** Kurumun yanıt vermesi, oylama yapması, görev ataması veya proje başlatması.
+- **Çıktı:** Yanıtın iletilmesi, bir görevin tamamlanması, uygulamanın teslim edilmesi.
+- **İnsan merkezli sonuç:** Etkilenen kişilerin sorununun gerçekten azalması, hizmete daha adil erişmesi, yükünün hafiflemesi, haklarının korunması veya kalıcı iyileşme yaşaması.
+- **Olumsuz etki:** Bir grubun dışlanması, mahremiyetin zarar görmesi, eşitsizlik veya yeni mağduriyet oluşması.
+
+**Yanıt, tamamlanan görev, oy ve proje sayısı tek başına başarı kanıtı değildir.** Ölçülmeyen etkiyi ölçülmüş gibi göstermeyeceğiz; belirsizlik ve alternatif nedenleri açıkça koruyacağız.
+
+## NextLife içindeki yeri
+
+```text
+Yönetime katılım / geri bildirim (planlanan NextVoice, NextVote ve diğer kaynaklar)
+  ├─ 1. Yanıt ve bilgilendirme
+  ├─ 2. NextTask — kurum içi görev
+  └─ 3. NextProject — kurumsal dönüşüm projesi
+                        ↓
+NextResult — gerçekleşen insan merkezli sonuçların değerlendirilmesi
+  ├─ Başlangıç durumu ve hedeflenen iyileşme
+  ├─ Kanıtlar ve etkilenen kişilerin deneyimleri
+  ├─ İnsan hakları, erişilebilirlik, eşitlik ve zarar denetimi
+  ├─ İnsan değerlendirmesi, gerekçe ve belirsizlik
+  └─ Düzeltici karar önerisi ve yeniden kontrol
+                        ↓
+Sonuçlar kaynak geri bildirime, oylamaya, göreve veya projeye geri bağlanır.
+```
+
+**NextResult, her başvuru için otomatik açılan dördüncü işlem değildir; tüm modüllerin sonuçlarını değerlendiren ortak bir yapıdır.** Her geri bildirimin üç etki alanı — bilgilendirme, gerekli görev ve gerekli dönüşüm projesi — ayrı ayrı değerlendirilmeye devam eder. NextResult bunların ortaya çıkardığı sonuçları, etki düzeyi ve riskle orantılı biçimde inceler.
+
+## Önerilen değerlendirme süreci
+
+1. **Kaynağı belirle:** Geri bildirim, NextVote kararı, NextTask görevi veya NextProject projesini ve kurumun yetkili sorumlusunu ilişkilendir.
+2. **İnsani hedefi tanımla:** Etkilenen kişiler kim, çözülmesi gereken sorun nedir, gerçek iyileşme ve olası zarar nasıl tanımlanır?
+3. **Başlangıç durumunu kaydet:** Müdahale **öncesi** veriyi güvenilir ve hukuka uygun kaynaklardan al; başlangıç verisi yoksa açıkça belirt.
+4. **Kanıt topla:** İzinli ve erişilebilir katılım yöntemleriyle insanların deneyimlerini; uygun kurumsal ölçümlerle birlikte değerlendir. Özellikle dezavantajlı grupları gözden kaçırma.
+5. **İncele ve doğrula:** Öncesi/sonrası durumu, alternatif nedenleri, belirsizliği, eşitsizlikleri, hakları ve tekrarlanan sorunları birlikte değerlendir. Karar sorumluluğu insanda kalır.
+6. **Geri bildirim ve düzeltme:** Gerekçeli sonucu kaydet; gerekiyorsa **devam, düzeltme, yeniden tasarım, duraklatma veya sonlandırma** öner. Kaynak başvuruya sonucu bildir ve yeniden inceleme tarihi belirle.
+
+**İnsan hakları ortalama memnuniyet puanına indirgenemez.** Ciddi bir hak ihlali, yüksek toplam fayda gerekçesiyle görmezden gelinemez. Yapay zekâ, insanların haklarına ilişkin nihai karar mercii olamaz.
+
+## Önerilen sonuç kayıt modeli
+
+- `result_id`, `source_type`, `source_id` ve ilişkili geri bildirim/görev/proje/oylama kayıtları;
+- kurum, yetkili sorumlu, etkilenen gruplar, hukukî dayanak ve erişim yetkileri;
+- beklenen insani fayda, başlangıç koşulları, göstergeler ve değerlendirme dönemi;
+- kanıt bağlantıları, ölçüm yöntemleri, paydaş anlatıları, belirsizlik ve sınırlılıklar;
+- insan hakları, erişilebilirlik, eşitlik, zarar, itiraz ve muhalif değerlendirmeler;
+- değerlendirmeyi yapan yetkili kişi, gerekçeli sonuç, düzeltme görevi ve yeniden kontrol tarihi;
+- veri koruma, saklama, denetim ve rapor görünürlük kayıtları.
+
+Örnek durumlar: **değerlendirilmedi**, **değerlendirme planlandı**, **inceleniyor**, **kanıt yetersiz**, **iyileşme kanıtla destekleniyor**, **karma sonuç**, **zarar destekleniyor**, **yeniden inceleme gerekli**.
+
+## Modüllerle görev ayrımı
+
+| Yapı | Sorumluluk |
+| --- | --- |
+| **NextVoice (planlanan)** | Bireylerden geri bildirim almak ve yetkili sonuç bilgisini geri iletmek |
+| [NextVote](../NextVote/README.tr.md) | Danışma ve izin verilen oylamalarda katılımın ve kararın etkisini izlemek; oy gizliliğini korumak |
+| [NextTask](../NextTask/README.tr.md) | Operasyonel görevleri tamamlamak ve işin yapıldığına ilişkin kanıtları sunmak |
+| [NextProject](../NextProject/README.tr.md) | Dönüşüm projesini yürütmek, kilometre taşlarını ve sonuç hedeflerini yönetmek |
+| **NextResult** | İnsan merkezli sonuç kanıtlarını, bağımsız/insan denetimli değerlendirmeyi ve düzeltici önerileri ilişkilendirmek |
+| [NextReport](../NextReport/README.tr.md), [NextLog](../NextLog/README.tr.md), [NextApproval](../NextApproval/README.tr.md) | Gelecekte raporlama, denetim geçmişi ve yetkili onay mekanizmaları |
+
+## Bilimsel dayanak ve gelişim
+
+[NextAgora — İnsan Merkezli Etki Değerlendirmesi](../NextAgora/discussions/human-centered-impact-assessment/README.tr.md) konusundaki tartışmalar ve [vaka değerlendirme şablonu](../NextAgora/discussions/human-centered-impact-assessment/ASSESSMENT_TEMPLATE.tr.md), NextResult'ın araştırma temelidir. [Murat ve İbrahim'in ortak makalesi](../NextAgora/article/participatory-governance-to-institutional-transformation/README.tr.md) bu modeli henüz **öneri niteliğinde** ele alabilir; tamamlanmış bir sistem veya kanıtlanmış başarı olarak sunulmamalıdır.
+
+Tartışma ve bilimsel değerlendirme NextAgora'da, uygulama mimarisi burada geliştirilecektir. Yeni alt klasörler için açıklayıcı README ve üst dizinden bağlantı zorunludur. Katılımcı hakları, mahremiyet, gizlilik, erişilebilirlik, itiraz hakkı ve insan denetimi temel koşullardır.
+
+**İlk geliştirme adımı:** İlgili insanlarla birlikte sonuç veri modelini, kanıt ölçütlerini, hukuki güvenceleri ve değerlendirme yetkilerini tanımlamak; ardından yetkili ve sınırlı bir pilot geliştirmek.
+
+[NextLife ana sayfa](../README.tr.md) · [İnsan Merkezli Etki Değerlendirmesi tartışması](../NextAgora/discussions/human-centered-impact-assessment/README.tr.md)
