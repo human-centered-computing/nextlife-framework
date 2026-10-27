@@ -28,6 +28,14 @@ Dieser Ordner ist ein **Forschungs- und Diskussionsbereich in NextAgora**, keine
 
 Vor jeder Abstimmung müssen **Teilnahmeberechtigung, Zuständigkeit, Bindungswirkung, Beschlussregel, Quorum, Ergebnisprüfung und Einspruchsverfahren** festgelegt werden. **Eine unverbindliche Konsultation ist keine rechtlich verbindliche Wahl.** Wo Stimmgeheimnis erforderlich ist, muss es gewahrt und das Ergebnis dennoch überprüfbar sein.
 
+## Individuelle und kollektive Daten zur menschenzentrierten Wirkung
+
+**NextVoice** dient nicht nur Beschwerden und Vorschlägen, sondern auch individuellen **Ausgangs- und Folgemessungen**: Erfahrungen, Zugänglichkeit, Aufwand, Rechte, Belastungen und mögliche Schäden. Nicht jede Messantwort ist eine neue Beschwerde. [NextVoice](../../../NextVoice/README.de.md).
+
+**NextVote** verbindet zwei getrennte Modi: **Gruppenbefragung und gemeinsame Informationserhebung** sowie **zulässige Abstimmungen/Entscheidungen** berechtigter Personen oder Gruppen. Eine Befragung ist nicht automatisch eine verbindliche Wahl. [NextVote](../../../NextVote/README.de.md).
+
+**NextResult** kombiniert rechtmäßig nutzbare individuelle, kollektive und institutionelle Evidenz. Das [gemeinsam von Menschen und KI weiterentwickelte Verfahren](../../../NextResult/EVALUATION_ALGORITHM.de.md) soll testbar, versioniert und menschlich genehmigt sein; Rechte, Schäden, Unsicherheit und [Datenschutz bei Veröffentlichung](../../../NextResult/PUBLICATION_POLICY.de.md) werden gesondert überprüft. Bisher handelt es sich um Konzeption und Dokumentation.
+
 ## Offene Forschungsfragen
 
 1. **Inklusion:** Wie können Menschen ohne Internetzugang und bislang wenig vertretene Gruppen sinnvoll teilnehmen?
