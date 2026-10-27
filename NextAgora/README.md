@@ -39,6 +39,14 @@ A story can reveal overlooked assumptions, conflicts, unintended consequences, o
 - [Papers](papers/README.md) — research plans, article drafts, methods, and evidence.
 - [Projects](projects/README.md) — project briefs, prototypes, implementation planning, and evaluation.
 
+## Folder and project documentation standard
+
+Every new directory under **NextAgora** must contain its own `README.md` explaining **what the directory is for**, what belongs there, how it is used, and who maintains it. Link each new directory from the README of its parent folder so it can be discovered without searching GitHub. English is canonical; add `README.tr.md` and `README.de.md` translations when available. Do not leave undocumented or empty directories.
+
+Create **one dedicated directory per project** under [projects](projects/README.md), using a short, unique, lowercase `kebab-case` name (e.g. `projects/citizen-feedback/`). Each project directory starts with a `README.md` based on the [project template](projects/PROJECT_TEMPLATE.md), including its aim, scope, participants, status, related idea/discussion/research/scenario links, and contribution history. Register the project in the [projects index](projects/README.md). Keep idea, discussion, scenario, and paper records in their existing workspaces and cross-link rather than duplicating histories.
+
+Folder creation, README maintenance, and index updates are manual GitHub operations for now; no automatic directory creation or documentation synchronization is implied.
+
 ## Working rules
 
 - Each meaningful idea should have a stable identifier; related discussions, HCU story IDs, paper drafts, and project proposals link back to it.
