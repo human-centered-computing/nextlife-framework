@@ -35,6 +35,16 @@ Findings return to the original feedback, vote, task or project
 
 **NextResult is a cross-cutting evaluation function, not a fourth mandatory action created for every feedback.** All feedback may be eligible for outcome review, but the appropriate level, timing and type of assessment depend on materiality, risk and availability of evidence. In the existing feedback model, all three impact tracks — response, task and transformation project — continue to be assessed. NextResult evaluates the **results** of those tracks rather than creating a competing workflow.
 
+## Evidence inputs and continuously improved human–AI evaluation
+
+**NextVoice supplies two distinct individual-level inputs:** people's problems/solutions/feedback **and** optional human-centered outcome measurements (baseline, follow-up, lived experience, burdens, accessibility, rights and harm). **NextVote supplies two distinct collective processes:** structured information collection from a defined group, and separate lawful voting/decision events for a specified eligible person or group. NextTask, NextProject and authorized institutional sources provide independently verifiable intervention evidence.
+
+NextResult combines these sources **only where lawful and methodologically appropriate**; survey answers are not automatically votes, vote choices are not outcome data, and secret ballots are never joined to identifiable individual experiences. Collecting responses is not proof of representativeness or causality.
+
+The proposed [human–AI evaluation algorithm](EVALUATION_ALGORITHM.md) continuously improves through a **reviewed** process: design with affected people → collect/quality-check evidence → AI-assisted coding and analysis → human expert/rights review → supported domain-level human outcomes and uncertainty → corrective actions and follow-up → controlled comparison, validation, version approval and rollback. Algorithm updates require **explicit human authorization** and auditing; no AI-driven self-deployment. Negative outcomes, unrepresented groups and insufficient evidence remain visible.
+
+**Verified human benefit requires more than an algorithm score.** Include baselines, comparison where feasible, evidence provenance, outcome distribution, independent corroboration, documented harms and accountable human review. Only eligible results pass a separate privacy/publication gate.
+
 ## Proposed assessment lifecycle
 
 1. **Link the source:** Record the original feedback, consultation, vote, task or project and the legally responsible institution.
