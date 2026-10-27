@@ -6,7 +6,7 @@ Geprüfte Ideen werden in Anforderungen, Prototypen, IT- oder Organisationsproje
 
 ## Ein neues Projekt anlegen
 
-1. Projektziel festlegen und gegebenenfalls auf Einträge in `../ideas/`, `../discussions/`, `../scenario-reviews/` und `../article/` verweisen.
+1. Projektziel festlegen und gegebenenfalls auf Einträge in `../ideas/`, `../discussions/` und `../article/` sowie HCU-Geschichten im zugehörigen Diskussionsthema verweisen.
 2. Für jedes Projekt einen **eigenen Ordner** `projects/<projektname>/` mit eindeutigem, stabilem Namen in Kleinbuchstaben und `kebab-case` erstellen, z. B. `projects/citizen-feedback/`.
 3. `README.md` anhand von [PROJECT_TEMPLATE.md](PROJECT_TEMPLATE.md) anlegen. Zweck, Problem, Zielgruppe, Umfang, Verantwortliche, Beiträge, Status, Verknüpfungen und nächste Schritte beschreiben; keine Platzhalter in einem eingetragenen Projekt belassen.
 4. Bei Bedarf mit [PROJECT_TEMPLATE.tr.md](PROJECT_TEMPLATE.tr.md) und [PROJECT_TEMPLATE.de.md](PROJECT_TEMPLATE.de.md) Übersetzungen anlegen; die englische README ist maßgeblich.
