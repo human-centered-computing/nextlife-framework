@@ -15,6 +15,10 @@ Geprüfte Ideen werden in Anforderungen, Prototypen, IT- oder Organisationsproje
 
 GitHub speichert keine leeren Ordner. Die erste README legt damit zugleich den Projektordner an. Bis zur Einführung einer Automatisierung werden Verzeichnisse und Index manuell gepflegt.
 
+## Verbindung zu NextProject
+
+Dieser Ordner dient der Entwicklung **diskussions- und forschungsbasierter Projektvorschläge**, nicht der operativen Durchführung institutioneller Projekte. Nach fachlicher Prüfung und Genehmigung kann der Vorschlag mit [NextProject](../../NextProject/README.de.md) verbunden werden, dem geplanten Modul zur Umsetzung und Wirkungsbewertung institutioneller Transformationsprojekte. Die ursprüngliche Diskussion und Forschung verbleiben hier und werden verlinkt statt dupliziert.
+
 ## Projektverzeichnis
 
 _Noch kein einzelner Projektordner in diesem Verzeichnis eingetragen. Jedes neue Projekt wird hier ergänzt._
