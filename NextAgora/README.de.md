@@ -37,7 +37,6 @@ Aus Geschichten können übersehene Voraussetzungen, Konflikte und neue Fragen h
 - [Diskussionen](discussions/README.md)
 - [Szenarioanalysen](scenario-reviews/README.md)
 - [Artikelentwicklung](article/README.de.md) — zentraler Arbeitsbereich für wissenschaftliche Manuskripte; ein Ordner pro Artikel.
-- [Bisherige Forschungsdokumentation](papers/README.de.md) — bestehender `papers`-Ordner bleibt erhalten; neue Manuskripte liegen unter `article`.
 - [Projekte](projects/README.md)
 
 ## Standard für Ordner- und Projektdokumentation
