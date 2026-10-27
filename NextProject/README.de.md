@@ -1,0 +1,71 @@
+# NextProject — Institutionelle Transformation und Projektsteuerung
+
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+
+**Zweck:** NextProject ist ein geplantes NextLife-Modul, das begründete strukturelle Bedürfnisse und Rückmeldungen in verantwortungsvoll gesteuerte **institutionelle Transformationsprojekte** überführt und deren Wirkung bewertet. Es verwaltet den **Projektlebenszyklus**, nicht die Sammlung von Rückmeldungen oder gewöhnliche Aufgabenlisten.
+
+## Drei Wirkungsdimensionen jeder Rückmeldung
+
+**Jede Rückmeldung wird in drei getrennten Wirkungsdimensionen beurteilt.** Die Entscheidung und ihre Begründung werden jeweils dokumentiert.
+
+| Dimension | Maßnahme | Zuständiger Bereich | Regel |
+| --- | --- | --- | --- |
+| **1. Antwort / Information** | Eingang bestätigen, verständlich antworten und über Bearbeitung sowie Ergebnis informieren. | Zuständige Stelle für Rückmeldungen | Jede Rückmeldung erhält eine dokumentierte Antwort und Nachverfolgung. |
+| **2. Interne Aufgabe** | Für Probleme, die mit vorhandenen Befugnissen und Mitteln gelöst werden können, verantwortliche und terminierte Aufgaben anlegen. | [NextTask](../NextTask/README.md) | Bei Bedarf Aufgaben anlegen; sonst begründete Entscheidung erfassen. |
+| **3. Transformationsprojekt** | Wiederkehrende oder strukturelle Ursachen prüfen und nach zuständiger Genehmigung ein längerfristiges Projekt starten. | **NextProject** | Bei Bedarf und Genehmigung starten; sonst begründete Entscheidung erfassen. |
+
+**Drei Dimensionen bedeuten drei verpflichtende Bewertungen, nicht drei automatisch ausgelöste Maßnahmen.** Eine einfache Auskunft darf keine künstlichen Aufgaben und Projekte erzeugen. Eine dringliche Maßnahme und ein längerfristiges Transformationsprojekt können gleichzeitig aus einer Rückmeldung entstehen. Ein Projekt kann mehrere Rückmeldungen bündeln; die ursprünglichen Datensätze und individuellen Antworten bleiben erhalten.
+
+### Beispiel
+
+Rückmeldung: *„Unser Gebäude wird bei jedem Regen überflutet.“*
+
+1. **Antwort:** Eingang, zuständige Stelle, bekannte Ursachen und nächste Schritte mitteilen.
+2. **Aufgabe:** Untersuchung vor Ort, Reinigung oder vorläufige Sicherung mit Verantwortlichen und Frist in NextTask planen.
+3. **Projekt:** Bei struktureller Ursache eine dauerhafte Entwässerungslösung mit Umfang, Budget, Genehmigung, Zeitplan und Wirkungsbewertung in NextProject vorbereiten.
+
+## Arbeitsablauf und Systemgrenzen
+
+```text
+Rückmeldung (künftig NextVoice, NextForm oder autorisierte Kanäle)
+   ├── 1. Antwort / Information → Kommunikation und Rückmeldung
+   ├── 2. Aufgabenbewertung → NextTask → Durchführung und Ergebnis
+   └── 3. Projektbewertung → NextProject → Genehmigung → Umsetzung → Wirkung
+               ↘ Alle drei Dimensionen bleiben mit der Rückmeldung verknüpft.
+```
+
+- **NextVoice (geplant):** Erfassung von Rückmeldungen. In diesem Repository gibt es noch keinen NextVoice-Ordner und keine laufende Integration.
+- **NextTask:** Einzelaufgaben, Zuständigkeiten und Fristen; auch Projektaufgaben können verknüpft werden.
+- **NextProject:** Struktureller Bedarf, Projektkandidaten, Priorisierung, Machbarkeit, Finanzierung, Genehmigung, Umsetzung, Risiken und Wirkung.
+- **NextApproval / NextFlow:** Vorgesehene Freigabe- und Prozesssteuerung; noch keine technische Anbindung.
+- **NextLog / NextReport / NextContribution:** Zukünftige Nachvollziehbarkeit, Berichte und evidenzbasierte Anerkennung tatsächlicher Beiträge.
+- **NextAgora:** Unter [NextAgora/projects](../NextAgora/projects/README.de.md) entstehen Forschungs- und Konzeptentwürfe. **NextProject** ist dagegen der künftige operative Bereich für genehmigte oder zu prüfende institutionelle Projekte. Beide Bereiche werden verlinkt, nicht vermischt.
+
+## Mindestdaten für die drei Wirkungen
+
+- **Rückmeldung:** Eindeutige Kennung, Eingangskanal, Datum, Kategorie, zuständige Organisation, Dringlichkeit und Datenschutzeinstellungen.
+- **Antwort:** Status, zuständige Person, begründete Antwort, Benachrichtigungen und Rückfragen.
+- **Aufgabenbewertung:** Status, Begründung, verknüpfte Aufgabenkennungen, Zuständigkeiten, Fristen und Ergebnisse.
+- **Projektbewertung:** Status, Ursachenanalyse, Begründung, verknüpfte Projektkennungen, Sponsor, Genehmigung, Meilensteine und menschliche Wirkungsindikatoren.
+- **Rechenschaft:** Dokumentierte Entscheidungen, Korrekturen, Einsprüche, Zugriffsrechte und menschliche Aufsicht.
+
+Alle drei Bewertungen beginnen mit dem Status **Prüfung ausstehend**. Für Aufgabe und Projekt ist auch „nicht erforderlich“ eine gültige Entscheidung, wenn sie begründet ist. Eine erledigte Aufgabe beweist noch keine dauerhafte Lösung des ursprünglichen Problems.
+
+## Vorgeschlagener Projektlebenszyklus
+
+1. **Kandidat:** Strukturelles Problem und Quellen aus einer oder mehreren Rückmeldungen erfassen.
+2. **Bewertung:** Ursachen, Betroffene, Alternativen, Machbarkeit, Menschenrechte, Barrierefreiheit und Risiken prüfen.
+3. **Freigabe und Planung:** Verantwortliche, Umfang, Ressourcen, Zeitplan und Erfolgskriterien genehmigen lassen.
+4. **Umsetzung:** Meilensteine und NextTask-Aufgaben steuern; Entscheidungen nachvollziehbar dokumentieren.
+5. **Wirkungsprüfung:** Gemeinsam mit Betroffenen prüfen, ob sich die Situation messbar verbessert hat.
+6. **Abschluss oder Anpassung:** Ergebnisse an alle ursprünglichen Rückmeldungen zurückmelden; bei Bedarf überarbeiten.
+
+**Metriken:** Antwortqualität, dokumentierte Bewertungen, tatsächlich abgeschlossene Maßnahmen, Wiederauftreten des Problems, Rückmeldungen Betroffener und nachgewiesene Projektwirkung. Aktivität ist nicht mit menschlichem Nutzen gleichzusetzen.
+
+## Dokumentation und aktueller Stand
+
+Diese README erklärt den Zweck von `NextProject/`. Jeder künftige Unterordner erhält eine eigene erklärende README sowie einen Link aus der übergeordneten README. Englisch ist die maßgebliche Dokumentationssprache; türkische und deutsche Fassungen werden hier gepflegt.
+
+**Status: Nur Konzept und Dokumentation.** Es gibt in diesem Repository noch keinen NextProject-Dienst, keine Datenbank, keine API, keine Live-Integration zu NextVoice und keine automatische Erzeugung von Aufgaben oder Projekten.
+
+[NextLife](../README.de.md) · [NextTask](../NextTask/README.md) · [NextAgora-Projekte](../NextAgora/projects/README.de.md)
