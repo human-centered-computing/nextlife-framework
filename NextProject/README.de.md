@@ -62,6 +62,10 @@ Alle drei Bewertungen beginnen mit dem Status **Prüfung ausstehend**. Für Aufg
 
 **Metriken:** Antwortqualität, dokumentierte Bewertungen, tatsächlich abgeschlossene Maßnahmen, Wiederauftreten des Problems, Rückmeldungen Betroffener und nachgewiesene Projektwirkung. Aktivität ist nicht mit menschlichem Nutzen gleichzusetzen.
 
+## Menschenzentrierte Prüfung vor Projektabschluss
+
+Die Fertigstellung von Projekten, Aufgaben oder Meilensteinen ist **kein Beweis für den tatsächlichen Nutzen für Menschen**. Vor einem vorgeschlagenen Projektabschluss sind Ausgangslage, von Betroffenen bestätigte Ergebnisse, Teilhaberechte, Barrierefreiheit, unbeabsichtigte Schäden, mögliche Wiederholung des Problems und Korrekturmaßnahmen zu prüfen. Dafür dienen das eigenständige Thema [Menschenzentrierte Wirkungsbewertung](../NextAgora/discussions/human-centered-impact-assessment/README.de.md) und die [Fallvorlage](../NextAgora/discussions/human-centered-impact-assessment/ASSESSMENT_TEMPLATE.de.md). Dies ist eine geplante Anforderung, keine bereits implementierte automatische Prüfung.
+
 ## Dokumentation und aktueller Stand
 
 Diese README erklärt den Zweck von `NextProject/`. Jeder künftige Unterordner erhält eine eigene erklärende README sowie einen Link aus der übergeordneten README. Englisch ist die maßgebliche Dokumentationssprache; türkische und deutsche Fassungen werden hier gepflegt.
