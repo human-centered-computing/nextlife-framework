@@ -1,0 +1,57 @@
+# Partizipative Governance
+
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+
+**Diskussionsthema:** Wie können Menschen bei der Feststellung gesellschaftlicher und institutioneller Probleme, bei der Entwicklung von Lösungen, an gemeinsamen Entscheidungen und bei der Bewertung ihrer Auswirkungen **wirksam an der Verwaltung und Governance mitwirken**?
+
+Dieser Ordner ist ein **Forschungs- und Diskussionsbereich in NextAgora**, keine zusätzliche Anwendung. Menschenrechte, Inklusion, Transparenz, Rechenschaftspflicht und überprüfbare Beteiligung bilden den Rahmen.
+
+## Zwei einander ergänzende Beteiligungskanäle
+
+### NextVoice — Beteiligung durch Rückmeldungen und Vorschläge
+
+**NextVoice** ist ein **geplantes** NextLife-Modul, mit dem Menschen Bedürfnisse, Probleme, Kritik, Einwände, Ideen und Lösungsvorschläge einbringen und die institutionelle Bearbeitung nachvollziehen können.
+
+**Zu jeder Rückmeldung werden drei Wirkungsdimensionen geprüft:**
+
+1. **Antwort und Information:** Eingang bestätigen, begründet antworten und über Fortschritt sowie Ergebnis informieren.
+2. **Interne Aufgabe:** Wenn Maßnahmen innerhalb bestehender Zuständigkeiten erforderlich sind, Aufgaben in [NextTask](../../../NextTask/README.md) anlegen und nachverfolgen; andernfalls die Begründung dokumentieren.
+3. **Institutionelles Transformationsprojekt:** Bei wiederkehrenden oder strukturellen Problemen eine dauerhafte Lösung in [NextProject](../../../NextProject/README.de.md) prüfen und nach rechtmäßiger Genehmigung umsetzen; andernfalls die Begründung erfassen.
+
+**Drei Bewertungen bedeuten nicht, dass automatisch drei Maßnahmen entstehen.** Eine Rückmeldung kann gleichzeitig eine kurzfristige Aufgabe und ein langfristiges Projekt auslösen. Alle Beschlüsse und Ergebnisse bleiben mit der ursprünglichen Rückmeldung verknüpft.
+
+**Aktueller Stand:** In diesem Repository existieren noch kein `NextVoice/`-Ordner und keine funktionierende NextVoice-Integration. Hier wird die angestrebte Rolle konzeptionell beschrieben.
+
+### NextVote — Beteiligung durch Abstimmungen und gemeinsame Entscheidungen
+
+[NextVote](../../../NextVote/README.md) ist der dokumentierte NextLife-Arbeitsbereich für partizipative Abstimmungen, Konsultationen, die Priorisierung von Vorschlägen und – nur soweit rechtlich und institutionell zulässig – formelle Abstimmungsverfahren.
+
+Vor jeder Abstimmung müssen **Teilnahmeberechtigung, Zuständigkeit, Bindungswirkung, Beschlussregel, Quorum, Ergebnisprüfung und Einspruchsverfahren** festgelegt werden. **Eine unverbindliche Konsultation ist keine rechtlich verbindliche Wahl.** Wo Stimmgeheimnis erforderlich ist, muss es gewahrt und das Ergebnis dennoch überprüfbar sein.
+
+## Offene Forschungsfragen
+
+1. **Inklusion:** Wie können Menschen ohne Internetzugang und bislang wenig vertretene Gruppen sinnvoll teilnehmen?
+2. **Beteiligungsrechte:** Wer darf Vorschläge einbringen, Fragen stellen, Einwände erheben, abstimmen oder Ergebnisse kontrollieren? Wer bleibt formal entscheidungsbefugt?
+3. **Nachvollziehbarkeit:** Wie werden Antwort, Aufgabe, Transformationsprojekt und Ergebnis mit einer Rückmeldung verbunden, ohne personenbezogene Daten unnötig offenzulegen?
+4. **Legitimation:** Wann ist Beratung angemessen, wann Vertretung oder eine ausdrücklich genehmigte Abstimmung?
+5. **Recht und Ethik:** Wie werden Datenschutz, Barrierefreiheit, Diskriminierung, Wahlgeheimnis, Manipulationsrisiken und Interessenkonflikte berücksichtigt?
+6. **Rolle der KI:** Wie kann KI bei Kategorisierung, Übersetzung, Zusammenfassung und Auswertung helfen, ohne menschliche Entscheidungen oder Minderheitenpositionen zu verdrängen?
+7. **Reale Wirkung:** Wie messen wir nicht nur Beteiligungszahlen, sondern die tatsächliche Verbesserung für betroffene Menschen?
+
+## Vorgehensweise
+
+1. **Diskutieren:** Fragen, Quellen, Alternativen, Gegenargumente und offene Entscheidungen hier erfassen. Die README bleibt Übersicht und Themenverzeichnis; für umfangreiche Fragestellungen können gesonderte, englisch benannte Markdown-Notizen angelegt werden.
+2. **Idee entwickeln:** Ausgereifte Vorschläge unter [NextAgora/ideas](../../ideas/README.de.md) dokumentieren und zu diesem Thema zurückverlinken.
+3. **Szenarien untersuchen:** Bei Bedarf konkrete Geschichten aus dem [Human-Centered Universe](https://human-centered-computing.github.io/human-centered-universe/) mit ID und URL verlinken. Derzeit ist noch keine einzelne Geschichte ausgewählt. Fiktion ersetzt keine empirische Prüfung.
+4. **Ergebnisse entwickeln:** Wissenschaftliche Artikel gehören nach [NextAgora/article](../../article/README.de.md), Forschungs- und Projektvorschläge nach [NextAgora/projects](../../projects/README.de.md). Genehmigte operative Transformationsvorhaben können mit NextProject verbunden werden.
+5. **Erneut bewerten:** Erkenntnisse aus der Praxis, Kritik und Ergebnisse zurückführen und abweichende Ansichten erhalten. GitHub Discussions kann erst nach weiterer Reifung genutzt werden.
+
+## Dokumentation und Beiträge
+
+Jeder künftig angelegte Unterordner erhält eine eigene beschreibende `README.md` und wird hier verlinkt. Dateinamen sind englisch; `README.md` ist die maßgebliche Fassung, `README.tr.md` und `README.de.md` sind Übersetzungen. Menschliche Beiträge, KI-Hilfe und Quellen werden getrennt dokumentiert; siehe [NextContribution](../../../NextContribution/README.md). Ohne Berechtigung keine personenbezogenen Daten, vertraulichen Stimmabgaben oder anderen internen Informationen öffentlich teilen.
+
+**Verantwortliche und Beteiligte:** Noch nicht festgelegt.
+
+**Status:** Erste Diskussion und Dokumentation. Mit diesem Ordner wurden weder NextVoice-/NextVote-Anwendungen noch echte Wahlverfahren oder automatische Aufgaben- und Projektabläufe implementiert.
+
+[Zurück zu Diskussionen](../README.de.md) · [NextAgora](../../README.de.md)
