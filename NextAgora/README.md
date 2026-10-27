@@ -6,6 +6,10 @@
 
 NextAgora is the collaborative thinking and research workspace of NextLife. It brings together ideas, structured discussions, scholarly inquiry, paper drafts, scenarios, and proposals for real-world projects. Its purpose is not just to store suggestions, but to improve them through reasoned dialogue, criticism, documentation, and iterative learning.
 
+## Why the name “Agora”?
+
+In ancient Greek cities, the **agora** was a public gathering place for meetings, civic discussion, exchange, and everyday social life. **NextAgora** brings that idea into the digital world as NextLife's shared space where people and AI systems think together, discuss proposals, document contributions, and develop ideas into research and responsible action. Rather than being just another forum, NextAgora connects structured dialogue with traceable contributions, critical evaluation, and collaborative production.
+
 ## Two complementary environments
 
 **NextAgora — the place for inquiry and refinement.** Researchers and contributors propose an idea, identify the human need it addresses, gather evidence, examine legal and ethical implications, debate alternatives, and develop a reasoned hypothesis.
