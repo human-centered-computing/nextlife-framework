@@ -4,6 +4,16 @@
 
 Argumente, Gegenargumente, Quellen, Sichtweisen der Beteiligten, offene Fragen und Beschlüsse werden nachvollziehbar festgehalten. Abweichende Positionen bleiben erhalten.
 
+## Arbeitsablauf und Themenverzeichnis
+
+**Wir beginnen mit Diskussionen und nicht mit einem fertigen Projekt.** Forschungsfragen, Belege, Alternativen und Gegenpositionen werden in Themenordnern untersucht. Daraus entwickelte Vorschläge werden in [Ideas](../ideas/README.de.md) dokumentiert. Anschließend können wissenschaftliche Texte in [Article](../article/README.de.md), Umsetzungsprojekte in [Projects](../projects/README.de.md) oder beide entstehen. Die Ergebnisse werden zu den ursprünglichen Diskussionen zurückverlinkt.
+
+Jedes Thema und Unterthema benötigt eine eigene erklärende README mit Ziel, Fragen, Quellen, gegebenenfalls Zuständigkeiten und nächsten Schritten. Ausführliche Forschungsfragen können eigene Markdown-Diskussionsdokumente erhalten. Eine breitere GitHub-Discussion kann nach Prüfung von Reifegrad und Zugang später eröffnet werden; derzeit ist sie nicht eingerichtet.
+
+### Themenverzeichnis
+
+- [Arbeit und Beiträge](effort-and-contribution/README.de.md) — Sichtbarkeit, Nachweis, Anerkennung, Registerintegrität und Governance menschlicher sowie KI-unterstützter Beiträge. [EN](effort-and-contribution/README.md) · [TR](effort-and-contribution/README.tr.md)
+
 [Zurück zu NextAgora](../README.de.md)
 
 **Status:** Arbeitsbereichsdokumentation; keine Forschungs- oder Implementierungsdateien wurden automatisch übernommen.
