@@ -50,11 +50,11 @@ The decision's **legal and institutional authority**, electorate/eligibility, qu
 
 **Proposed collaboration:** Murat and İbrahim intend to develop a joint academic article based on this discussion. This is a **planned collaboration**, not a claim that a manuscript has been written, approved, or submitted; final authorship and contributor roles will reflect actual work and mutual agreement.
 
-**Working title (subject to revision):** *Participatory Governance: Linking Feedback, Voting and Institutional Transformation in Human-Centered Digital Systems.*
+**Working title (subject to revision):** *Informatics and Human-Centered Transformation: From Participatory Governance to Institutional Transformation.*
 
 **Research focus:** Study how NextVoice-style participation through feedback and NextVote-style participation through consultation or voting could be connected with a transparent three-impact feedback model (reasoned response, institutional task, and structural transformation project). Examine participation rights, institutional decision authority, data protection, explainability, contestability, human oversight, accountability and measurable human benefit. Distinguish proposals from empirical evidence and non-binding consultation from legally binding voting.
 
-**Next step:** Develop and challenge the research question and model in this topic. Once the conceptual framework and research method are mature, create **one manuscript directory** under [NextAgora/article](../../article/README.md) and link it back here. No article directory or manuscript is registered yet.
+**Article workspace created:** [Joint article README](../../article/participatory-governance-to-institutional-transformation/README.md) · [Initial manuscript outline](../../article/participatory-governance-to-institutional-transformation/manuscript.md). The folder and early outline now exist; the research question, literature, method, evidence, authorship decisions and submission remain under joint development. Discussion and critical feedback continue here.
 
 ## Documentation and attribution
 
