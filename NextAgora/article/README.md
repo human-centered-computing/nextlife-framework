@@ -24,8 +24,10 @@ This is **NextAgora's primary workspace for developing research articles** from 
 
 ## Article index
 
-_No individual manuscript has been registered yet._
+- [Informatics and Human-Centered Transformation: From Participatory Governance to Institutional Transformation](participatory-governance-to-institutional-transformation/README.md) — joint Murat–İbrahim manuscript planning and initial outline; feedback, NextVoice/NextVote participation and three institutional impacts. [TR](participatory-governance-to-institutional-transformation/README.tr.md) · [DE](participatory-governance-to-institutional-transformation/README.de.md)
+
+**Status:** First article workspace created; the manuscript remains an early outline. No study results or submission are claimed.
 
 [Return to NextAgora](../README.md)
 
-**Status:** Folder guidance only; no articles, automated migrations or publication workflows have been created.
+**Status:** One early manuscript workspace created. No publication, migration or automated workflow is implied.
