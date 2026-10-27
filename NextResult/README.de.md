@@ -36,6 +36,16 @@ Aufgabe oder das Projekt
 
 **NextResult ist keine automatisch für jede Rückmeldung erzeugte vierte Maßnahme.** Die ursprünglichen drei Wirkungsdimensionen (Antwort, gegebenenfalls Aufgabe, gegebenenfalls Projekt) bleiben bestehen. NextResult bewertet die daraus entstandenen Resultate abhängig von Bedeutung, Risiken und verfügbarer Evidenz.
 
+## Mensch–KI-Verfahren mit NextVoice- und NextVote-Evidenz
+
+**NextVoice erfasst zwei Arten individueller Daten:** Anliegen und Lösungsvorschläge **sowie menschenzentrierte Ausgangs- und Folgemessungen**, Erfahrungen, Belastungen, Zugänglichkeit, Rechte und Schäden. **NextVote arbeitet in zwei Modi:** gemeinsame Informationen von definierten Gruppen erheben **oder** unter rechtlicher und institutioneller Befugnis Stimmen beziehungsweise Entscheidungen einholen. Nachprüfbare Nachweise von NextTask, NextProject und zuständigen Stellen ergänzen die Daten.
+
+NextResult prüft diese Quellen **nur soweit rechtmäßig und methodisch sinnvoll**. Gruppenbefragungen sind keine automatisch bindenden Wahlen, geheime Einzelstimmen dürfen nicht mit identifizierbaren Erfahrungen verbunden werden. Auswahlverzerrungen und fehlende Antworten sind offenzulegen.
+
+Das vorgeschlagene [gemeinsam von Menschen und KI verbesserte Bewertungsverfahren](EVALUATION_ALGORITHM.de.md) sieht vor: mit Betroffenen Ziele festlegen → Evidenz zulässig erheben und prüfen → KI-gestützte vorläufige Analyse → unabhängige menschliche Rechte-/Schadensprüfung → mehrdimensionale Ergebnisse und Unsicherheit → Korrekturen und Nachprüfung → Versionsvergleich, Tests, **menschliche Freigabe** und Rollback. **Keine autonom durch KI genehmigten Änderungen.**
+
+Ein KI-Score beweist keinen Nutzen. Ausgangslage, geeignete Vergleiche, Erfahrungsberichte, abweichende Ergebnisse, Schäden und unabhängige Überprüfung sind maßgeblich. Öffentliche Resultate unterliegen zusätzlich einer eigenständigen Anonymisierungs- und Rechtsprüfung.
+
 ## Vorgeschlagener Prüfablauf
 
 1. **Ursprung verknüpfen:** Rückmeldung, Abstimmung, Aufgabe oder Projekt und die rechtlich verantwortliche Stelle erfassen.
