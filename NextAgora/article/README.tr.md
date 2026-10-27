@@ -30,7 +30,7 @@ NextLife ile ilgili araştırmalar, yalnızca kurumun kaç yanıt verdiğini, ka
 
 ## Makale dizini
 
-- [Bilişim ve İnsan Merkezli Dönüşüm: Katılımcı Yönetişimden Kurumsal Dönüşüme](participatory-governance-to-institutional-transformation/README.tr.md) — Murat ve İbrahim'in birlikte geliştireceği makalenin ilk araştırma planı ve taslak iskeleti. [EN](participatory-governance-to-institutional-transformation/README.md) · [DE](participatory-governance-to-institutional-transformation/README.de.md)
+- [Bilişim ve İnsan Merkezli Dönüşüm: Katılımcı Yönetişimden Kurumsal Dönüşüme](participatory-governance-to-institutional-transformation/README.tr.md) — Murat ve İbrahim'in NextVoice bireysel geri bildirim/etki ölçümü, NextVote toplu bilgi/oylama, üç kurumsal etki ve insan–yapay zekâ ortaklığında NextResult kanıt değerlendirmesi üzerine makalesi. [EN](participatory-governance-to-institutional-transformation/README.md) · [DE](participatory-governance-to-institutional-transformation/README.de.md)
 
 **Durum:** İlk makale klasörü ve başlangıç taslağı oluşturuldu; bilimsel sonuçlar ve gönderim henüz yoktur.
 
