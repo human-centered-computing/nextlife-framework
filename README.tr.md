@@ -17,7 +17,7 @@ NextLife; insanları, kurumları, araştırmaları ve modüler dijital hizmetler
 
 ## Uygulama modülleri
 
-Aşağıdaki 26 modülün klasörleri ve açıklamaları hazırlanmıştır. Kaynak kodu ve özel yapılandırmalar kişisel NextLife deposundan henüz taşınmadı.
+Aşağıdaki 27 modülün klasörleri ve açıklamaları hazırlanmıştır. Kaynak kodu ve özel yapılandırmalar kişisel NextLife deposundan henüz taşınmadı.
 
 - [NextAI](NextAI/README.md) · [Türkçe](NextAI/README.tr.md)
 - [NextApproval](NextApproval/README.md) · [Türkçe](NextApproval/README.tr.md)
@@ -39,6 +39,7 @@ Aşağıdaki 26 modülün klasörleri ve açıklamaları hazırlanmıştır. Kay
 - [NextPerson](NextPerson/README.md) · [Türkçe](NextPerson/README.tr.md)
 - [NextProject](NextProject/README.md) · [Türkçe](NextProject/README.tr.md) · [Deutsch](NextProject/README.de.md) — geri bildirimlerden kalıcı kurumsal dönüşüm projeleri.
 - [NextReport](NextReport/README.md) · [Türkçe](NextReport/README.tr.md)
+- [NextResult](NextResult/README.md) · [Türkçe](NextResult/README.tr.md) · [Deutsch](NextResult/README.de.md) — işlemlerin insanlara gerçek faydasını ve olası zararlarını kanıtla değerlendirme
 - [NextRole](NextRole/README.md) · [Türkçe](NextRole/README.tr.md)
 - [NextSearch](NextSearch/README.md) · [Türkçe](NextSearch/README.tr.md)
 - [NextStorage](NextStorage/README.md) · [Türkçe](NextStorage/README.tr.md)
@@ -48,7 +49,7 @@ Aşağıdaki 26 modülün klasörleri ve açıklamaları hazırlanmıştır. Kay
 
 ## Geri bildirimden üç etki
 
-Her geri bildirim için üç etki değerlendirilir: **(1) yanıt ve bilgilendirme**, **(2) ihtiyaç halinde [NextTask](NextTask/README.tr.md) üzerinde kurum içi görev**, **(3) yapısal sorun varsa ve yetkili onaylarsa [NextProject](NextProject/README.tr.md) üzerinden kurumsal dönüşüm projesi**. Her üç değerlendirme gerekçesiyle kaydedilir; görev veya proje gerekmiyorsa bunun da nedeni belirtilir. Böylece geri bildirimler otomatik olarak gereksiz görevlere veya projelere dönüşmez. NextVoice geri bildirim modülü planlanmaktadır, ancak bu depoda henüz klasörü bulunmamaktadır.
+Her geri bildirim için üç etki değerlendirilir: **(1) yanıt ve bilgilendirme**, **(2) ihtiyaç halinde [NextTask](NextTask/README.tr.md) üzerinde kurum içi görev**, **(3) yapısal sorun varsa ve yetkili onaylarsa [NextProject](NextProject/README.tr.md) üzerinden kurumsal dönüşüm projesi**. Her üç değerlendirme gerekçesiyle kaydedilir; görev veya proje gerekmiyorsa bunun da nedeni belirtilir. Böylece geri bildirimler otomatik olarak gereksiz görevlere veya projelere dönüşmez. [NextResult](NextResult/README.tr.md), bu aşamaların insanlara etkisini, hak güvencelerini, zararları ve gerekli düzeltmeleri kanıta dayalı biçimde değerlendirmek için planlanan ortak modüldür. NextVoice geri bildirim modülü planlanmaktadır, ancak bu depoda henüz klasörü bulunmamaktadır.
 
 ## Belgelendirme dilleri
 
