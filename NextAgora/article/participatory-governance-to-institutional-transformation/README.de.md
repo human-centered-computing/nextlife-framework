@@ -14,6 +14,20 @@ Zwei einander ergänzende Kanäle:
 
 Jede Rückmeldung wird hinsichtlich **dreier Wirkungen** geprüft: (1) begründete Antwort, (2) bei Bedarf [NextTask](../../../NextTask/README.md)-Aufgabe und (3) bei strukturellem Bedarf ein genehmigtes [NextProject](../../../NextProject/README.de.md)-Transformationsvorhaben. **Drei Pflichtprüfungen bedeuten nicht drei automatisch erzeugte Maßnahmen.**
 
+## Erweiterter Forschungsrahmen — menschliche Wirkung und anonyme Veröffentlichung
+
+Der wissenschaftliche Artikel untersucht nicht nur Beteiligung und Verwaltungsoutputs, sondern **den vollständigen Weg von Rückmeldungen zu nachweisbaren Verbesserungen für Menschen**.
+
+- **NextVoice (geplant):** Menschen melden Probleme, Bedürfnisse, Kritik, Einsprüche und Lösungsvorschläge.
+- **NextVote:** Rechtlich zur Teilnahme berechtigte und für eine zulässige Entscheidung bestimmte **Personen oder Gruppen** werden konsultiert oder stimmen gemäß vorher festgelegten Verfahrensregeln ab. Zuständigkeit, Bindungswirkung und Stimmgeheimnis bleiben geschützt.
+- **Drei getrennte Bewertungen:** Jede Rückmeldung wird auf **(1) begründete Antwort**, **(2) Bedarf für eine NextTask-Aufgabe** und **(3) Bedarf für ein genehmigtes NextProject-Transformationsvorhaben** geprüft. Eine Bewertung bedeutet **keine automatische Aufgabe oder Projektanlage**.
+- **NextResult:** Die tatsächlichen Auswirkungen für Betroffene werden anhand von Belegen, Ausgangslage, Menschenrechten, Gleichbehandlung, Zugänglichkeit, Dauerhaftigkeit und unbeabsichtigten Schäden bewertet.
+- **Öffentliches Ergebnis:** Nur **rechtmäßig freigegebene, hinreichend anonymisierte oder sicher aggregierte Erkenntnisse** dürfen nach Prüfung der Re-Identifizierungsgefahr und menschlicher Freigabe veröffentlicht werden. Personenbezogene Rohdaten und geheime Einzelstimmen bleiben geschützt. Ist eine sichere Veröffentlichung unmöglich, erfolgt **keine Veröffentlichung des Einzelfalls**.
+
+**Wissenschaftliche Unterscheidung:** Antwort, erledigte Aufgabe, Projektabschluss oder Stimmenzählung sind **Outputs**; nachweisbare Verbesserung für Menschen ist ein **Outcome**. Eine Konsultation berechtigt nicht von sich aus zur Eröffnung von Projekten.
+
+**Neue Dokumente:** [Forschungs- und Evaluationsentwurf (EN)](research-design.md) · [NextResult-Veröffentlichungs- und Datenschutzregeln (DE)](../../../NextResult/PUBLICATION_POLICY.de.md). Die methodischen Vorschläge wurden noch nicht empirisch geprüft.
+
 ## Geplante gemeinsame Arbeit
 
 - **Murat:** Forschungsperspektive Informatik, KI-gestützte Verfahren und Systemgestaltung.
