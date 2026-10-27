@@ -46,6 +46,10 @@ The decision's **legal and institutional authority**, electorate/eligibility, qu
 6. **AI-assisted governance:** How can AI support classification, summarization, translation and evidence review without replacing human decisions, suppressing minority positions or distorting votes?
 7. **Evaluation:** How do we measure meaningful inclusion, timely responses, contestability, tangible improvements and whether affected people actually benefited?
 
+## Transparency, confidentiality, and conflicting human rights — active discussion
+
+The focused [Transparency–Confidentiality Paradox discussion](transparency-confidentiality-paradox.md) examines why rights-protecting secrecy can also obstruct accountability, and why publicity can harm third parties. It develops competing arguments, a hypothetical NextVoice case, a reviewable-confidentiality decision test, and **11 linked academic, legal, human-rights and AI-governance readings**. [Turkish version and reading list](transparency-confidentiality-paradox.tr.md). Questions remain open; the note is linked to the joint article's Discussion section.
+
 ## Suggested research and design progression
 
 1. **Discuss here:** Record the question, stakeholder groups, alternatives, evidence, counterarguments, legal limitations and outstanding decisions. Keep this README as the maintained topic index, and add a separate descriptively named Markdown note only for a substantial discussion.
