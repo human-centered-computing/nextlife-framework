@@ -20,7 +20,7 @@ This is **NextAgora's primary workspace for developing research articles** from 
 - Add every active manuscript to the **Article index** below with a link and one-sentence description.
 - Do not duplicate raw discussion histories in manuscript files; link to their source records.
 - Document actual contributions and any use of AI; apply [NextContribution](../../NextContribution/README.md), publication ethics, confidentiality and authorship policies. Contribution acknowledgement is distinct from academic authorship.
-- The older [papers](../papers/README.md) folder remains for compatibility, but **new manuscripts should be prepared here**.
+- **This is NextAgora's only manuscript-development directory.** Place every new scientific article in a separate documented subdirectory here.
 
 ## Article index
 
