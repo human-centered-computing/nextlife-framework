@@ -22,12 +22,12 @@ Aus Geschichten können übersehene Voraussetzungen, Konflikte und neue Fragen h
 
 ## Der iterative Lernkreislauf
 
-1. **Idee formulieren:** Bedarf, Vorschlag und offene Fragen unter [ideas](ideas/README.md) dokumentieren.
-2. **Diskutieren:** Belege, Gegenargumente, Betroffene und Alternativen unter [discussions](discussions/README.md) prüfen.
-3. **Narrativ erkunden:** Eine geeignete Fragestellung in HCU als Geschichte oder Szenario untersuchen und den betreffenden Erzählknoten verlinken.
-4. **Reflektieren:** Risiken, übersehene Gesichtspunkte und neue Fragen unter [scenario-reviews](scenario-reviews/README.md) festhalten.
-5. **Zu NextAgora zurückkehren:** Die Idee erneut diskutieren, überarbeiten oder verwerfen.
-6. **Ergebnisse erarbeiten:** Wissenschaftliche Artikel unter [article](article/README.de.md), Umsetzungs- und IT-Projekte unter [projects](projects/README.md) oder beides entwickeln.
+1. **Diskutieren:** Mit einer Frage oder einem menschlichen Bedarf in einem Themenordner unter [discussions](discussions/README.de.md) beginnen und Belege, Gegenargumente sowie offene Fragen erhalten.
+2. **Idee formulieren:** Ein ausreichend begründeter Vorschlag wird mit Annahmen und offenen Fragen unter [ideas](ideas/README.de.md) dokumentiert und mit der Ursprungsdiskussion verknüpft.
+3. **Gedankenexperimente nutzen:** Bei Bedarf Szenarien im Human-Centered Universe erkunden, ohne Fiktion als empirischen Nachweis zu behandeln.
+4. **Auswerten und verbessern:** Erkenntnisse in [scenario-reviews](scenario-reviews/README.de.md) festhalten und zur Diskussion sowie zur Idee zurückführen.
+5. **Ergebnisse entwickeln:** Wissenschaftliche Texte unter [article](article/README.de.md) und/oder Umsetzungsprojekte unter [projects](projects/README.de.md) erstellen, mit Rückverweisen zur Diskussion.
+6. **Erneut prüfen:** Belege, Kritik und Tests berücksichtigen. Bei ausreichender Reife und geklärten Zugangsrechten kann GitHub Discussions für eine breitere Beteiligung genutzt werden.
 
 **Der Prozess ist ein Lernkreislauf und keine einmalige Abfolge.**
 
@@ -35,6 +35,7 @@ Aus Geschichten können übersehene Voraussetzungen, Konflikte und neue Fragen h
 
 - [Ideen](ideas/README.md)
 - [Diskussionen](discussions/README.md)
+- [Arbeit und Beiträge](discussions/effort-and-contribution/README.de.md) — erstes Thema zu Sichtbarkeit, Nachweis, Anerkennung, Registerintegrität und Governance.
 - [Szenarioanalysen](scenario-reviews/README.md)
 - [Artikelentwicklung](article/README.de.md) — zentraler Arbeitsbereich für wissenschaftliche Manuskripte; ein Ordner pro Artikel.
 - [Projekte](projects/README.md)
