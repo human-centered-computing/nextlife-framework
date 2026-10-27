@@ -6,6 +6,12 @@
 
 NextTask is the NextLife application workspace for task assignment, status tracking, deadlines, and team coordination.
 
+## Feedback integration and division of responsibility
+
+Every incoming feedback is assessed for **(1) response**, **(2) operational task**, and **(3) institutional transformation project**. NextTask manages **only the operational task track**, where an actionable assignment is warranted. Each task links to its originating feedback record, responsible unit, deadline, updates and completion evidence. When no task is required, record the reason in the originating feedback assessment instead of opening a dummy task.
+
+A recurring or structural issue may need both an immediate NextTask action and a longer-term project in [NextProject](../NextProject/README.md). A NextProject project may also create linked implementation tasks here. Completing a task does not automatically close the feedback or prove lasting institutional improvement. The feedback intake and automatic integrations remain proposals, not deployed functionality in this repository.
+
 ## Architecture
 
 Application-specific configuration, interfaces, and integrations belong here. Shared open-source Core components should remain independently versioned and be referenced through the central [Core catalog](../Core/README.md), rather than copied into this module.
