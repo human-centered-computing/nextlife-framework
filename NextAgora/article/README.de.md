@@ -30,7 +30,7 @@ Der [gemeinsame Artikel über Partizipative Governance](participatory-governance
 
 ## Artikelverzeichnis
 
-- [Informatik und menschenzentrierte Transformation: Von partizipativer Governance zur institutionellen Transformation](participatory-governance-to-institutional-transformation/README.de.md) — geplante gemeinsame wissenschaftliche Arbeit von Murat und İbrahim mit erster Manuskriptgliederung. [EN](participatory-governance-to-institutional-transformation/README.md) · [TR](participatory-governance-to-institutional-transformation/README.tr.md)
+- [Informatik und menschenzentrierte Transformation: Von partizipativer Governance zur institutionellen Transformation](participatory-governance-to-institutional-transformation/README.de.md) — gemeinsame Arbeit von Murat und İbrahim zu NextVoice-Einzelmessungen, NextVote-Gruppenbefragungen und Abstimmungen sowie menschenzentrierter NextResult-Evidenzprüfung im Mensch–KI-Verfahren. [EN](participatory-governance-to-institutional-transformation/README.md) · [TR](participatory-governance-to-institutional-transformation/README.tr.md)
 
 **Status:** Erster Manuskriptordner und Gliederung angelegt; keine Ergebnisse oder Einreichung.
 
