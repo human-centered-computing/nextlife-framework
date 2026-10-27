@@ -13,6 +13,7 @@ Each topic and subtopic must have a descriptive README explaining its purpose, r
 ### Topic directory
 
 - [Effort and Contribution](effort-and-contribution/README.md) — recognition, traceability, evidence, approval, record integrity and governance of human and AI-assisted contributions. [TR](effort-and-contribution/README.tr.md) · [DE](effort-and-contribution/README.de.md)
+- [Participatory Governance](participatory-governance/README.md) — individual participation in governance via planned NextVoice feedback and NextVote decision processes; traceability from information to tasks and institutional projects. [TR](participatory-governance/README.tr.md) · [DE](participatory-governance/README.de.md)
 
 [Back to NextAgora](../README.md)
 
