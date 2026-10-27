@@ -18,19 +18,22 @@
 ## NextLife içindeki yeri
 
 ```text
-Yönetime katılım / geri bildirim (planlanan NextVoice, NextVote ve diğer kaynaklar)
-  ├─ 1. Yanıt ve bilgilendirme
-  ├─ 2. NextTask — kurum içi görev
-  └─ 3. NextProject — kurumsal dönüşüm projesi
-                        ↓
-NextResult — gerçekleşen insan merkezli sonuçların değerlendirilmesi
-  ├─ Başlangıç durumu ve hedeflenen iyileşme
-  ├─ Kanıtlar ve etkilenen kişilerin deneyimleri
-  ├─ İnsan hakları, erişilebilirlik, eşitlik ve zarar denetimi
-  ├─ İnsan değerlendirmesi, gerekçe ve belirsizlik
-  └─ Düzeltici karar önerisi ve yeniden kontrol
-                        ↓
-Sonuçlar kaynak geri bildirime, oylamaya, göreve veya projeye geri bağlanır.
+NextVoice: bireysel geri bildirim + bireysel insan merkezli ölçüm
+  └─ Gerçek geri bildirim için üç ayrı kurumsal değerlendirme:
+       1. Yanıt ve bilgilendirme
+       2. Gerekiyorsa NextTask görevi
+       3. Gerekiyorsa ve onaylanırsa NextProject dönüşümü
+
+NextVote (ayrı): toplu bilgi/anket + yetkili oy/karar
+NextTask / NextProject: uygulamanın doğrulanabilir kanıtları
+                       ↓
+NextResult: hukuka ve ölçüme uygun kanıtların birlikte analizi
+  bireysel deneyimler + toplu veriler + kurum kayıtları
+  AI destekli ön analiz → insanlarca yarar/hak/zarar incelemesi
+  onaylı algoritma sürümü → belirsizlik ve tekrar ölçüm
+                       ↓
+Korunan vaka raporu → hukuk/gizlilik denetimi → güvenli kamusal sonuç
+                       ↘ bulgular bireylere ve kurumlara geri bildirilir
 ```
 
 **NextResult, her başvuru için otomatik açılan dördüncü işlem değildir; tüm modüllerin sonuçlarını değerlendiren ortak bir yapıdır.** Her geri bildirimin üç etki alanı — bilgilendirme, gerekli görev ve gerekli dönüşüm projesi — ayrı ayrı değerlendirilmeye devam eder. NextResult bunların ortaya çıkardığı sonuçları, etki düzeyi ve riskle orantılı biçimde inceler.
