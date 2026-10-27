@@ -15,6 +15,10 @@ Tartışılarak olgunlaştırılan fikirler gereksinimlere, prototiplere, biliş
 
 GitHub boş klasörleri saklamaz; projeyi açan ilk dosya aynı zamanda `README.md` olmalıdır. Klasör oluşturma ve dizin güncelleme işlemleri, otomasyon geliştirilinceye kadar elle yapılır.
 
+## NextProject ile ilişki
+
+Bu klasörde **tartışma ve araştırmadan doğan proje önerilerini** geliştiriyoruz; kurumun fiilen yürüteceği projelerin operasyonel kayıtları burada tutulmaz. Değerlendirme ve yetkili onayı sonrasında uygulanacak öneri, kurumsal dönüşüm projelerini yönetmesi planlanan [NextProject](../../NextProject/README.tr.md) modülüne bağlanır. Konu tartışmaları, kanıtları ve fikir tarihçesi burada korunur; aynı geçmiş farklı klasörlere kopyalanmaz.
+
 ## Proje dizini
 
 _Henüz bu dizine kaydedilmiş ayrı bir proje klasörü yoktur. Oluşturulan her gerçek proje buraya eklenir._
