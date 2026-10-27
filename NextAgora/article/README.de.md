@@ -24,8 +24,10 @@ Dies ist der **zentrale Arbeitsbereich für wissenschaftliche Artikel in NextAgo
 
 ## Artikelverzeichnis
 
-_Noch keine einzelnen Manuskripte eingetragen._
+- [Informatik und menschenzentrierte Transformation: Von partizipativer Governance zur institutionellen Transformation](participatory-governance-to-institutional-transformation/README.de.md) — geplante gemeinsame wissenschaftliche Arbeit von Murat und İbrahim mit erster Manuskriptgliederung. [EN](participatory-governance-to-institutional-transformation/README.md) · [TR](participatory-governance-to-institutional-transformation/README.tr.md)
+
+**Status:** Erster Manuskriptordner und Gliederung angelegt; keine Ergebnisse oder Einreichung.
 
 [Zurück zu NextAgora](../README.de.md)
 
-**Status:** Dokumentation vorhanden; es wurden keine Artikel oder automatischen Publikationsprozesse angelegt.
+**Status:** Ein erster Manuskriptordner mit Gliederung ist angelegt; kein automatisches Publikationsverfahren.
