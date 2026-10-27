@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="80" viewBox="0 0 320 80" role="img" aria-label="NextSearch">
+  <rect width="320" height="80" rx="18" fill="#071B33"/>
+  <circle cx="42" cy="40" r="22" fill="#17D4B2" opacity="0.95"/>
+  <path d="M33 41h18m-9-9v18" stroke="#071B33" stroke-width="5" stroke-linecap="round"/>
+  <text x="78" y="36" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">NextSearch</text>
+  <text x="80" y="58" fill="#9FD8D0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500">Search &amp; Analytics Platform</text>
+</svg>

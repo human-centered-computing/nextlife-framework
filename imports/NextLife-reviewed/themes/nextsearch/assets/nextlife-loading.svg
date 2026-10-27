@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="220" viewBox="0 0 220 220" role="img" aria-label="NextSearch loading">
+  <rect width="220" height="220" rx="42" fill="#071B33"/>
+  <circle cx="110" cy="95" r="40" fill="none" stroke="#17D4B2" stroke-width="12"/>
+  <line x1="138" y1="123" x2="164" y2="149" stroke="#17D4B2" stroke-width="12" stroke-linecap="round"/>
+  <text x="110" y="184" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">NextSearch</text>
+</svg>

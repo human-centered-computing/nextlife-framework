@@ -1,0 +1,27 @@
+# NextLife / NextSearch branding for OpenSearch Dashboards
+#
+# Mount this file to:
+#   /usr/share/opensearch-dashboards/config/opensearch_dashboards.yml
+#
+# Mount the assets directory to:
+#   /usr/share/opensearch-dashboards/assets
+#
+# Asset URLs are served by OpenSearch Dashboards from /ui/assets/*.
+# Keep the rest of the OpenSearch connection settings in docker-compose.yml
+# environment variables or merge them into this file if your deployment needs it.
+
+server.host: "0.0.0.0"
+
+opensearchDashboards.branding:
+  logo:
+    defaultUrl: "/ui/assets/nextlife-logo.svg"
+    darkModeUrl: "/ui/assets/nextlife-logo-dark.svg"
+  mark:
+    defaultUrl: "/ui/assets/nextlife-mark.svg"
+    darkModeUrl: "/ui/assets/nextlife-mark-dark.svg"
+  loadingLogo:
+    defaultUrl: "/ui/assets/nextlife-loading.svg"
+    darkModeUrl: "/ui/assets/nextlife-loading-dark.svg"
+  faviconUrl: "/ui/assets/favicon.svg"
+  applicationTitle: "NextSearch Dashboards"
+  useExpandedHeader: true
