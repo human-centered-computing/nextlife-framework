@@ -24,8 +24,10 @@ Bu klasör, NextAgora'da konu bazlı yürütülen tartışma ve araştırmaları
 
 ## Makale dizini
 
-_Henüz ayrı bir makale kaydedilmedi._
+- [Bilişim ve İnsan Merkezli Dönüşüm: Katılımcı Yönetişimden Kurumsal Dönüşüme](participatory-governance-to-institutional-transformation/README.tr.md) — Murat ve İbrahim'in birlikte geliştireceği makalenin ilk araştırma planı ve taslak iskeleti. [EN](participatory-governance-to-institutional-transformation/README.md) · [DE](participatory-governance-to-institutional-transformation/README.de.md)
+
+**Durum:** İlk makale klasörü ve başlangıç taslağı oluşturuldu; bilimsel sonuçlar ve gönderim henüz yoktur.
 
 [NextAgora ana sayfası](../README.tr.md)
 
-**Durum:** Belgelendirme standardı oluşturulmuştur. Henüz makale, otomatik aktarım veya yayın altyapısı kurulmamıştır.
+**Durum:** Bir makale klasörü ve başlangıç iskeleti açıldı. Otomatik aktarım veya yayın altyapısı henüz kurulmadı.
