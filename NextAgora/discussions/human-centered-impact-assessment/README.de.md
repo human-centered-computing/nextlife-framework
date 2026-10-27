@@ -64,6 +64,10 @@ Die [Vorlage für menschenzentrierte Wirkungsbewertung](ASSESSMENT_TEMPLATE.de.m
 - [Human-Centered Universe](https://human-centered-computing.github.io/human-centered-universe/) — optionales Gedankenexperiment, kein empirischer Beleg.
 - [NextContribution](../../../NextContribution/README.md) — Anerkennung tatsächlich erbrachter Beiträge.
 
+## NextResult — geplantes Anwendungsmodul
+
+Die Forschungsfragen, Bewertungskriterien und Fallvorlagen dieser Diskussion bilden die Grundlage für [NextResult](../../../NextResult/README.de.md), ein eigenständiges NextLife-Modul zur evidenzbasierten Prüfung tatsächlicher menschlicher Wirkungen. **Dieser Ordner bleibt der wissenschaftliche Diskussionsraum; NextResult ist der geplante operative Anwendungsbereich.** Weder fertige Software noch empirisch nachgewiesene Ergebnisse werden behauptet.
+
 ## Dokumentation und Status
 
 Annahmen, Quellen, Betroffene, Gegenpositionen, Entscheidungsträger und Prüftermine bleiben dokumentiert. Keine unbefugte Veröffentlichung von personenbezogenen Daten oder vertraulichen Wahlunterlagen. Neue Unterordner benötigen eine eigene erklärende README und eine Verlinkung hier. Englisch ist die maßgebliche Dokumentationssprache; Türkisch und Deutsch sind vorhanden.
