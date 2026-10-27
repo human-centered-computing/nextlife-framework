@@ -48,6 +48,8 @@ Bu kayıt ortak makale niyetini gösterir. Kesin yazar sırası, akademik kurum 
 
 **Makalenin değerlendirme ölçütü insanların yaşadığı gerçek değişim olmalıdır.** Geri bildirime yanıt verilmesi, oylama yapılması, görev kapanması veya proje tamamlanması tek başına yarar kanıtı sayılmayacaktır. [İnsan Merkezli Etki Değerlendirmesi tartışması](../../discussions/human-centered-impact-assessment/README.tr.md) ve [vaka şablonu](../../discussions/human-centered-impact-assessment/ASSESSMENT_TEMPLATE.tr.md) aracılığıyla başlangıç koşulları, etkilenen bireylerin deneyimleri, haklar, olası zararlar, kanıtlar ve düzeltici kararlar araştırma yöntemine dâhil edilecektir. **Henüz gerçek sonuçlar doğrulanmış değildir.**
 
+**Planlanan sonuç değerlendirme modülü:** Makalede insanlara sağlanan gerçek sonuçların kanıtla incelenmesi için [NextResult](../../../NextResult/README.tr.md) modülünü mimari öneri olarak ele alacağız. Çalışan veya etkisi doğrulanmış yazılım iddia edilmeyecektir.
+
 ## Öncelikli kararlar
 
 Kesin makale başlığını, temel araştırma sorusunu, yöntemi, hangi hukuk düzenleri/kurumların inceleneceğini, kaynak tarama protokolünü, olası pilotu, yazar rollerini ve hedef dergi/konferansı birlikte belirleyeceğiz. Akademik kaynakça, etik değerlendirme ve deneysel sonuçlar henüz hazırlanmadı.
