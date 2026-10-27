@@ -60,6 +60,8 @@ The decision's **legal and institutional authority**, electorate/eligibility, qu
 
 The completion of a NextVoice response, a NextTask assignment, a NextVote consultation or a NextProject project **must not be equated with a successful human outcome**. Investigate baseline conditions, participation rights, the experiences of affected people, unintended harms, and corrective decisions through the separate [Human-Centered Impact Assessment](../human-centered-impact-assessment/README.md) topic and its [assessment template](../human-centered-impact-assessment/ASSESSMENT_TEMPLATE.md). This framework is also linked to the joint research manuscript; evidence collection and real-world validation remain to be done.
 
+**NextResult (proposed):** The cross-module assessment of real human outcomes will be organized through [NextResult](../../../NextResult/README.md), drawing on the separate [Human-Centered Impact Assessment](../human-centered-impact-assessment/README.md) topic. It does not replace the three assessed feedback tracks or legitimate human decisions.
+
 ## Documentation and attribution
 
 Every future subfolder must include a descriptive `README.md` and a link from this README. English is the canonical documentation language; maintain `README.tr.md` and `README.de.md` as translations. Record meaningful human contributions and AI assistance separately; see [NextContribution](../../../NextContribution/README.md). Do not include identifiable feedback, confidential ballots or other private material in this public discussion without authorization.
