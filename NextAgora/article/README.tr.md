@@ -20,7 +20,7 @@ Bu klasör, NextAgora'da konu bazlı yürütülen tartışma ve araştırmaları
 - Başlatılan her makaleyi aşağıdaki **Makale dizinine** bağlantı ve kısa açıklamayla ekle.
 - Tartışma geçmişini makaleye kopyalamak yerine ilgili belgelere bağlantı ver.
 - İnsan emeğini, yapay zekâ desteğini ve gerçek katkıları kayıt altına al. [NextContribution](../../NextContribution/README.tr.md) ilkelerini ve akademik yazarlık, gizlilik, telif ve etik kurallarını uygula. Katkı tanınması akademik yazarlıkla aynı şey değildir.
-- Önceden oluşturulan [papers](../papers/README.tr.md) klasörü bağlantıların bozulmaması için korunur; **yeni makaleler burada hazırlanır**.
+- **NextAgora'da bilimsel makalelerin geliştirileceği tek ana klasör burasıdır.** Her makale burada ayrı ve açıklamalı bir alt klasörde hazırlanır.
 
 ## Makale dizini
 
