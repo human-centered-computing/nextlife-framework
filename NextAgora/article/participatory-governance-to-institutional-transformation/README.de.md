@@ -58,6 +58,16 @@ Dies bezeichnet eine beabsichtigte Zusammenarbeit; endgültige Reihenfolge der A
 - [Ideenverzeichnis](../../ideas/README.de.md)
 - [NextContribution](../../../NextContribution/README.md)
 
+## Individuelle und kollektive Evidenz sowie gemeinsame Mensch–KI-Bewertung
+
+**NextVoice ist nicht auf Beschwerden und Vorschläge beschränkt.** Es soll gesondert **menschenzentrierte Messdaten** zu Erfahrungen, Ausgangs-/Folgezeitpunkten, Zeitaufwand, Zugänglichkeit, Rechten, Fairness und Schäden erheben. [NextVoice](../../../NextVoice/README.de.md).
+
+**NextVote besitzt zwei Zwecke:** **(a)** strukturierte Gruppenbefragungen und gemeinsame Informationserhebung sowie **(b)** zulässige Abstimmungen und Entscheidungen rechtlich berechtigter Personen oder Gruppen. Eine Befragung ist keine automatisch bindende Wahl; geheime Stimmen werden nicht mit identifizierbaren Erfahrungsdaten verknüpft. [NextVote](../../../NextVote/README.de.md).
+
+**NextResult** führt rechtmäßig nutzbare individuelle Messungen, Gruppenerkenntnisse und institutionelle Umsetzungsnachweise zusammen. Das geplante [Mensch–KI-Bewertungsverfahren](../../../NextResult/EVALUATION_ALGORITHM.de.md) wird durch Feedback, unabhängige Tests, Prüfung verschiedener Gruppen, menschenrechtliche Kontrolle, **menschliche Genehmigung**, Versionierung und Rollback weiterentwickelt. Es berichtet mehrere Wirkungsbereiche, Unsicherheit und Evidenzqualität — **ohne unbelegte Kausalbehauptungen**.
+
+Öffentliche Ergebnisse durchlaufen zusätzlich eine [Datenschutz- und Veröffentlichungsprüfung](../../../NextResult/PUBLICATION_POLICY.de.md). **Bisher handelt es sich um eine Forschungsarchitektur ohne durchgeführte Messungen oder validiertes Modell.**
+
 ## Validierung menschenzentrierter Ergebnisse
 
 **Maßstab der wissenschaftlichen Bewertung soll die tatsächliche Verbesserung für Menschen sein.** Antworten, Stimmen, abgeschlossene Aufgaben oder Projekte sind für sich genommen kein Wirkungsnachweis. Im eigenständigen Thema [Menschenzentrierte Wirkungsbewertung](../../discussions/human-centered-impact-assessment/README.de.md) mit [Fallvorlage](../../discussions/human-centered-impact-assessment/ASSESSMENT_TEMPLATE.de.md) werden Ausgangslage, Erfahrungen Betroffener, Rechte, mögliche Schäden, Vergleichsdaten und Korrekturen als Prüfrahmen entwickelt. **Bisher wurden keine realen Wirkungen bestätigt.**
