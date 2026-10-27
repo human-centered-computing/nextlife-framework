@@ -32,8 +32,10 @@ NextLife ile ilgili araştırmalar, yalnızca kurumun kaç yanıt verdiğini, ka
 
 - [Bilişim ve İnsan Merkezli Dönüşüm: Katılımcı Yönetişimden Kurumsal Dönüşüme](participatory-governance-to-institutional-transformation/README.tr.md) — Murat ve İbrahim'in NextVoice bireysel geri bildirim/etki ölçümü, NextVote toplu bilgi/oylama, üç kurumsal etki ve insan–yapay zekâ ortaklığında NextResult kanıt değerlendirmesi üzerine makalesi. [EN](participatory-governance-to-institutional-transformation/README.md) · [DE](participatory-governance-to-institutional-transformation/README.de.md)
 
-**Durum:** İlk makale klasörü ve başlangıç taslağı oluşturuldu; bilimsel sonuçlar ve gönderim henüz yoktur.
+- [Sanayi 5.0 — İnsan Odaklı, Sürdürülebilir ve Dayanıklı Sanayi](industry-5-0/README.tr.md) — temel Avrupa Komisyonu belgeleri ve hakemli çalışmalardan oluşan [13 açıklamalı, bağlantılı kaynak](industry-5-0/references.tr.md) ile ayrı araştırma/makale alanı; henüz makale taslağı yazılmadı. [EN](industry-5-0/README.md) · [EN kaynakça](industry-5-0/references.md)
+
+**Durum:** İki ayrı makale çalışma alanı kayıtlıdır: katılımcı yönetişim için erken makale iskeleti ve Sanayi 5.0 için kaynakça odaklı yeni araştırma klasörü. Doğrulanmış saha araştırması, gönderim veya yayın iddiası yoktur.
 
 [NextAgora ana sayfası](../README.tr.md)
 
-**Durum:** Bir makale klasörü ve başlangıç iskeleti açıldı. Otomatik aktarım veya yayın altyapısı henüz kurulmadı.
+**Durum:** Bağımsız belgelenmiş iki çalışma alanı bulunur. Otomatik aktarım veya yayın altyapısı kurulmuş değildir.
