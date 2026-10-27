@@ -1,0 +1,53 @@
+# Informatik und menschenzentrierte Transformation: Von partizipativer Governance zur institutionellen Transformation
+
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+
+**Status:** Geplanter gemeinsamer wissenschaftlicher Artikel; erste Konzeption und Manuskriptgliederung. **Noch nicht eingereicht, veröffentlicht oder begutachtet.**
+
+## Ziel
+
+Untersuchen, wie Rückmeldungen, Verbesserungsvorschläge und kollektive Mitwirkung durch eine **menschenzentrierte, rechtsstaatliche und überprüfbare Governance** zu institutionellen Entscheidungen und tatsächlicher Verbesserung für Betroffene führen können.
+
+Zwei einander ergänzende Kanäle:
+- **NextVoice (geplant):** Rückmeldungen, Anliegen, Einwände und Lösungsvorschläge von Menschen.
+- **[NextVote](../../../NextVote/README.md):** Konsultationen, partizipative Priorisierung und Abstimmungen nur bei entsprechender rechtlicher und institutioneller Befugnis. Unverbindliche Umfragen sind keine bindenden Wahlen.
+
+Jede Rückmeldung wird hinsichtlich **dreier Wirkungen** geprüft: (1) begründete Antwort, (2) bei Bedarf [NextTask](../../../NextTask/README.md)-Aufgabe und (3) bei strukturellem Bedarf ein genehmigtes [NextProject](../../../NextProject/README.de.md)-Transformationsvorhaben. **Drei Pflichtprüfungen bedeuten nicht drei automatisch erzeugte Maßnahmen.**
+
+## Geplante gemeinsame Arbeit
+
+- **Murat:** Forschungsperspektive Informatik, KI-gestützte Verfahren und Systemgestaltung.
+- **İbrahim:** Forschungsperspektive Menschenrechte, Recht und partizipative Governance.
+
+Dies bezeichnet eine beabsichtigte Zusammenarbeit; endgültige Reihenfolge der Autoren, institutionelle Angaben und Beitragsrollen werden gemeinsam und auf Grundlage tatsächlicher Arbeit abgestimmt.
+
+## Vorläufige Forschungsfragen
+
+1. Wie können Rückmeldungen und Beteiligung nachvollziehbar zu Antworten, Aufgaben und institutionellen Transformationsprojekten führen?
+2. Wie werden Teilhaberechte, rechtliche Entscheidungsbefugnisse, Datenschutz, Barrierefreiheit, Gleichbehandlung und Beschwerdewege geschützt?
+3. Wie kann KI bei der Auswertung unterstützen, ohne menschliche Entscheidungen oder Abstimmungen zu ersetzen oder zu manipulieren?
+4. Welche Indikatoren messen tatsächlichen menschlichen Nutzen statt bloßer Aktivitätszahlen?
+
+## Vorgeschlagener Forschungsansatz — noch nicht durchgeführt
+
+1. **Literatur- und vergleichende Analyse:** Partizipative Governance, digitale Beteiligung, Verwaltungsrecht, Menschenrechte und menschenzentrierte Digitalisierung; Quellen werden erst recherchiert und überprüft.
+2. **Konzeptionelles / Design-Science-Modell:** Rollen, Datenflüsse, Entscheidungskompetenzen und Wirkungsnachweise für NextVoice, NextVote, NextTask und NextProject modellieren.
+3. **Rechtlich-ethische Untersuchung:** Rechtliche Grenzen, konsultative und bindende Entscheidungen, Gleichheit, Datenschutz, Aufsicht und Rechtsbehelfe bewerten.
+4. **Evaluationskonzept:** Geeignete Fälle, gegebenenfalls einen befugten Piloten und menschenbezogene Erfolgskriterien festlegen. **Keine empirischen Ergebnisse werden behauptet.**
+5. **Rückkopplung:** Gegenargumente und Erkenntnisse in der [Ursprungsdiskussion](../../discussions/participatory-governance/README.de.md) dokumentieren.
+
+## Dateien und Verweise
+
+- [manuscript.md](manuscript.md) — erste englische Manuskriptgliederung, noch kein abgeschlossener Artikel.
+- [Ursprungsdiskussion: Partizipative Governance](../../discussions/participatory-governance/README.de.md)
+- [Artikelverzeichnis](../README.de.md)
+- [Ideenverzeichnis](../../ideas/README.de.md)
+- [NextContribution](../../../NextContribution/README.md)
+
+## Offene Entscheidungen
+
+Endgültigen Titel, präzise Forschungsfrage, Methode, untersuchten Rechtsrahmen, Literaturprotokoll, mögliche Evaluation, Autorenschaftsrollen und Zielpublikation gemeinsam festlegen. Quellen, Ethikprüfung, empirische Befunde und Peer-Review stehen aus.
+
+**Dokumentation:** Jeder neue Unterordner benötigt eine beschreibende README und einen Link aus diesem Verzeichnis. Persönliche Daten, vertrauliche Rückmeldungen oder Wahlgeheimnisse dürfen nicht unbefugt veröffentlicht werden; KI-Hilfe ist nach den Publikationsregeln offenzulegen.
+
+[Zurück zum Artikelverzeichnis](../README.de.md) · [Zurück zur Diskussion](../../discussions/participatory-governance/README.de.md)
