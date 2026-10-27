@@ -32,8 +32,10 @@ The existing [Participatory Governance → Institutional Transformation article]
 
 - [Informatics and Human-Centered Transformation: From Participatory Governance to Institutional Transformation](participatory-governance-to-institutional-transformation/README.md) — joint Murat–İbrahim research on NextVoice individual feedback and impact measurement, NextVote group surveys/decisions, three institutional impacts and human–AI-assisted NextResult evidence validation. [TR](participatory-governance-to-institutional-transformation/README.tr.md) · [DE](participatory-governance-to-institutional-transformation/README.de.md)
 
-**Status:** First article workspace created; the manuscript remains an early outline. No study results or submission are claimed.
+- [Industry 5.0 — Human-centric, Sustainable and Resilient Industry](industry-5-0/README.md) — a distinct literature-and-article workspace with [13 annotated official and academic sources](industry-5-0/references.md) (including the European Commission's foundational reports); early research stage, no manuscript yet. [TR](industry-5-0/README.tr.md) · [TR references](industry-5-0/references.tr.md)
+
+**Status:** Two article workspaces are registered: an early participatory-governance manuscript outline and a new Industry 5.0 reference-only research folder. No verified studies, submissions or publications are claimed.
 
 [Return to NextAgora](../README.md)
 
-**Status:** One early manuscript workspace created. No publication, migration or automated workflow is implied.
+**Status:** Two separately documented workspaces; no publication, migration or automated workflow is implied.
