@@ -30,7 +30,7 @@ The existing [Participatory Governance → Institutional Transformation article]
 
 ## Article index
 
-- [Informatics and Human-Centered Transformation: From Participatory Governance to Institutional Transformation](participatory-governance-to-institutional-transformation/README.md) — joint Murat–İbrahim manuscript planning and initial outline; feedback, NextVoice/NextVote participation and three institutional impacts. [TR](participatory-governance-to-institutional-transformation/README.tr.md) · [DE](participatory-governance-to-institutional-transformation/README.de.md)
+- [Informatics and Human-Centered Transformation: From Participatory Governance to Institutional Transformation](participatory-governance-to-institutional-transformation/README.md) — joint Murat–İbrahim research on NextVoice individual feedback and impact measurement, NextVote group surveys/decisions, three institutional impacts and human–AI-assisted NextResult evidence validation. [TR](participatory-governance-to-institutional-transformation/README.tr.md) · [DE](participatory-governance-to-institutional-transformation/README.de.md)
 
 **Status:** First article workspace created; the manuscript remains an early outline. No study results or submission are claimed.
 
