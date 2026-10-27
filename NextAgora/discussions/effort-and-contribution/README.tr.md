@@ -18,6 +18,26 @@ Bu klasör uygulama deposu değil, tartışma alanıdır. Çıktılar [NextContr
 - [Blockchain ve Kayıt Bütünlüğü](blockchain/README.tr.md) — Dijital imza, zaman damgası, değişiklik geçmişi ve dağıtık kayıt seçeneklerini karşılaştırmak; blockchain'i ihtiyaç ve maliyetleri doğrulandığında değerlendirmek.
 - [Yönetişim](governance/README.tr.md) — Katkıların tanınmasında katılımcı rolleri, haklar, sorumluluklar, adil karar alma ve denetim mekanizmalarını belirlemek.
 
+## Human-Centered Universe hikâyeleri
+
+Bu konuyla ilişkili hikâyeler, emek ve katkının görünürlüğünü, anlamını, doğrulanmasını, kabulünü, insan haklarını ve yönetişim ilkelerini farklı bakış açılarından tartışmamız için **düşünce deneyleri** sunar. Bağlantılardaki `spiritual-cycle-v2` sürümü korunmuştur.
+
+| Hikâye | Türkçe | English | Deutsch |
+| --- | --- | --- | --- |
+| **COM-0004** — Açık Ağın Mimarları | [TR](https://human-centered-computing.github.io/human-centered-universe/?mode=read&story=COM-0004&lang=tr&version=spiritual-cycle-v2) | [EN](https://human-centered-computing.github.io/human-centered-universe/?mode=read&story=COM-0004&lang=en&version=spiritual-cycle-v2) | [DE](https://human-centered-computing.github.io/human-centered-universe/?mode=read&story=COM-0004&lang=de&version=spiritual-cycle-v2) |
+| **COM-0005** — İnsan Hiçbir Sistemin Hammaddesi Değildir | [TR](https://human-centered-computing.github.io/human-centered-universe/?mode=read&story=COM-0005&lang=tr&version=spiritual-cycle-v2) | [EN](https://human-centered-computing.github.io/human-centered-universe/?mode=read&story=COM-0005&lang=en&version=spiritual-cycle-v2) | [DE](https://human-centered-computing.github.io/human-centered-universe/?mode=read&story=COM-0005&lang=de&version=spiritual-cycle-v2) |
+| **BRG-0017** — Anlamsız İşlerin Sonu: Tarihin Sıfır Noktasından Bilişim 5.0’a | [TR](https://human-centered-computing.github.io/human-centered-universe/?mode=read&story=BRG-0017&lang=tr&version=spiritual-cycle-v2) | [EN](https://human-centered-computing.github.io/human-centered-universe/?mode=read&story=BRG-0017&lang=en&version=spiritual-cycle-v2) | [DE](https://human-centered-computing.github.io/human-centered-universe/?mode=read&story=BRG-0017&lang=de&version=spiritual-cycle-v2) |
+| **BRG-0019** — Bilişim ve İnsan Merkezli Dönüşüm Bakanlığı: Yereldeki İlk Çalışma | [TR](https://human-centered-computing.github.io/human-centered-universe/?mode=read&story=BRG-0019&lang=tr&version=spiritual-cycle-v2) | [EN](https://human-centered-computing.github.io/human-centered-universe/?mode=read&story=BRG-0019&lang=en&version=spiritual-cycle-v2) | [DE](https://human-centered-computing.github.io/human-centered-universe/?mode=read&story=BRG-0019&lang=de&version=spiritual-cycle-v2) |
+| **HUM-0005** — Emeğin Altıncı Duyusu | [TR](https://human-centered-computing.github.io/human-centered-universe/?mode=read&story=HUM-0005&lang=tr&version=spiritual-cycle-v2) | [EN](https://human-centered-computing.github.io/human-centered-universe/?mode=read&story=HUM-0005&lang=en&version=spiritual-cycle-v2) | [DE](https://human-centered-computing.github.io/human-centered-universe/?mode=read&story=HUM-0005&lang=de&version=spiritual-cycle-v2) |
+| **HUM-0009** — Alkış Sustuktan Sonra | [TR](https://human-centered-computing.github.io/human-centered-universe/?mode=read&story=HUM-0009&lang=tr&version=spiritual-cycle-v2) | [EN](https://human-centered-computing.github.io/human-centered-universe/?mode=read&story=HUM-0009&lang=en&version=spiritual-cycle-v2) | *Almanca sürüm henüz yok* |
+| **WRK-0001** — Eşik (İşyerinden Anılar) | [TR](https://human-centered-computing.github.io/human-centered-universe/?mode=read&story=WRK-0001&lang=tr&version=spiritual-cycle-v2) | [EN](https://human-centered-computing.github.io/human-centered-universe/?mode=read&story=WRK-0001&lang=en&version=spiritual-cycle-v2) | *Almanca sürüm henüz yok* |
+
+**WRK serisi:** `WRK-0001` (*Eşik*), [İşyerinden Anılar / WRK hikâyeleri](https://github.com/human-centered-computing/human-centered-universe/tree/main/stories/work) dizisindeki 30 çalışmadan biridir. Bu tabloda kullanıcının paylaştığı doğrudan WRK bağlantısı yer alır; diğer WRK hikâyeleri konuya uygunlukları değerlendirildikçe eklenebilir.
+
+**Dil ve kaynak notu:** `COM-0004`, `COM-0005`, `BRG-0017`, `BRG-0019` ve `HUM-0005` için Almanca metinler mevcut ancak makine çevirisi taslağıdır. `HUM-0009` ve `WRK-0001` için doğrulanmış Almanca metin bulunmadığından Almanca bağlantısı verilmedi; İngilizce taslaklarına erişilebilir.
+
+**Tartışma yöntemi:** Hikâye, kimliği ve bağlantısıyla kaydedilir. Ortaya çıkardığı sorular ve itirazlar ilgili [alt konu](#alt-konular) altında tartışılır; README önemli sonuçların kısa özetini taşır. Hikâye kurgusu ampirik kanıt sayılmaz; olgunlaşan öneriler [fikir](../../ideas/README.tr.md), [makale](../../article/README.tr.md) ve/veya [proje](../../projects/README.tr.md) alanına bağlanır.
+
 ## Kararlaştırılan çalışma akışı
 
 1. **Tartışma:** Soruları, önerileri, karşı görüşleri ve kanıtları ilgili alt konu altında ele alacağız. README kapsamı, soruları ve bulguları özetleyecek; kapsamlı tartışmalar gerektiğinde ayrıca açıklayıcı İngilizce adlandırılmış Markdown dosyalarında tutulacak. Her konuşmaya ayrı dosya açılmayacak.
