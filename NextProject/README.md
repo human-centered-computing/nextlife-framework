@@ -34,7 +34,7 @@ Feedback (future NextVoice intake, NextForm or other authorized channel)
                 ↘ all three tracks report back to the original feedback
 ```
 
-- **Feedback intake:** The envisioned **NextVoice** module would capture feedback. It is not yet present as a folder in this repository; existing inputs may be described generically and must not be presented as a deployed integration.
+- **NextVoice (documented proposal):** [NextVoice](../NextVoice/README.md) now has a documentation folder for individual feedback **and person-level human-centered measurement**. No operational intake, measurement or NextProject integration is deployed. For collective surveys and authorized voting, see [NextVote](../NextVote/README.md).
 - **NextTask:** Owns small, actionable assignments and deadlines. A NextProject project can create tasks in NextTask, but task ownership and project governance remain distinct.
 - **NextProject:** Owns project intake, prioritization, feasibility, sponsorship, budget assumptions, approvals, implementation, risk, change control and post-implementation measurement.
 - **NextApproval / NextFlow:** Proposed integrations for authorization, conflict-of-interest checks, routing and workflow; not wired in this repository.
