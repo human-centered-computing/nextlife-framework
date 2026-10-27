@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Java / Maven / Gradle
+target/
+build/
+.gradle/
+
+# Environment files
+NextID/.env
+.env
+*.env
+*.env.*
+!.env.example
+!.env.institution.example
+*.pem
+*.key
+
+# Logs
+*.log
+
+# Docker
+backup/docker-compose.override.yml
