@@ -27,7 +27,7 @@ A story can reveal overlooked assumptions, conflicts, unintended consequences, o
 3. **Imagine and explore** — where appropriate, transform the question into an HCU story or scenario. Link the specific story or narrative node and describe assumptions.
 4. **Reflect** — record what the scenario suggests, including overlooked risks, alternative perspectives, and new questions, in [scenario-reviews](scenario-reviews/README.md).
 5. **Return to NextAgora** — revise the original proposal; invite criticism and document changed positions. Repeat the loop when useful.
-6. **Develop outputs** — prepare a scholarly article in [papers](papers/README.md), a technical or organizational implementation plan in [projects](projects/README.md), or both. Experimental validation and peer review remain separate responsibilities.
+6. **Develop outputs** — prepare a scholarly article in [article](article/README.md), a technical or organizational implementation plan in [projects](projects/README.md), or both. Experimental validation and peer review remain separate responsibilities.
 
 **The process is iterative, not a one-way pipeline.** Ideas may be revised, rejected, deferred, turned into multiple stories, or developed into multiple independent outputs.
 
@@ -36,7 +36,8 @@ A story can reveal overlooked assumptions, conflicts, unintended consequences, o
 - [Ideas](ideas/README.md) — proposals and evolving hypotheses.
 - [Discussions](discussions/README.md) — reasoned dialogue, evidence, and decision history.
 - [Scenario reviews](scenario-reviews/README.md) — documented observations from HCU and other thought experiments.
-- [Papers](papers/README.md) — research plans, article drafts, methods, and evidence.
+- [Article](article/README.md) — canonical workspace for writing and reviewing scientific articles, with one directory per manuscript.
+- [Papers](papers/README.md) — legacy research documentation; new manuscripts are developed in Article.
 - [Projects](projects/README.md) — project briefs, prototypes, implementation planning, and evaluation.
 
 ## Folder and project documentation standard
@@ -44,6 +45,8 @@ A story can reveal overlooked assumptions, conflicts, unintended consequences, o
 Every new directory under **NextAgora** must contain its own `README.md` explaining **what the directory is for**, what belongs there, how it is used, and who maintains it. Link each new directory from the README of its parent folder so it can be discovered without searching GitHub. English is canonical; add `README.tr.md` and `README.de.md` translations when available. Do not leave undocumented or empty directories.
 
 Create **one dedicated directory per project** under [projects](projects/README.md), using a short, unique, lowercase `kebab-case` name (e.g. `projects/citizen-feedback/`). Each project directory starts with a `README.md` based on the [project template](projects/PROJECT_TEMPLATE.md), including its aim, scope, participants, status, related idea/discussion/research/scenario links, and contribution history. Register the project in the [projects index](projects/README.md). Keep idea, discussion, scenario, and paper records in their existing workspaces and cross-link rather than duplicating histories.
+
+**Article standard:** Develop each scientific manuscript under `article/<article-slug>/` with its own descriptive README, a manuscript, supporting references, identified contributors and links to originating topic discussions. Each manuscript is listed in the [article index](article/README.md); findings link back to the topic README. Topic discussion and research precede any optional wider GitHub Discussions phase.
 
 Folder creation, README maintenance, and index updates are manual GitHub operations for now; no automatic directory creation or documentation synchronization is implied.
 
