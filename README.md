@@ -15,7 +15,7 @@ NextLife is a human-centered digital platform initiative. Development is organiz
 ## Project Workspaces
 
 - [NextAgora](NextAgora/README.md) — collaborative ideas, deliberation, academic research, and iterative story-based inquiry with Human-Centered Universe. [TR](NextAgora/README.tr.md) · [DE](NextAgora/README.de.md)
-- [NextCode](NextCode/README.md) — proposed local-first GitLab development platform. [Türkçe](NextCode/README.tr.md)
+- [NextCode](NextCode/README.md) — provider-neutral code management; GitHub first, local continuity and integration later. [TR](NextCode/README.tr.md)
 - [NextContribution](NextContribution/README.md) — recognition, evidence, and verification of contributions across projects. [Türkçe](NextContribution/README.tr.md)
 
 **Documentation languages:** English is the canonical language; Turkish (`README.tr.md`) and German (`README.de.md`) are supported translations. Additional languages may be added later.
@@ -33,7 +33,7 @@ The following 28 folders are documentation scaffolds for NextLife application mo
 - [NextArchive](NextArchive/README.md) · [TR](NextArchive/README.tr.md)
 - [NextAudit](NextAudit/README.md) · [TR](NextAudit/README.tr.md)
 - [NextData](NextData/README.md) · [TR](NextData/README.tr.md)
-- [NextDeveloper](NextDeveloper/README.md) · [TR](NextDeveloper/README.tr.md)
+- [NextDeveloper](NextDeveloper/README.md) · [TR](NextDeveloper/README.tr.md) — planned independent human–AI software factory.
 - [NextDocs](NextDocs/README.md) · [TR](NextDocs/README.tr.md)
 - [NextFlow](NextFlow/README.md) · [TR](NextFlow/README.tr.md)
 - [NextForm](NextForm/README.md) · [TR](NextForm/README.tr.md)

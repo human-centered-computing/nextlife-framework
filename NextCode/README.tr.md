@@ -1,33 +1,21 @@
 # NextCode
 
-**NextLife için yerel kaynak kodu ve proje geliştirme ortamı.**
-
 [English](README.md) | [Türkçe](README.tr.md)
 
-NextCode, projelerin kurumun denetimindeki altyapıda geliştirilmesini sağlayacak, NextLife bünyesinde planlanan bir çalışma alanıdır. İlk aşamada **yerel GitLab** kullanılmasını; açık kaynak olarak yayımlanmasına karar verilen projeler için GitHub'ın isteğe bağlı olarak kullanılmasını öneriyoruz.
+NextCode, NextLife'ın sağlayıcıdan bağımsız kaynak kod ve sürüm yönetimi bileşeni olarak planlanmaktadır. GitHub ilk çalışma altyapısıdır; yerel altyapı yalnızca yayın hedefi değil, iş sürekliliği ve gelecekteki entegrasyon seçeneğidir.
 
-## Amaçlar
+## Kapsam
 
-- Yayımlanmamış ve kurum içi projeleri yetki kontrollü biçimde barındırmak.
-- GitLab üzerinden sürüm geçmişi, proje yönetimi, kod inceleme ve CI/CD sağlamak.
-- Gerektiğinde NextID ile uyumlu kimlik doğrulama ve yetkilendirme tasarlamak.
-- Yalnızca onaylanan projeleri, hak ve güvenlik kontrollerinden sonra GitHub'da yayımlamak.
-- Katkı kanıtlarını NextContribution'a aktarmak; gizli kaynak kodlarını ve kişisel bilgileri gereksiz yere paylaşmamak.
+- Bağımsız ürün depoları, Git geçmişi, dallar, etiketler, pull request, inceleme kanıtları ve sürüm kayıtları.
+- İlk aşamada Human-Centered Computing altındaki GitHub Repositories ve Pull Requests kullanılacak. Mevcut gizlilik ve erişim kontrolleri korunacak; yalnızca onaylanan yayınlar açık olacak.
+- NextDeveloper ve NextContribution için kalıcı depo/sürüm kimlikleri, adaptör sözleşmeleri ve katkı olayları tanımlanacak.
+- Yetkili yerel altyapı için Forgejo veya self-managed GitLab pilotla değerlendirilecek. Hiçbiri zorunlu bağımlılık değildir. NextCode kendi servislerini geliştirdiğinde GitHub entegrasyonu korunacak.
+- Git geçmişi ve LFS güvenli şekilde aynalanacak; görevler, incelemeler, proje kayıtları ve ekler ayrıca dışa aktarılacak. Geri yükleme, bağımsız CI ve bağımlılık önbelleği test edilecek; çakışmalar kontrolsüz üzerine yazmayla değil, denetlenerek çözülecek.
 
-## Önerilen bileşenler
+## Geliştirme sırası
 
-1. **GitLab self-managed:** Depolar, erişim izinleri ve birleştirme istekleri.
-2. **Kimlik ve yetki:** Rol tabanlı erişim, mümkün olduğunda çok faktörlü kimlik doğrulama ve denetim izleri.
-3. **Yedekleme:** Depo ve verilerin güvenli saklanması ve geri yükleme testleri.
-4. **Güvenlik:** HTTPS, uygun ağ erişimi ve gizli anahtar yönetimi.
-5. **Entegrasyon:** NextContribution için GitLab API/webhook bağlantısı; GitHub'a yalnızca onaylı aktarım.
+1. GitHub öncelikli iş akışları ve sağlayıcıdan bağımsız sözleşmeler.
+2. Yerel yedekleme ve geri yükleme pilotu; çevrim dışı derleme/test ve kontrollü senkronizasyon.
+3. Bağımsız NextCode servisleri ve GitHub ile doğrulanmış yerel altyapı entegrasyonu.
 
-## İlk uygulama sırası
-
-1. Sunucu ve kurumsal gereksinimleri belirlemek.
-2. Yetkili altyapıda yerel GitLab pilotu kurmak.
-3. Erişim, yedekleme, inceleme ve otomasyon testlerini yapmak.
-4. NextContribution entegrasyonunu eklemek.
-5. GitHub'a kontrollü yayın süreci oluşturmak.
-
-**Durum:** Yalnızca planlama ve dokümantasyon. Yerel GitLab sunucusu henüz kurulmadı.
+**Durum:** Planlama ve dokümantasyon. NextCode servisi veya yerel Git sunucusu henüz kurulmuş değildir. Bkz. [fabrika mimarisi](../docs/software-factory-architecture.md).

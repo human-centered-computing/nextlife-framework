@@ -4,11 +4,21 @@
 
 ## Amaç
 
-NextDeveloper, NextLife platformunda geliştirici deneyimi, entegrasyon belgeleri, API'ler ve geliştirme araçları. alanı için planlanan uygulama çalışma alanıdır.
+NextDeveloper, Human-Centered Computing'in planlanan bağımsız, açık kaynaklı insan merkezli yazılım fabrikasıdır. İnsan, yapay zekâ ve hibrit geliştirmeyi koordine eder; üretilen yazılımların kaynak kodu depolarının sahibi değildir. Bu çalışma alanı NextLife ile entegrasyon sınırlarını tanımlar.
 
 ## Mimari
 
 Uygulamaya özgü ayarlar, arayüzler ve entegrasyonlar burada bulunur. Ortak açık kaynak Core bileşenlerini buraya kopyalamak yerine [merkezî Core kataloğundan](../Core/README.tr.md) sürümleri belirlenerek kullanırız.
+
+## Fabrika kapsamı
+
+- Java/Spring Boot modüler çekirdek, sağlayıcıdan bağımsız görev, aktör, rol ve kanıt sözleşmeleri; kalıcı iş akışları (Temporal aday), izole yürütme ve insan onayı.
+- Codex, diğer ticari veya yerel modeller için ayrı adaptörler ve yetenek, gizlilik, maliyet ve güvenlik politikaları. NextAI gelecekte ortak yapay zekâ hizmeti olarak entegre edilecek.
+- Özgün geliştirme ve orijinal açık kaynak sürümlerini koruyarak uyarlama hatları; bağımsız tasarım, test, güvenlik ve denetim. Üreten kendi çalışmasını onaylayamaz.
+- İlk aşamada GitHub Projects/Issues ve Repositories/PR/Actions kullanılacak. NextProject, NextCode ve yerel çalışma için taşınabilir sözleşmeler korunacak; üretilen uygulamalar çalışırken fabrikaya bağımlı olmayacak.
+- NextContribution için insan katkısı kanıtları, NextAudit için denetim kayıtları, NextResult için gerçek insan faydası ölçümü. Commit sayısı veya yapay zekâ kullanımı insan katkısının ölçüsü değildir.
+
+Fabrikanın kendi uygulama kodunun `human-centered-computing/nextdeveloper` adlı bağımsız depoda geliştirilmesi planlanır. Ürün depoları ayrıdır. Bkz. [geliştirme mimarisi](../docs/software-factory-architecture.md).
 
 ## Mevcut çalışma
 

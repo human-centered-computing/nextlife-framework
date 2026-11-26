@@ -15,3 +15,7 @@ Application-specific configuration, interfaces, and integrations belong here. Sh
 The personal NextLife repository contains an [existing NextAI app workspace](https://github.com/muratdelen/NextLife/tree/main/apps/NextAI). It is a reference for later assessment and migration; **its source code and configuration have not been copied here**. Review dependencies, licenses, privacy, and secrets before any migration.
 
 **Status:** Documentation scaffold only; this repository does not yet contain the migrated application implementation.
+
+## NextDeveloper integration
+
+NextDeveloper initially owns its provider-neutral execution contract and provider-specific adapters. NextAI is the future shared AI integration service; avoid duplicating provider contracts or coupling the factory to Codex or another model. Enforce capability, data classification, cost and access policies outside prompts.

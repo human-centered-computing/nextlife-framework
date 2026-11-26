@@ -4,11 +4,21 @@
 
 ## Purpose
 
-NextDeveloper is the NextLife application workspace for developer experience, integration documentation, APIs, and development tooling.
+NextDeveloper is the planned independent, open-source human-centered software factory of Human-Centered Computing. It coordinates human, AI and hybrid development, rather than owning the source repositories of the products it builds. This NextLife workspace defines its relationship to the wider framework.
 
 ## Architecture
 
 Application-specific configuration, interfaces, and integrations belong here. Shared open-source Core components should remain independently versioned and be referenced through the central [Core catalog](../Core/README.md), rather than copied into this module.
+
+## Factory scope
+
+- Java/Spring Boot modular core and provider-neutral task, actor, role and evidence contracts; durable workflows (Temporal candidate), isolated execution and explicit human approval.
+- Separate provider adapters (Codex, other commercial or local models) with capability, privacy, cost and security policies. NextAI remains the planned shared service integration.
+- Two production tracks: native development and upstream-preserving open-source adaptation. Independent design, testing, security and review; authors cannot approve their own work.
+- Initially use GitHub Projects/Issues for project coordination and repositories/PRs/Actions for source and delivery. Retain provider-neutral interfaces for NextProject, NextCode and local recovery; never make produced applications dependent on the factory at runtime.
+- Capture verified human contribution evidence for NextContribution and independent audit records for NextAudit; evaluate actual benefit through NextResult. Do not equate commits or AI use with human value.
+
+The factory's own implementation is intended to reside in the separate organization repository `human-centered-computing/nextdeveloper`. Product repositories remain independent. See [development architecture](../docs/software-factory-architecture.md).
 
 ## Existing work
 

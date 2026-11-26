@@ -39,3 +39,7 @@ Contributions may include software development, ideas, architecture, research, s
 NextLife already keeps its initial origin and contribution documents in [docs/attribution](../docs/attribution/README.md). NextContribution will complement, rather than silently overwrite, those records.
 
 **Status:** Project workspace and documentation only. No service, database, automation, or blockchain integration has been deployed.
+
+## NextDeveloper integration
+
+The software factory captures human, AI-assisted and independently verified contributions, not a separate competing contribution ledger. Record technical, design, knowledge, collaboration, sustainability and human-impact evidence; distinguish attribution from upload identity. Contributors may inspect and contest evaluations. No automatic ranking or consequential personnel decision based solely on telemetry. GitHub is the first source adapter, with local adapters evaluated later.
