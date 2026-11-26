@@ -1,39 +1,21 @@
 # NextCode
 
-**Local-first source code collaboration and project hosting for NextLife.**
-
 [English](README.md) | [Türkçe](README.tr.md)
 
-NextCode is the proposed NextLife workspace for managing development projects on institution-controlled infrastructure. Its first candidate code-hosting backend is a **self-hosted GitLab instance**; GitHub can remain an optional destination for publicly released repositories.
+NextCode is the proposed provider-independent source-code and version-management component of NextLife. GitHub is the first operational backend; local infrastructure is a continuity and future integration option, not an optional publication-only destination.
 
-## Goals
+## Scope
 
-- Host unpublished, internal, and collaboration projects under controlled access.
-- Support repositories, merge requests, issue tracking, code review, and CI/CD through GitLab.
-- Manage authentication and group/project-level permissions, potentially integrating with NextID using supported standards.
-- Permit deliberate, reviewed publication or mirroring to GitHub when rights and security checks are complete.
-- Provide source events and evidence to NextContribution while keeping confidential code and records private.
+- Independent product repositories, Git history, branches, tags, pull requests, review evidence and release metadata.
+- Initially use GitHub Repositories and Pull Requests under Human-Centered Computing. Retain project visibility and access controls; only approved releases become public.
+- Define stable repository/revision IDs, adapter contracts and contribution events for NextDeveloper and NextContribution.
+- Evaluate Forgejo or self-managed GitLab for authorized local operation; neither is selected as a mandatory backend. Keep GitHub integrated when NextCode's local services are ready.
+- Securely mirror Git history and LFS; separately export issues, reviews, project metadata and attachments. Test recovery, independent CI and dependency caches, and reconcile divergent updates with explicit conflict resolution rather than blind overwrite.
 
-## Proposed building blocks
+## Delivery stages
 
-1. **GitLab self-managed:** Version control, repository permissions, merge requests, and runners.
-2. **Identity and authorization:** Account provisioning, MFA where appropriate, organizational roles, and auditability.
-3. **Storage and backups:** Durable repositories, encrypted backups, and a restore procedure.
-4. **Secure connectivity:** HTTPS, private network access where needed, and secret management.
-5. **Integration:** GitLab webhooks/API for NextContribution; controlled GitHub synchronization only when approved.
+1. GitHub-first workflows and provider-neutral contracts.
+2. Local backup and restore pilot; offline build/test and controlled resynchronization.
+3. Develop independent NextCode services and integrate GitHub and the validated local backend.
 
-## Boundaries
-
-NextCode is a NextLife **project component**, not an installed GitLab server today. Infrastructure sizing, license/edition choices, network architecture, data protection, institutional authority, and publication policy must be reviewed before deployment.
-
-GitHub is a separate hosted platform; the proposed local service uses self-managed GitLab rather than assuming public GitHub can simply be installed on a local machine.
-
-## Development stages
-
-1. Prepare deployment requirements and governance for a small pilot.
-2. Deploy and secure a GitLab test instance on approved infrastructure.
-3. Test access control, backups, restore, merge requests, and CI/CD.
-4. Integrate NextContribution event collection with minimal permissions.
-5. Add a controlled open-source publication workflow to GitHub.
-
-**Status:** Documentation and planning only. No local GitLab installation or production service is claimed.
+**Status:** Documentation and planning only; no NextCode service or local forge installation is claimed. See [factory architecture](../docs/software-factory-architecture.md).

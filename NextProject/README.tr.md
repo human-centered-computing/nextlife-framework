@@ -75,3 +75,7 @@ Bu README `NextProject/` klasörünün amacını ve işleyişini açıklar. Gele
 **Durum: Tasarım ve belgelendirme aşaması.** NextProject servis kodu, veritabanı, API, gerçek yetkilendirme, NextVoice entegrasyonu ve otomatik görev/proje oluşturma bu depoda henüz bulunmuyor.
 
 [NextLife ana sayfası](../README.tr.md) · [NextTask](../NextTask/README.tr.md) · [NextAgora projelendirme](../NextAgora/projects/README.tr.md)
+
+## Yazılım projeleri entegrasyonu
+
+NextDeveloper'ın ilk aşamasında yazılım projesi kayıtları GitHub Projects ve Issues üzerinden yönetilir. Bu, NextProject'in kurumsal dönüşüm yaşam döngüsünün yerine geçmez. Gereksinim, kilometre taşı, kabul kriterleri ve etki kanıtları kalıcı kimlikler ve bağlantılarla tutulur; bağımsız NextProject servisi geliştirildiğinde GitHub geçmişi korunarak entegrasyon yapılır.

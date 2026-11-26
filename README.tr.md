@@ -13,7 +13,7 @@ NextLife; insanları, kurumları, araştırmaları ve modüler dijital hizmetler
 ## Çalışma alanları
 
 - [NextAgora](NextAgora/README.tr.md) — fikirler, tartışmalar, makaleler ve projeler.
-- [NextCode](NextCode/README.tr.md) — yerel yazılım geliştirme ortamı planı.
+- [NextCode](NextCode/README.md) — sağlayıcıdan bağımsız kod yönetimi; önce GitHub, sonra yerel çalışma ve entegrasyon. [TR](NextCode/README.tr.md)
 - [NextContribution](NextContribution/README.tr.md) — emek ve katkıların kayıt altına alınması.
 - [Core](Core/README.tr.md) — ortak çekirdek bileşenlerin kataloğu.
 
@@ -26,7 +26,7 @@ Aşağıdaki 28 modülün klasörleri ve açıklamaları hazırlanmıştır. Kay
 - [NextArchive](NextArchive/README.md) · [Türkçe](NextArchive/README.tr.md)
 - [NextAudit](NextAudit/README.md) · [Türkçe](NextAudit/README.tr.md)
 - [NextData](NextData/README.md) · [Türkçe](NextData/README.tr.md)
-- [NextDeveloper](NextDeveloper/README.md) · [Türkçe](NextDeveloper/README.tr.md)
+- [NextDeveloper](NextDeveloper/README.md) · [Türkçe](NextDeveloper/README.tr.md) — planlanan bağımsız insan ve yapay zekâ ortak yazılım fabrikası.
 - [NextDocs](NextDocs/README.md) · [Türkçe](NextDocs/README.tr.md)
 - [NextFlow](NextFlow/README.md) · [Türkçe](NextFlow/README.tr.md)
 - [NextForm](NextForm/README.md) · [Türkçe](NextForm/README.tr.md)

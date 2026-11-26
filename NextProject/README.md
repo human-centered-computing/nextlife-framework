@@ -77,3 +77,7 @@ This README is the authoritative explanation of the `NextProject/` folder. All f
 **Status: proposed architecture and documentation only.** No NextProject service, database, API, authorization rule, NextVoice integration, or automatic feedback-to-task/project creation is implemented in this repository.
 
 [NextLife overview](../README.md) · [NextTask](../NextTask/README.md) · [NextAgora projects](../NextAgora/projects/README.md)
+
+## Software project integration
+
+For the initial NextDeveloper phase, GitHub Projects and Issues provide the software-project work records. This does not replace NextProject's broader institutional transformation lifecycle. Use stable IDs and links for requirements, milestones, acceptance criteria and impact evidence; integrate the independently developed NextProject service later without losing GitHub collaboration history.

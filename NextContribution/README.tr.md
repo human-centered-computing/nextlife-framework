@@ -39,3 +39,7 @@ Yazılım geliştirme, fikir ve tasarım, araştırma, akademik çalışma, kita
 NextLife'ın mevcut kurucu ve katkı kayıtları [docs/attribution](../docs/attribution/README.md) altında tutulur. Bu klasör onların yerine geçmez; gelecekte otomatik kayıt ve doğrulama altyapısını geliştirmek için ayrılmıştır.
 
 **Durum:** Mimari ve çalışma alanı oluşturuldu; servis, veritabanı, otomasyon ve blockchain entegrasyonları henüz kurulmadı.
+
+## NextDeveloper entegrasyonu
+
+Yazılım fabrikası insan ve yapay zekâ destekli katkıların doğrulanabilir kanıtlarını toplar; ayrı bir rakip katkı defteri oluşturmaz. Teknik, tasarım, bilgi paylaşımı, iş birliği, sürdürülebilirlik ve insan faydası kanıtları tutulur; yükleyen kişiyle gerçek katkı sahibi ayrılır. Katkı sahibi değerlendirmeyi görebilir ve itiraz edebilir. Telemetriye dayalı otomatik sıralama veya önemli personel kararı yapılmaz. İlk kaynak adaptörü GitHub, sonraki adaylar yerel altyapılardır.

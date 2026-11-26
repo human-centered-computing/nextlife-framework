@@ -13,7 +13,7 @@ In [**NextAgora**](NextAgora/README.de.md) werden Ideen diskutiert, weiterentwic
 ## Arbeitsbereiche
 
 - [NextAgora](NextAgora/README.de.md) — Ideen, Diskussionen, wissenschaftliche Arbeiten und Projekte.
-- [NextCode](NextCode/README.md) — geplante lokale Entwicklungsplattform (Dokumentation derzeit auf Englisch und Türkisch).
+- [NextCode](NextCode/README.md) — anbieterunabhängige Quellcodeverwaltung; zuerst GitHub, danach lokale Weiterarbeit und Integration. [TR](NextCode/README.tr.md)
 - [NextContribution](NextContribution/README.md) — Erfassung und Anerkennung von Beiträgen (Dokumentation derzeit auf Englisch und Türkisch).
 - [Core](Core/README.md) — zentrales Verzeichnis gemeinsamer Kernkomponenten (Dokumentation derzeit auf Englisch und Türkisch).
 
@@ -26,7 +26,7 @@ Für die folgenden 28 Module sind Verzeichnisse und Beschreibungen vorbereitet. 
 - [NextArchive](NextArchive/README.md) · [Türkçe](NextArchive/README.tr.md)
 - [NextAudit](NextAudit/README.md) · [Türkçe](NextAudit/README.tr.md)
 - [NextData](NextData/README.md) · [Türkçe](NextData/README.tr.md)
-- [NextDeveloper](NextDeveloper/README.md) · [Türkçe](NextDeveloper/README.tr.md)
+- [NextDeveloper](NextDeveloper/README.md) · [Türkçe](NextDeveloper/README.tr.md) — geplante eigenständige Softwarefabrik für Mensch und KI.
 - [NextDocs](NextDocs/README.md) · [Türkçe](NextDocs/README.tr.md)
 - [NextFlow](NextFlow/README.md) · [Türkçe](NextFlow/README.tr.md)
 - [NextForm](NextForm/README.md) · [Türkçe](NextForm/README.tr.md)

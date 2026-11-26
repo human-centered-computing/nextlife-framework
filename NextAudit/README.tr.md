@@ -15,3 +15,7 @@ Uygulamaya özgü ayarlar, arayüzler ve entegrasyonlar burada bulunur. Ortak a�
 Kişisel NextLife deposunda [mevcut NextAudit uygulama klasörü](https://github.com/muratdelen/NextLife/tree/main/apps/NextAudit) bulunuyor. Bu bağlantı ileride inceleme ve uyarlama için referanstır; **kaynak kodlar ve yapılandırmalar bu depoya henüz aktarılmadı**. Taşımadan önce bağımlılıklar, lisanslar, gizlilik ve sır niteliğindeki veriler gözden geçirilmelidir.
 
 **Durum:** Yalnızca başlangıç dokümantasyonu; uygulama kodunun aktarımı yapılmadı.
+
+## NextDeveloper entegrasyonu
+
+Bağımsız inceleme ve test kanıtları, ilgili kod sürümü, görev kapsamı, aktör, onay ve yayın kararıyla ilişkilendirilir. Üreten aktör kendi denetim sonucunu değiştiremez veya işini onaylayamaz; gizliliği gözeten denetim izi tutulur. Entegrasyon henüz planlamadır.
