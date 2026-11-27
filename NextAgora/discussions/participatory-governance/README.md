@@ -78,7 +78,7 @@ The completion of a NextVoice response, a NextTask assignment, a NextVote consul
 
 ## Documentation and attribution
 
-Every future subfolder must include a descriptive `README.md` and a link from this README. English is the canonical documentation language; maintain `README.tr.md` and `README.de.md` as translations. Record meaningful human contributions and AI assistance separately; see [NextContribution](../../../NextContribution/README.md). Do not include identifiable feedback, confidential ballots or other private material in this public discussion without authorization.
+Every future subfolder must include a descriptive `README.md` and a link from this README. English is the canonical documentation language; maintain `README.de.md`, `README.tr.md` and `README.ar.md` as translations. Record meaningful human contributions and AI assistance separately; see [NextContribution](../../../NextContribution/README.md). Do not include identifiable feedback, confidential ballots or other private material in this public discussion without authorization.
 
 **Maintainers / participants:** Not yet assigned.
 

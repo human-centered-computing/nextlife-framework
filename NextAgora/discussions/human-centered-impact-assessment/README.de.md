@@ -72,7 +72,7 @@ Die Forschungsfragen, Bewertungskriterien und Fallvorlagen dieser Diskussion bil
 
 ## Dokumentation und Status
 
-Annahmen, Quellen, Betroffene, Gegenpositionen, Entscheidungsträger und Prüftermine bleiben dokumentiert. Keine unbefugte Veröffentlichung von personenbezogenen Daten oder vertraulichen Wahlunterlagen. Neue Unterordner benötigen eine eigene erklärende README und eine Verlinkung hier. Englisch ist die maßgebliche Dokumentationssprache; Türkisch und Deutsch sind vorhanden.
+Annahmen, Quellen, Betroffene, Gegenpositionen, Entscheidungsträger und Prüftermine bleiben dokumentiert. Keine unbefugte Veröffentlichung von personenbezogenen Daten oder vertraulichen Wahlunterlagen. Neue Unterordner benötigen eine eigene erklärende README und eine Verlinkung hier. Englisch ist die maßgebliche Dokumentationssprache; Deutsch, Türkisch und Arabisch begleiten die englische Fassung.
 
 **Status:** Nur Diskussionsrahmen und Bewertungsformular. Bisher keine Datenerhebung, keine verifizierte Wirkung und keine neue technische Integration. Verantwortliche Prüfer und Entscheidungskompetenzen sind noch festzulegen.
 

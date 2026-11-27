@@ -72,7 +72,7 @@ Bu tartışmada geliştirilen araştırma soruları, ölçütler ve değerlendir
 
 ## Belgelendirme, haklar ve mevcut durum
 
-Varsayımlar, ilgili kişiler, kanıt kaynakları, karşı görüşler, karar sorumlusu ve kontrol tarihleri korunur. Kişisel veriler, hassas bilgiler veya gizli oy kayıtları izinsiz yayımlanmaz. Yeni alt klasörün kendi açıklayıcı README'si ve burada bağlantısı olmalıdır. İngilizce temel, Türkçe ve Almanca ek belge dilleridir.
+Varsayımlar, ilgili kişiler, kanıt kaynakları, karşı görüşler, karar sorumlusu ve kontrol tarihleri korunur. Kişisel veriler, hassas bilgiler veya gizli oy kayıtları izinsiz yayımlanmaz. Yeni alt klasörün kendi açıklayıcı README'si ve burada bağlantısı olmalıdır. İngilizce temel, Almanca, Türkçe ve Arapça diğer belge dilleridir.
 
 **Durum:** Yalnızca tartışma çerçevesi ve değerlendirme şablonu hazırlandı. Henüz veri toplanmadı, insani etki doğrulanmadı ve yeni bir teknik entegrasyon yapılmadı. Gerçek değerlendiriciler ile kurumsal karar yetkisi daha sonra belirlenecek.
 

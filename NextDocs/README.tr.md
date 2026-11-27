@@ -2,11 +2,11 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
-> **Yerelleştirme standardı:** İngilizce ana ve varsayılan yedek dildir; Almanca, Türkçe ve Arapça seçilebilir çevirilerdir. Bkz. [HCC politikası](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+> **Yerelleştirme standardı:** İngilizce esas, varsayılan ve yedek dildir; Almanca, Türkçe ve Arapça zorunlu seçilebilir çevirilerdir. Mevcut ek diller korunabilir. Bkz. [HCC politikası](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 ## Amaç
 
-NextDocs, NextLife platformunda belge oluşturma, birlikte çalışma, sürüm yönetimi ve belge iş akışları alanı için planlanan uygulama çalışma alanıdır.
+NextDocs, NextLife platformunda belge oluşturma, birlikte çalışma, sürüm yönetimi ve belge iş akışları için planlanan uygulama çalışma alanıdır.
 
 ## Tasarım ve kabul ölçütleri (önerilen)
 

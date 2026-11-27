@@ -14,9 +14,9 @@ Jedes Thema und Unterthema benötigt eine eigene erklärende README mit Ziel, Fr
 
 ### Themenverzeichnis
 
-- [Arbeit und Beiträge](effort-and-contribution/README.de.md) — Sichtbarkeit, Nachweis, Anerkennung, Registerintegrität und Governance menschlicher sowie KI-unterstützter Beiträge. [EN](effort-and-contribution/README.md) · [TR](effort-and-contribution/README.tr.md)
-- [Partizipative Governance](participatory-governance/README.de.md) — Beteiligung durch NextVoice-Rückmeldungen, NextVote-Abstimmungen und den Weg von Antworten über Aufgaben zu Transformationsprojekten. [EN](participatory-governance/README.md) · [TR](participatory-governance/README.tr.md)
-- [Menschenzentrierte Wirkungsbewertung](human-centered-impact-assessment/README.de.md) — tatsächlicher menschlicher Nutzen, Rechte, Fairness, mögliche Schäden und langfristige Folgen von Maßnahmen. [EN](human-centered-impact-assessment/README.md) · [TR](human-centered-impact-assessment/README.tr.md)
+- [Arbeit und Beiträge](effort-and-contribution/README.de.md) — Sichtbarkeit, Nachweis, Anerkennung, Registerintegrität und Governance menschlicher sowie KI-unterstützter Beiträge. [EN](effort-and-contribution/README.md) · [TR](effort-and-contribution/README.tr.md) · [AR](effort-and-contribution/README.ar.md)
+- [Partizipative Governance](participatory-governance/README.de.md) — Beteiligung durch NextVoice-Rückmeldungen, NextVote-Abstimmungen und den Weg von Antworten über Aufgaben zu Transformationsprojekten. [EN](participatory-governance/README.md) · [TR](participatory-governance/README.tr.md) · [AR](participatory-governance/README.ar.md)
+- [Menschenzentrierte Wirkungsbewertung](human-centered-impact-assessment/README.de.md) — tatsächlicher menschlicher Nutzen, Rechte, Fairness, mögliche Schäden und langfristige Folgen von Maßnahmen. [EN](human-centered-impact-assessment/README.md) · [TR](human-centered-impact-assessment/README.tr.md) · [AR](human-centered-impact-assessment/README.ar.md)
 
 [Zurück zu NextAgora](../README.de.md)
 

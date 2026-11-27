@@ -11,7 +11,7 @@ Tartışılarak olgunlaştırılan fikirler gereksinimlere, prototiplere, biliş
 1. Projenin amacı belirlenir; varsa `../ideas/`, `../discussions/` ve `../article/` altındaki ilgili kayıtlar ile konu tartışmasındaki HCU hikâye bağlantıları eklenir.
 2. Her proje için `projects/<proje-adi>/` biçiminde **ayrı bir klasör** oluşturulur. Adlar küçük harfli, benzersiz, açıklayıcı, Türkçe karakter içermeyen ve kelimeleri tire ile ayıran biçimde olur (örnek: `projects/citizen-feedback/`). Bağlantılar oluşturulduktan sonra klasör adı değiştirilmez.
 3. Yeni klasöre [PROJECT_TEMPLATE.tr.md](PROJECT_TEMPLATE.tr.md) ve [PROJECT_TEMPLATE.md](PROJECT_TEMPLATE.md) şablonlarından yararlanılarak `README.md` eklenir. README; **bu klasörün neyle ilgili olduğunu**, projenin amacını, ele aldığı sorunu, hedef kitlesini, kapsamını, sorumlularını, katkı sahiplerini, durumunu, ilgili kayıtları ve sonraki adımları açıklar. Gerçek projede şablon yer tutucuları bırakılmaz.
-4. Gerekirse `README.tr.md` ve `README.de.md` çevirileri eklenir. Mevcut belgelendirme standardına göre İngilizce README temel sürümdür.
+4. Temel İngilizce README'nin Almanca, Türkçe ve Arapça çevirileri eklenir. Mevcut [PROJECT_TEMPLATE.tr.md](PROJECT_TEMPLATE.tr.md) ve [PROJECT_TEMPLATE.de.md](PROJECT_TEMPLATE.de.md) şablonlarını kullanın; Arapça için İngilizce şablonu çevirin.
 5. Proje, aşağıdaki **Proje dizini** bölümüne bağlantı ve kısa açıklamayla kaydedilir. Sonradan açılan her alt klasörün de kendi README'si bulunmalı ve üst klasörünün README'sinden erişilmelidir.
 6. Katkı geçmişi ve karar gerekçeleri korunur. Gerekli görevler NextTask üzerinden izlenir. Özel bilgiler yetkisiz paylaşılmaz.
 

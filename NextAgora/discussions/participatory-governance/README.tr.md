@@ -78,7 +78,7 @@ Bir NextVoice yanıtı verilmesi, NextTask görevinin tamamlanması, NextVote oy
 
 ## Belgelendirme ve katkılar
 
-Yeni her alt klasörde açıklayıcı `README.md` bulunmalı ve bu dosyadan bağlantı verilmelidir. Dosya ve klasör adları İngilizce olur. `README.md` temel sürüm, `README.tr.md` ve `README.de.md` çevirileridir. İnsan katkıları, yapay zekâ desteği ve kaynaklar ayrı kaydedilir; [NextContribution](../../../NextContribution/README.tr.md) ilkelerine başvurulur. Yetkisiz kişisel veriler, gizli oy bilgileri veya kurumsal sırlar kamuya açık tartışmaya eklenmez.
+Yeni her alt klasörde açıklayıcı `README.md` bulunmalı ve bu dosyadan bağlantı verilmelidir. Dosya ve klasör adları İngilizce olur. `README.md` temel sürüm, `README.de.md`, `README.tr.md` ve `README.ar.md` çevirileridir. İnsan katkıları, yapay zekâ desteği ve kaynaklar ayrı kaydedilir; [NextContribution](../../../NextContribution/README.tr.md) ilkelerine başvurulur. Yetkisiz kişisel veriler, gizli oy bilgileri veya kurumsal sırlar kamuya açık tartışmaya eklenmez.
 
 **Sorumlular ve katılımcılar:** Henüz atanmadı.
 

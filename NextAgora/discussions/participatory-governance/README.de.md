@@ -74,7 +74,7 @@ Eine beantwortete NextVoice-Rückmeldung, eine abgeschlossene NextTask-Aufgabe, 
 
 ## Dokumentation und Beiträge
 
-Jeder künftig angelegte Unterordner erhält eine eigene beschreibende `README.md` und wird hier verlinkt. Dateinamen sind englisch; `README.md` ist die maßgebliche Fassung, `README.tr.md` und `README.de.md` sind Übersetzungen. Menschliche Beiträge, KI-Hilfe und Quellen werden getrennt dokumentiert; siehe [NextContribution](../../../NextContribution/README.md). Ohne Berechtigung keine personenbezogenen Daten, vertraulichen Stimmabgaben oder anderen internen Informationen öffentlich teilen.
+Jeder künftig angelegte Unterordner erhält eine eigene beschreibende `README.md` und wird hier verlinkt. Dateinamen sind englisch; `README.md` ist die maßgebliche Fassung, `README.de.md`, `README.tr.md` und `README.ar.md` sind Übersetzungen. Menschliche Beiträge, KI-Hilfe und Quellen werden getrennt dokumentiert; siehe [NextContribution](../../../NextContribution/README.md). Ohne Berechtigung keine personenbezogenen Daten, vertraulichen Stimmabgaben oder anderen internen Informationen öffentlich teilen.
 
 **Verantwortliche und Beteiligte:** Noch nicht festgelegt.
 

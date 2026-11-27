@@ -11,7 +11,7 @@ Bu klasör, NextAgora'da konu bazlı yürütülen tartışma ve araştırmaları
 1. **Araştırma sorusunu belirle:** Kaynak konu klasörüne, ilgili tartışma belgelerine ve varsa Human-Centered Universe senaryolarına bağlantı ekle.
 2. **Kanıtları topla:** Literatürü, yöntemleri, alternatif görüşleri, insan hakları ve etik boyutları değerlendir. Kurgu veya varsayımları bilimsel kanıt olarak gösterme.
 3. **Her makale için ayrı klasör aç:** `article/<article-slug>/` biçiminde, küçük harfli İngilizce kelimeler ve tire kullan.
-4. **README belgesini hazırla:** Her yeni makale klasörünün `README.md` dosyasında amacı, araştırma sorusu, kapsamı, mevcut aşaması, ilgili materyaller, gerçek katkı sahipleri ve değerlendirilmekte olan yazarlık rolleri açıklanır. Gerekirse `README.tr.md` ve `README.de.md` çevirileri eklenir.
+4. **README belgesini hazırla:** Her yeni makale klasörünün `README.md` dosyasında amacı, araştırma sorusu, kapsamı, mevcut aşaması, ilgili materyaller, gerçek katkı sahipleri ve değerlendirilmekte olan yazarlık rolleri açıklanır. `README.de.md`, `README.tr.md` ve `README.ar.md` çevirileri eklenir.
 5. **Makaleyi geliştir:** `manuscript.md` veya `manuscript.tex` dosyasında taslak oluştur; kaynak ve atıfları kaydet. Hipotezleri, yapay zekâ katkılarını ve doğrulanmış bulguları birbirinden ayır.
 6. **İncele ve yayıma hazırla:** Düzeltmeleri, araştırma etiği denetimlerini, yazar onaylarını, gönderim durumunu ve varsa DOI bilgisini kaydet. Yayınlama otomatik değildir.
 7. **Konuya geri bağla:** Makalenin bağlantısını ve temel bulgularını kaynak konu klasörünün README dosyasına ekle. Karşı görüşlerin tarihçesini koru.
@@ -32,9 +32,9 @@ NextLife ile ilgili araştırmalar, yalnızca kurumun kaç yanıt verdiğini, ka
 
 ## Makale dizini
 
-- [Bilişim ve İnsan Merkezli Dönüşüm: Katılımcı Yönetişimden Kurumsal Dönüşüme](participatory-governance-to-institutional-transformation/README.tr.md) — Murat ve İbrahim'in NextVoice bireysel geri bildirim/etki ölçümü, NextVote toplu bilgi/oylama, üç kurumsal etki ve insan–yapay zekâ ortaklığında NextResult kanıt değerlendirmesi üzerine makalesi. [EN](participatory-governance-to-institutional-transformation/README.md) · [DE](participatory-governance-to-institutional-transformation/README.de.md)
+- [Bilişim ve İnsan Merkezli Dönüşüm: Katılımcı Yönetişimden Kurumsal Dönüşüme](participatory-governance-to-institutional-transformation/README.tr.md) — Murat ve İbrahim'in NextVoice bireysel geri bildirim/etki ölçümü, NextVote toplu bilgi/oylama, üç kurumsal etki ve insan–yapay zekâ ortaklığında NextResult kanıt değerlendirmesi üzerine makalesi. [EN](participatory-governance-to-institutional-transformation/README.md) · [DE](participatory-governance-to-institutional-transformation/README.de.md) · [AR](participatory-governance-to-institutional-transformation/README.ar.md)
 
-- [Sanayi 5.0 — İnsan Odaklı, Sürdürülebilir ve Dayanıklı Sanayi](industry-5-0/README.tr.md) — temel Avrupa Komisyonu belgeleri ve hakemli çalışmalardan oluşan [13 açıklamalı, bağlantılı kaynak](industry-5-0/references.tr.md) ile ayrı araştırma/makale alanı; henüz makale taslağı yazılmadı. [EN](industry-5-0/README.md) · [EN kaynakça](industry-5-0/references.md)
+- [Sanayi 5.0 — İnsan Odaklı, Sürdürülebilir ve Dayanıklı Sanayi](industry-5-0/README.tr.md) — temel Avrupa Komisyonu belgeleri ve hakemli çalışmalardan oluşan [13 açıklamalı, bağlantılı kaynak](industry-5-0/references.tr.md) ile ayrı araştırma/makale alanı; henüz makale taslağı yazılmadı. [EN](industry-5-0/README.md) · [EN kaynakça](industry-5-0/references.md) · [DE](industry-5-0/README.de.md) · [AR](industry-5-0/README.ar.md)
 
 **Durum:** İki ayrı makale çalışma alanı kayıtlıdır: katılımcı yönetişim için erken makale iskeleti ve Sanayi 5.0 için kaynakça odaklı yeni araştırma klasörü. Doğrulanmış saha araştırması, gönderim veya yayın iddiası yoktur.
 

@@ -12,10 +12,10 @@ In [**NextAgora**](NextAgora/README.de.md) werden Ideen diskutiert, weiterentwic
 
 ## Arbeitsbereiche
 
-- [NextAgora](NextAgora/README.de.md) — Ideen, Diskussionen, wissenschaftliche Arbeiten und Projekte.
+- [NextAgora](NextAgora/README.de.md) — Ideen, Diskussionen, wissenschaftliche Arbeiten und Projekte. · [EN](NextAgora/README.md) · [TR](NextAgora/README.tr.md) · [AR](NextAgora/README.ar.md)
 - [NextCode](NextCode/README.de.md) · [EN](NextCode/README.md) · [DE](NextCode/README.de.md) · [TR](NextCode/README.tr.md) · [AR](NextCode/README.ar.md) — anbieterunabhängige Quellcodeverwaltung; zuerst GitHub, danach lokale Weiterarbeit und Integration.
-- [NextContribution](NextContribution/README.md) — Erfassung und Anerkennung von Beiträgen.
-- [Core](Core/README.md) — zentrales Verzeichnis gemeinsamer Kernkomponenten.
+- [NextContribution](NextContribution/README.md) — Erfassung und Anerkennung von Beiträgen. · [DE](NextContribution/README.de.md) · [TR](NextContribution/README.tr.md) · [AR](NextContribution/README.ar.md)
+- [Core](Core/README.md) — zentrales Verzeichnis gemeinsamer Kernkomponenten. · [DE](Core/README.de.md) · [TR](Core/README.tr.md) · [AR](Core/README.ar.md)
 
 ## Anwendungsmodule
 
@@ -39,22 +39,24 @@ Für die folgenden 28 Module sind Verzeichnisse und Beschreibungen vorbereitet. 
 - [NextNotify](NextNotify/README.de.md) · [EN](NextNotify/README.md) · [DE](NextNotify/README.de.md) · [TR](NextNotify/README.tr.md) · [AR](NextNotify/README.ar.md)
 - [NextOrg](NextOrg/README.de.md) · [EN](NextOrg/README.md) · [DE](NextOrg/README.de.md) · [TR](NextOrg/README.tr.md) · [AR](NextOrg/README.ar.md)
 - [NextPerson](NextPerson/README.de.md) · [EN](NextPerson/README.md) · [DE](NextPerson/README.de.md) · [TR](NextPerson/README.tr.md) · [AR](NextPerson/README.ar.md)
-- [NextProject](NextProject/README.de.md) · [English](NextProject/README.md) · [Türkçe](NextProject/README.tr.md) — Projekte zur dauerhaften institutionellen Transformation aus ausgewerteten Rückmeldungen.
+- [NextProject](NextProject/README.de.md) · [English](NextProject/README.md) · [Türkçe](NextProject/README.tr.md) — Projekte zur dauerhaften institutionellen Transformation aus ausgewerteten Rückmeldungen. · [AR](NextProject/README.ar.md)
 - [NextReport](NextReport/README.de.md) · [EN](NextReport/README.md) · [DE](NextReport/README.de.md) · [TR](NextReport/README.tr.md) · [AR](NextReport/README.ar.md)
-- [NextResult](NextResult/README.de.md) · [English](NextResult/README.md) · [Türkçe](NextResult/README.tr.md) — Prüfung tatsächlicher menschenzentrierter Ergebnisse und möglicher Schäden
+- [NextResult](NextResult/README.de.md) · [English](NextResult/README.md) · [Türkçe](NextResult/README.tr.md) — Prüfung tatsächlicher menschenzentrierter Ergebnisse und möglicher Schäden · [AR](NextResult/README.ar.md)
 - [NextRole](NextRole/README.de.md) · [EN](NextRole/README.md) · [DE](NextRole/README.de.md) · [TR](NextRole/README.tr.md) · [AR](NextRole/README.ar.md)
 - [NextSearch](NextSearch/README.de.md) · [EN](NextSearch/README.md) · [DE](NextSearch/README.de.md) · [TR](NextSearch/README.tr.md) · [AR](NextSearch/README.ar.md)
 - [NextStorage](NextStorage/README.de.md) · [EN](NextStorage/README.md) · [DE](NextStorage/README.de.md) · [TR](NextStorage/README.tr.md) · [AR](NextStorage/README.ar.md)
 - [NextTask](NextTask/README.de.md) · [EN](NextTask/README.md) · [DE](NextTask/README.de.md) · [TR](NextTask/README.tr.md) · [AR](NextTask/README.ar.md)
 - [NextView](NextView/README.de.md) · [EN](NextView/README.md) · [DE](NextView/README.de.md) · [TR](NextView/README.tr.md) · [AR](NextView/README.ar.md)
-- [NextVoice](NextVoice/README.de.md) · [English](NextVoice/README.md) · [Türkçe](NextVoice/README.tr.md) — individuelle Rückmeldungen und menschenzentrierte Wirkungsmessung.
-- [NextVote](NextVote/README.de.md) · [English](NextVote/README.md) · [Türkçe](NextVote/README.tr.md) — Gruppenbefragungen und zulässige Abstimmungen.
+- [NextVoice](NextVoice/README.de.md) · [English](NextVoice/README.md) · [Türkçe](NextVoice/README.tr.md) — individuelle Rückmeldungen und menschenzentrierte Wirkungsmessung. · [AR](NextVoice/README.ar.md)
+- [NextVote](NextVote/README.de.md) · [English](NextVote/README.md) · [Türkçe](NextVote/README.tr.md) — Gruppenbefragungen und zulässige Abstimmungen. · [AR](NextVote/README.ar.md)
 
 ## Drei Wirkungen jeder Rückmeldung
 
 Jede Rückmeldung wird auf drei Wirkungen geprüft: **(1) begründete Antwort und Information**, **(2) bei Bedarf eine interne Aufgabe in [NextTask](NextTask/README.md)** und **(3) bei strukturellem Bedarf ein genehmigtes Transformationsprojekt in [NextProject](NextProject/README.de.md)**. Alle drei Prüfungen samt Begründung werden erfasst. Nicht benötigte Aufgaben oder Projekte werden nicht automatisch erzeugt. [NextResult](NextResult/README.de.md) ist als übergreifendes Modul zur evidenzbasierten Prüfung menschlicher Auswirkungen, Rechte und Korrekturmaßnahmen vorgesehen. [NextVoice](NextVoice/README.de.md) besitzt jetzt einen dokumentierten Arbeitsbereich für individuelle Anliegen **und Messdaten vor/nach Maßnahmen**; [NextVote](NextVote/README.de.md) dient der **kollektiven Informationserhebung und berechtigten Abstimmung**. [NextResult](NextResult/EVALUATION_ALGORITHM.de.md) soll diese Informationen mit institutioneller Evidenz durch ein laufend geprüftes, **von Menschen freigegebenes KI-gestütztes Verfahren** auswerten. Weder ein Dienst noch ein validiertes Wirkungsverfahren existiert bereits.
 
 ## Dokumentationssprachen
+
+**Übersetzungsstatus:** Die in diesem Durchgang aktualisierten oder hinzugefügten README-Übersetzungen sind KI-unterstützte Dokumentationsentwürfe; eine unabhängige menschliche redaktionelle Prüfung steht aus. Historische Quellen und Links bleiben erhalten.
 
 Englisch ist die maßgebliche Standard- und Ausweichsprache. Deutsch, Türkisch und Arabisch sind die weiteren auswählbaren Standardsprachen. Übersetzungen müssen Umfang, Projektstatus, Nachweise, Links und Einschränkungen der englischen Quelle bewahren. Weitere vorhandene Projektsprachen können beibehalten werden. Arabische Benutzeroberflächen müssen Rechts-nach-links-Layout unterstützen. Fehlende Übersetzungen werden nicht als verfügbar ausgegeben.
 

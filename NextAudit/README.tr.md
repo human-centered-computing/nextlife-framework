@@ -2,11 +2,11 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
-> **Yerelleştirme standardı:** İngilizce ana ve varsayılan yedek dildir; Almanca, Türkçe ve Arapça seçilebilir çevirilerdir. Bkz. [HCC politikası](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+> **Yerelleştirme standardı:** İngilizce esas, varsayılan ve yedek dildir; Almanca, Türkçe ve Arapça zorunlu seçilebilir çevirilerdir. Mevcut ek diller korunabilir. Bkz. [HCC politikası](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 ## Amaç
 
-NextAudit, NextLife platformunda i̇şlem denetimi, hesap verebilirlik ve incelenebilir kayıt geçmişi. alanı için planlanan uygulama çalışma alanıdır.
+NextAudit, NextLife platformunda i̇şlem denetimi, hesap verebilirlik ve incelenebilir kayıt geçmişi için planlanan uygulama çalışma alanıdır.
 
 ## Mimari
 

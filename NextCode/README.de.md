@@ -2,7 +2,7 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
-> **Lokalisierungsstandard:** Englisch ist die maßgebliche Standardsprache und Ausweichsprache; Deutsch, Türkisch und Arabisch sind auswählbare Übersetzungen. Siehe [HCC-Richtlinie](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+> **Lokalisierungsstandard:** Englisch ist die maßgebliche Standard- und Ausweichsprache; Deutsch, Türkisch und Arabisch sind obligatorische auswählbare Übersetzungen. Bestehende zusätzliche Sprachen können beibehalten werden. Siehe [HCC-Richtlinie](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 NextCode ist die vorgeschlagene anbieterunabhängige Komponente von NextLife zur Verwaltung von Quellcode und Versionen. GitHub ist das erste operative Backend; lokale Infrastruktur dient der Kontinuität und künftigen Integration und ist nicht lediglich ein optionales Veröffentlichungsziel.
 

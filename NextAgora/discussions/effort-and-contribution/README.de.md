@@ -83,6 +83,6 @@ Diese Geschichten dienen als **Gedankenexperimente** zu Sichtbarkeit, Bedeutung,
 
 ## Dokumentation
 
-Jeder Unterordner erhält eine eigene englische, türkische und deutsche README mit Ziel, Fragen, Dokumenten, Verantwortung und Links. Dateinamen verwenden kleine englische Buchstaben und Bindestriche. Quellen, tatsächliche Beiträge, Gegenpositionen und Entscheidungen bleiben nachvollziehbar. Zuständigkeiten werden erst nach Bestätigung vergeben. Datenschutz und Unterscheidung zwischen menschlicher Autorschaft und KI-Unterstützung beachten.
+Jeder Unterordner erhält eine eigene englische, deutsche, türkische und arabische README mit Ziel, Fragen, Dokumenten, Verantwortung und Links. Dateinamen verwenden kleine englische Buchstaben und Bindestriche. Quellen, tatsächliche Beiträge, Gegenpositionen und Entscheidungen bleiben nachvollziehbar. Zuständigkeiten werden erst nach Bestätigung vergeben. Datenschutz und Unterscheidung zwischen menschlicher Autorschaft und KI-Unterstützung beachten.
 
 [Zu Discussions](../README.de.md) · [NextAgora](../../README.de.md)

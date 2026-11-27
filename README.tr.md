@@ -12,10 +12,10 @@ NextLife; insanları, kurumları, araştırmaları ve modüler dijital hizmetler
 
 ## Çalışma alanları
 
-- [NextAgora](NextAgora/README.tr.md) — fikirler, tartışmalar, makaleler ve projeler.
+- [NextAgora](NextAgora/README.tr.md) — fikirler, tartışmalar, makaleler ve projeler. · [EN](NextAgora/README.md) · [DE](NextAgora/README.de.md) · [AR](NextAgora/README.ar.md)
 - [NextCode](NextCode/README.tr.md) · [EN](NextCode/README.md) · [DE](NextCode/README.de.md) · [TR](NextCode/README.tr.md) · [AR](NextCode/README.ar.md) — sağlayıcıdan bağımsız kod yönetimi; önce GitHub, sonra yerel çalışma ve entegrasyon.
-- [NextContribution](NextContribution/README.tr.md) — emek ve katkıların kayıt altına alınması.
-- [Core](Core/README.tr.md) — ortak çekirdek bileşenlerin kataloğu.
+- [NextContribution](NextContribution/README.tr.md) — emek ve katkıların kayıt altına alınması. · [EN](NextContribution/README.md) · [DE](NextContribution/README.de.md) · [AR](NextContribution/README.ar.md)
+- [Core](Core/README.tr.md) — ortak çekirdek bileşenlerin kataloğu. · [EN](Core/README.md) · [DE](Core/README.de.md) · [AR](Core/README.ar.md)
 
 ## Uygulama modülleri
 
@@ -39,22 +39,24 @@ Aşağıdaki 28 modülün klasörleri ve açıklamaları hazırlanmıştır. Kay
 - [NextNotify](NextNotify/README.tr.md) · [EN](NextNotify/README.md) · [DE](NextNotify/README.de.md) · [TR](NextNotify/README.tr.md) · [AR](NextNotify/README.ar.md)
 - [NextOrg](NextOrg/README.tr.md) · [EN](NextOrg/README.md) · [DE](NextOrg/README.de.md) · [TR](NextOrg/README.tr.md) · [AR](NextOrg/README.ar.md)
 - [NextPerson](NextPerson/README.tr.md) · [EN](NextPerson/README.md) · [DE](NextPerson/README.de.md) · [TR](NextPerson/README.tr.md) · [AR](NextPerson/README.ar.md)
-- [NextProject](NextProject/README.md) · [Türkçe](NextProject/README.tr.md) · [Deutsch](NextProject/README.de.md) — geri bildirimlerden kalıcı kurumsal dönüşüm projeleri.
+- [NextProject](NextProject/README.md) · [Türkçe](NextProject/README.tr.md) · [Deutsch](NextProject/README.de.md) — geri bildirimlerden kalıcı kurumsal dönüşüm projeleri. · [AR](NextProject/README.ar.md)
 - [NextReport](NextReport/README.tr.md) · [EN](NextReport/README.md) · [DE](NextReport/README.de.md) · [TR](NextReport/README.tr.md) · [AR](NextReport/README.ar.md)
-- [NextResult](NextResult/README.md) · [Türkçe](NextResult/README.tr.md) · [Deutsch](NextResult/README.de.md) — işlemlerin insanlara gerçek faydasını ve olası zararlarını kanıtla değerlendirme
+- [NextResult](NextResult/README.md) · [Türkçe](NextResult/README.tr.md) · [Deutsch](NextResult/README.de.md) — işlemlerin insanlara gerçek faydasını ve olası zararlarını kanıtla değerlendirme · [AR](NextResult/README.ar.md)
 - [NextRole](NextRole/README.tr.md) · [EN](NextRole/README.md) · [DE](NextRole/README.de.md) · [TR](NextRole/README.tr.md) · [AR](NextRole/README.ar.md)
 - [NextSearch](NextSearch/README.tr.md) · [EN](NextSearch/README.md) · [DE](NextSearch/README.de.md) · [TR](NextSearch/README.tr.md) · [AR](NextSearch/README.ar.md)
 - [NextStorage](NextStorage/README.tr.md) · [EN](NextStorage/README.md) · [DE](NextStorage/README.de.md) · [TR](NextStorage/README.tr.md) · [AR](NextStorage/README.ar.md)
 - [NextTask](NextTask/README.tr.md) · [EN](NextTask/README.md) · [DE](NextTask/README.de.md) · [TR](NextTask/README.tr.md) · [AR](NextTask/README.ar.md)
 - [NextView](NextView/README.tr.md) · [EN](NextView/README.md) · [DE](NextView/README.de.md) · [TR](NextView/README.tr.md) · [AR](NextView/README.ar.md)
-- [NextVoice](NextVoice/README.md) · [Türkçe](NextVoice/README.tr.md) · [Deutsch](NextVoice/README.de.md) — bireylerin sorun, öneri ve insan merkezli etki ölçüm verileri.
-- [NextVote](NextVote/README.md) · [Türkçe](NextVote/README.tr.md) · [Deutsch](NextVote/README.de.md) — toplu bilgi toplama ve yetkili kişi/grup kararları.
+- [NextVoice](NextVoice/README.md) · [Türkçe](NextVoice/README.tr.md) · [Deutsch](NextVoice/README.de.md) — bireylerin sorun, öneri ve insan merkezli etki ölçüm verileri. · [AR](NextVoice/README.ar.md)
+- [NextVote](NextVote/README.md) · [Türkçe](NextVote/README.tr.md) · [Deutsch](NextVote/README.de.md) — toplu bilgi toplama ve yetkili kişi/grup kararları. · [AR](NextVote/README.ar.md)
 
 ## Geri bildirimden üç etki
 
 Her geri bildirim için üç etki değerlendirilir: **(1) yanıt ve bilgilendirme**, **(2) ihtiyaç halinde [NextTask](NextTask/README.tr.md) üzerinde kurum içi görev**, **(3) yapısal sorun varsa ve yetkili onaylarsa [NextProject](NextProject/README.tr.md) üzerinden kurumsal dönüşüm projesi**. Her üç değerlendirme gerekçesiyle kaydedilir; görev veya proje gerekmiyorsa bunun da nedeni belirtilir. Böylece geri bildirimler otomatik olarak gereksiz görevlere veya projelere dönüşmez. [NextResult](NextResult/README.tr.md), bu aşamaların insanlara etkisini, hak güvencelerini, zararları ve gerekli düzeltmeleri kanıta dayalı biçimde değerlendirmek için planlanan ortak modüldür. [NextVoice](NextVoice/README.tr.md) için bireysel geri bildirim **ve insan merkezli başlangıç/izlem verilerini toplama** modülünün belge klasörü açılmıştır. [NextVote](NextVote/README.tr.md) **belirlenen gruptan toplu bilgi ve usulüne uygun karar/oy toplamak** için tasarlanmıştır. [NextResult](NextResult/EVALUATION_ALGORITHM.tr.md), bu verileri kurumsal kanıtlarla insan–yapay zekâ iş birliğinde sürekli test edilerek geliştirilen ve **insan onayı gerektiren** değerlendirme algoritmasıyla incelemeyi hedefler. Henüz çalışan servis veya doğrulanmış sonuç algoritması bulunmamaktadır.
 
 ## Belgelendirme dilleri
+
+**Çeviri durumu:** Bu çalışmada güncellenen veya eklenen README çevirileri yapay zekâ destekli belge taslaklarıdır; bağımsız insan editoryal incelemesinden geçmemiştir. Tarihsel kaynaklar ve bağlantılar korunmuştur.
 
 İngilizce ana, varsayılan ve çeviri yoksa yedek dildir. Almanca, Türkçe ve Arapça diğer seçilebilir standart dillerdir. Çeviriler İngilizce kaynağın kapsamını, proje durumunu, kanıtlarını, bağlantılarını ve sınırlamalarını korumalıdır. Mevcut ek proje dilleri korunabilir. Arapça arayüzlerde sağdan sola yerleşim desteklenmelidir. Hazırlanmayan çeviriler mevcut gibi gösterilmez.
 

@@ -83,6 +83,6 @@ Bu konuyla ilişkili hikâyeler, emek ve katkının görünürlüğünü, anlam�
 
 ## Belgelendirme standardı
 
-Her alt klasörün **Türkçe, İngilizce ve Almanca README** dosyaları bulunur. README; amaç, sorular, içerik türleri, sorumlular ve bağlantıları açıklar. Dosya adları İngilizce ve küçük harfli olur. Tartışma kayıtlarında kaynaklar, katkılar, karşı görüşler, karar gerekçeleri ve tarihler tutulur. Sorumlular teyit edilmeden isim atanmaz. Kişisel veriler korunur; insan emeği ve yapay zekâ desteği ayrı kaydedilir.
+Her alt klasörün **İngilizce, Almanca, Türkçe ve Arapça README** dosyaları bulunur. README; amaç, sorular, içerik türleri, sorumlular ve bağlantıları açıklar. Dosya adları İngilizce ve küçük harfli olur. Tartışma kayıtlarında kaynaklar, katkılar, karşı görüşler, karar gerekçeleri ve tarihler tutulur. Sorumlular teyit edilmeden isim atanmaz. Kişisel veriler korunur; insan emeği ve yapay zekâ desteği ayrı kaydedilir.
 
 [Tartışmalar](../README.tr.md) · [NextAgora](../../README.tr.md)

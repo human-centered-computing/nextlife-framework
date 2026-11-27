@@ -14,9 +14,11 @@ NextLife is a human-centered digital platform initiative. Development is organiz
 
 ## Project Workspaces
 
-- [NextAgora](NextAgora/README.md) — collaborative ideas, deliberation, academic research, and iterative story-based inquiry with Human-Centered Universe. [TR](NextAgora/README.tr.md) · [DE](NextAgora/README.de.md)
+- [NextAgora](NextAgora/README.md) — collaborative ideas, deliberation, academic research, and iterative story-based inquiry with Human-Centered Universe. [TR](NextAgora/README.tr.md) · [DE](NextAgora/README.de.md) · [AR](NextAgora/README.ar.md)
 - [NextCode](NextCode/README.md) · [EN](NextCode/README.md) · [DE](NextCode/README.de.md) · [TR](NextCode/README.tr.md) · [AR](NextCode/README.ar.md) — provider-neutral code management; GitHub first, local continuity and integration later.
-- [NextContribution](NextContribution/README.md) — recognition, evidence, and verification of contributions across projects. [Türkçe](NextContribution/README.tr.md)
+- [NextContribution](NextContribution/README.md) — recognition, evidence, and verification of contributions across projects. [Türkçe](NextContribution/README.tr.md) · [DE](NextContribution/README.de.md) · [AR](NextContribution/README.ar.md)
+
+**Translation status:** The German, Turkish and Arabic README translations updated or added in this pass are AI-assisted documentation drafts; they have not undergone independent human editorial review. Historical source material and links are preserved.
 
 **Documentation languages:** English (`README.md`) is the canonical, default and fallback language. German (`README.de.md`), Turkish (`README.tr.md`) and Arabic (`README.ar.md`) are the standard selectable translations. Translations must preserve the scope, project status, evidence, links and limitations of the English source. Existing additional project languages may be retained. Arabic interfaces must support right-to-left layout. See the [HCC language policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
@@ -26,7 +28,7 @@ NextRoadmap is the analysis and planning workspace, while NextDeveloper coordina
 
 ## Shared Core
 
-- [Core catalog and integration policy](Core/README.md) · [TR](Core/README.tr.md)
+- [Core catalog and integration policy](Core/README.md) · [TR](Core/README.tr.md) · [DE](Core/README.de.md) · [AR](Core/README.ar.md)
 
 ## Application Modules
 
@@ -50,16 +52,16 @@ The following 28 folders are documentation scaffolds for NextLife application mo
 - [NextNotify](NextNotify/README.md) · [EN](NextNotify/README.md) · [DE](NextNotify/README.de.md) · [TR](NextNotify/README.tr.md) · [AR](NextNotify/README.ar.md)
 - [NextOrg](NextOrg/README.md) · [EN](NextOrg/README.md) · [DE](NextOrg/README.de.md) · [TR](NextOrg/README.tr.md) · [AR](NextOrg/README.ar.md)
 - [NextPerson](NextPerson/README.md) · [EN](NextPerson/README.md) · [DE](NextPerson/README.de.md) · [TR](NextPerson/README.tr.md) · [AR](NextPerson/README.ar.md)
-- [NextProject](NextProject/README.md) · [TR](NextProject/README.tr.md) · [DE](NextProject/README.de.md) — institutional transformation projects originating from evaluated feedback.
+- [NextProject](NextProject/README.md) · [TR](NextProject/README.tr.md) · [DE](NextProject/README.de.md) — institutional transformation projects originating from evaluated feedback. · [AR](NextProject/README.ar.md)
 - [NextReport](NextReport/README.md) · [EN](NextReport/README.md) · [DE](NextReport/README.de.md) · [TR](NextReport/README.tr.md) · [AR](NextReport/README.ar.md)
-- [NextResult](NextResult/README.md) · [TR](NextResult/README.tr.md) · [DE](NextResult/README.de.md) — evidence-based, human-centered outcome and impact verification
+- [NextResult](NextResult/README.md) · [TR](NextResult/README.tr.md) · [DE](NextResult/README.de.md) — evidence-based, human-centered outcome and impact verification · [AR](NextResult/README.ar.md)
 - [NextRole](NextRole/README.md) · [EN](NextRole/README.md) · [DE](NextRole/README.de.md) · [TR](NextRole/README.tr.md) · [AR](NextRole/README.ar.md)
 - [NextSearch](NextSearch/README.md) · [EN](NextSearch/README.md) · [DE](NextSearch/README.de.md) · [TR](NextSearch/README.tr.md) · [AR](NextSearch/README.ar.md)
 - [NextStorage](NextStorage/README.md) · [EN](NextStorage/README.md) · [DE](NextStorage/README.de.md) · [TR](NextStorage/README.tr.md) · [AR](NextStorage/README.ar.md)
 - [NextTask](NextTask/README.md) · [EN](NextTask/README.md) · [DE](NextTask/README.de.md) · [TR](NextTask/README.tr.md) · [AR](NextTask/README.ar.md)
 - [NextView](NextView/README.md) · [EN](NextView/README.md) · [DE](NextView/README.de.md) · [TR](NextView/README.tr.md) · [AR](NextView/README.ar.md)
-- [NextVoice](NextVoice/README.md) · [TR](NextVoice/README.tr.md) · [DE](NextVoice/README.de.md) — individual problems, proposals and human-centered outcome measurements.
-- [NextVote](NextVote/README.md) · [TR](NextVote/README.tr.md) · [DE](NextVote/README.de.md) — collective information gathering and authorized voting.
+- [NextVoice](NextVoice/README.md) · [TR](NextVoice/README.tr.md) · [DE](NextVoice/README.de.md) — individual problems, proposals and human-centered outcome measurements. · [AR](NextVoice/README.ar.md)
+- [NextVote](NextVote/README.md) · [TR](NextVote/README.tr.md) · [DE](NextVote/README.de.md) — collective information gathering and authorized voting. · [AR](NextVote/README.ar.md)
 
 ## Feedback-to-impact model
 
@@ -75,7 +77,7 @@ Contributions are accepted under the same license.
 
 - [Founding concept and origin record](docs/attribution/ORIGIN.md)
 - [Verified contributors and contribution credit](docs/attribution/CONTRIBUTORS.md)
-- [Attribution policy and document index](docs/attribution/README.md)
+- [Attribution policy and document index](docs/attribution/README.md) · [DE](docs/attribution/README.de.md) · [TR](docs/attribution/README.tr.md) · [AR](docs/attribution/README.ar.md)
 - [Cite NextLife](CITATION.cff)
 
 Founding recognition is separate from the authorship and rights of subsequent contributors. See the linked records for evidence and limitations.

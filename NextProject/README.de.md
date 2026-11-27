@@ -72,7 +72,7 @@ Die Fertigstellung von Projekten, Aufgaben oder Meilensteinen ist **kein Beweis 
 
 ## Dokumentation und aktueller Stand
 
-Diese README erklärt den Zweck von `NextProject/`. Jeder künftige Unterordner erhält eine eigene erklärende README sowie einen Link aus der übergeordneten README. Englisch ist die maßgebliche Dokumentationssprache; türkische und deutsche Fassungen werden hier gepflegt.
+Diese README erklärt den Zweck von `NextProject/`. Jeder künftige Unterordner erhält eine eigene erklärende README sowie einen Link aus der übergeordneten README. Englisch ist die maßgebliche Dokumentationssprache; deutsche, türkische und arabische Fassungen werden hier gepflegt.
 
 **Status: Nur Konzept und Dokumentation.** Es gibt in diesem Repository noch keinen NextProject-Dienst, keine Datenbank, keine API, keine Live-Integration zu NextVoice und keine automatische Erzeugung von Aufgaben oder Projekten.
 
