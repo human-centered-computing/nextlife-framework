@@ -2,7 +2,7 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md)
 
-> **Localization standard:** English is the canonical and fallback language; German, Turkish and Arabic are required selectable translations. Links to translations are added when those files exist. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+> **Localization standard:** English is the canonical, default and fallback language; German, Turkish and Arabic are required selectable translations. Existing additional languages may be retained. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 **Discussion topic:** How can individuals take part in institutional governance, influence decisions and verify that their participation leads to real improvements?
 

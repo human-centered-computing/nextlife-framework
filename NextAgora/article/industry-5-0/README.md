@@ -2,7 +2,7 @@
 
 [English](README.md) · [Türkçe](README.tr.md) · [Annotated bibliography](references.md) · [Türkçe kaynakça](references.tr.md)
 
-> **Localization standard:** English is the canonical and fallback language; German, Turkish and Arabic are required selectable translations. Links to translations are added when those files exist. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+> **Localization standard:** English is the canonical, default and fallback language; German, Turkish and Arabic are required selectable translations. Existing additional languages may be retained. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 **Status:** Initial literature and research workspace (created 27 October 2026). No manuscript, empirical study, submitted article, or validated impact claims yet.
 

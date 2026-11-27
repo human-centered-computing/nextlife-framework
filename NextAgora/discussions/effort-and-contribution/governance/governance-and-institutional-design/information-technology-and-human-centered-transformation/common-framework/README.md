@@ -2,6 +2,8 @@
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
 
+> **Localization standard:** English is the canonical, default and fallback language; German, Turkish and Arabic are required selectable translations. Existing additional languages may be retained. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+
 This folder develops the shared institutional principles of **Information Technology and Human-Centered Transformation** that should remain stable across coordination-office, presidency and ministry models.
 
 ## Core question

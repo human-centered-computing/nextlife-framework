@@ -2,7 +2,7 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md)
 
-> **Localization standard:** English is the canonical and fallback language; German, Turkish and Arabic are required selectable translations. Links to translations are added when those files exist. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+> **Localization standard:** English is the canonical, default and fallback language; German, Turkish and Arabic are required selectable translations. Existing additional languages may be retained. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 **Purpose:** NextVoice is the proposed NextLife application for collecting **individual-level inputs**, including not only problems, complaints, ideas, objections and solution proposals, but also the **human-centered measurement data** necessary to evaluate whether institutional actions actually improve people's lives.
 

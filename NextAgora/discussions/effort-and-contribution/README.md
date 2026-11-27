@@ -2,7 +2,7 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md)
 
-> **Localization standard:** English is the canonical and fallback language; German, Turkish and Arabic are required selectable translations. Links to translations are added when those files exist. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+> **Localization standard:** English is the canonical, default and fallback language; German, Turkish and Arabic are required selectable translations. Existing additional languages may be retained. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 **Status:** Initial topic discussion; no technical system or review policy is implemented.
 
@@ -83,6 +83,6 @@ These related stories serve as **thought experiments** about the visibility, mea
 
 ## Documentation rules
 
-Every subfolder has its own README in English, Turkish and German. Each README explains purpose, open questions, expected documents, responsible maintainers and how records relate to other folders. English filenames use lowercase ASCII and hyphens; discussion documents record sources, contributors, counterarguments, decisions and dates. Roles and maintainers will be named only after confirmation. Respect privacy and consent; acknowledge real human contributions and AI assistance without treating them as equivalent to academic authorship.
+Every subfolder requires its own README in English, German, Turkish and Arabic. Each README explains purpose, open questions, expected documents, responsible maintainers and how records relate to other folders. English filenames use lowercase ASCII and hyphens; discussion documents record sources, contributors, counterarguments, decisions and dates. Roles and maintainers will be named only after confirmation. Respect privacy and consent; acknowledge real human contributions and AI assistance without treating them as equivalent to academic authorship.
 
 [Back to Discussions](../README.md) · [NextAgora](../../README.md)
