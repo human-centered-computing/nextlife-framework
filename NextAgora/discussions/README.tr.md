@@ -1,6 +1,8 @@
 # Tartışmalar ve ortak değerlendirme
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Yerelleştirme standardı:** İngilizce esas, varsayılan ve yedek dildir; Almanca, Türkçe ve Arapça zorunlu seçilebilir çevirilerdir. Mevcut ek diller korunabilir. Bkz. [HCC politikası](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 Fikirlere ilişkin argümanlar, karşı görüşler, kaynaklar, paydaş değerlendirmeleri, açık sorular ve kararlar kaydedilir. Farklı görüşler korunur.
 
