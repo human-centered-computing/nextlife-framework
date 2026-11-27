@@ -1,6 +1,6 @@
 # NextLife
 
-[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
 ## Vision
 
@@ -15,7 +15,7 @@ NextLife is a human-centered digital platform initiative. Development is organiz
 ## Project Workspaces
 
 - [NextAgora](NextAgora/README.md) — collaborative ideas, deliberation, academic research, and iterative story-based inquiry with Human-Centered Universe. [TR](NextAgora/README.tr.md) · [DE](NextAgora/README.de.md)
-- [NextCode](NextCode/README.md) — provider-neutral code management; GitHub first, local continuity and integration later. [TR](NextCode/README.tr.md)
+- [NextCode](NextCode/README.md) · [EN](NextCode/README.md) · [DE](NextCode/README.de.md) · [TR](NextCode/README.tr.md) · [AR](NextCode/README.ar.md) — provider-neutral code management; GitHub first, local continuity and integration later.
 - [NextContribution](NextContribution/README.md) — recognition, evidence, and verification of contributions across projects. [Türkçe](NextContribution/README.tr.md)
 
 **Documentation languages:** English (`README.md`) is the canonical, default and fallback language. German (`README.de.md`), Turkish (`README.tr.md`) and Arabic (`README.ar.md`) are the standard selectable translations. Translations must preserve the scope, project status, evidence, links and limitations of the English source. Existing additional project languages may be retained. Arabic interfaces must support right-to-left layout. See the [HCC language policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
@@ -32,32 +32,32 @@ NextRoadmap is the analysis and planning workspace, while NextDeveloper coordina
 
 The following 28 folders are documentation scaffolds for NextLife application modules. Application code and configuration have not yet been migrated from the personal NextLife repository.
 
-- [NextAI](NextAI/README.md) · [TR](NextAI/README.tr.md)
-- [NextApproval](NextApproval/README.md) · [TR](NextApproval/README.tr.md)
-- [NextArchive](NextArchive/README.md) · [TR](NextArchive/README.tr.md)
-- [NextAudit](NextAudit/README.md) · [TR](NextAudit/README.tr.md)
-- [NextData](NextData/README.md) · [TR](NextData/README.tr.md)
-- [NextDeveloper](NextDeveloper/README.md) · [TR](NextDeveloper/README.tr.md) — planned independent human–AI software factory.
-- [NextDocs](NextDocs/README.md) · [TR](NextDocs/README.tr.md)
-- [NextFlow](NextFlow/README.md) · [TR](NextFlow/README.tr.md)
-- [NextForm](NextForm/README.md) · [TR](NextForm/README.tr.md)
-- [NextID](NextID/README.md) · [TR](NextID/README.tr.md)
-- [NextIntegration](NextIntegration/README.md) · [TR](NextIntegration/README.tr.md)
-- [NextKnowledge](NextKnowledge/README.md) · [TR](NextKnowledge/README.tr.md)
-- [NextLog](NextLog/README.md) · [TR](NextLog/README.tr.md)
-- [NextMessage](NextMessage/README.md) · [TR](NextMessage/README.tr.md)
-- [NextMonitor](NextMonitor/README.md) · [TR](NextMonitor/README.tr.md)
-- [NextNotify](NextNotify/README.md) · [TR](NextNotify/README.tr.md)
-- [NextOrg](NextOrg/README.md) · [TR](NextOrg/README.tr.md)
-- [NextPerson](NextPerson/README.md) · [TR](NextPerson/README.tr.md)
+- [NextAI](NextAI/README.md) · [EN](NextAI/README.md) · [DE](NextAI/README.de.md) · [TR](NextAI/README.tr.md) · [AR](NextAI/README.ar.md)
+- [NextApproval](NextApproval/README.md) · [EN](NextApproval/README.md) · [DE](NextApproval/README.de.md) · [TR](NextApproval/README.tr.md) · [AR](NextApproval/README.ar.md)
+- [NextArchive](NextArchive/README.md) · [EN](NextArchive/README.md) · [DE](NextArchive/README.de.md) · [TR](NextArchive/README.tr.md) · [AR](NextArchive/README.ar.md)
+- [NextAudit](NextAudit/README.md) · [EN](NextAudit/README.md) · [DE](NextAudit/README.de.md) · [TR](NextAudit/README.tr.md) · [AR](NextAudit/README.ar.md)
+- [NextData](NextData/README.md) · [EN](NextData/README.md) · [DE](NextData/README.de.md) · [TR](NextData/README.tr.md) · [AR](NextData/README.ar.md)
+- [NextDeveloper](NextDeveloper/README.md) · [EN](NextDeveloper/README.md) · [DE](NextDeveloper/README.de.md) · [TR](NextDeveloper/README.tr.md) · [AR](NextDeveloper/README.ar.md) — planned independent human–AI software factory.
+- [NextDocs](NextDocs/README.md) · [EN](NextDocs/README.md) · [DE](NextDocs/README.de.md) · [TR](NextDocs/README.tr.md) · [AR](NextDocs/README.ar.md)
+- [NextFlow](NextFlow/README.md) · [EN](NextFlow/README.md) · [DE](NextFlow/README.de.md) · [TR](NextFlow/README.tr.md) · [AR](NextFlow/README.ar.md)
+- [NextForm](NextForm/README.md) · [EN](NextForm/README.md) · [DE](NextForm/README.de.md) · [TR](NextForm/README.tr.md) · [AR](NextForm/README.ar.md)
+- [NextID](NextID/README.md) · [EN](NextID/README.md) · [DE](NextID/README.de.md) · [TR](NextID/README.tr.md) · [AR](NextID/README.ar.md)
+- [NextIntegration](NextIntegration/README.md) · [EN](NextIntegration/README.md) · [DE](NextIntegration/README.de.md) · [TR](NextIntegration/README.tr.md) · [AR](NextIntegration/README.ar.md)
+- [NextKnowledge](NextKnowledge/README.md) · [EN](NextKnowledge/README.md) · [DE](NextKnowledge/README.de.md) · [TR](NextKnowledge/README.tr.md) · [AR](NextKnowledge/README.ar.md)
+- [NextLog](NextLog/README.md) · [EN](NextLog/README.md) · [DE](NextLog/README.de.md) · [TR](NextLog/README.tr.md) · [AR](NextLog/README.ar.md)
+- [NextMessage](NextMessage/README.md) · [EN](NextMessage/README.md) · [DE](NextMessage/README.de.md) · [TR](NextMessage/README.tr.md) · [AR](NextMessage/README.ar.md)
+- [NextMonitor](NextMonitor/README.md) · [EN](NextMonitor/README.md) · [DE](NextMonitor/README.de.md) · [TR](NextMonitor/README.tr.md) · [AR](NextMonitor/README.ar.md)
+- [NextNotify](NextNotify/README.md) · [EN](NextNotify/README.md) · [DE](NextNotify/README.de.md) · [TR](NextNotify/README.tr.md) · [AR](NextNotify/README.ar.md)
+- [NextOrg](NextOrg/README.md) · [EN](NextOrg/README.md) · [DE](NextOrg/README.de.md) · [TR](NextOrg/README.tr.md) · [AR](NextOrg/README.ar.md)
+- [NextPerson](NextPerson/README.md) · [EN](NextPerson/README.md) · [DE](NextPerson/README.de.md) · [TR](NextPerson/README.tr.md) · [AR](NextPerson/README.ar.md)
 - [NextProject](NextProject/README.md) · [TR](NextProject/README.tr.md) · [DE](NextProject/README.de.md) — institutional transformation projects originating from evaluated feedback.
-- [NextReport](NextReport/README.md) · [TR](NextReport/README.tr.md)
+- [NextReport](NextReport/README.md) · [EN](NextReport/README.md) · [DE](NextReport/README.de.md) · [TR](NextReport/README.tr.md) · [AR](NextReport/README.ar.md)
 - [NextResult](NextResult/README.md) · [TR](NextResult/README.tr.md) · [DE](NextResult/README.de.md) — evidence-based, human-centered outcome and impact verification
-- [NextRole](NextRole/README.md) · [TR](NextRole/README.tr.md)
-- [NextSearch](NextSearch/README.md) · [TR](NextSearch/README.tr.md)
-- [NextStorage](NextStorage/README.md) · [TR](NextStorage/README.tr.md)
-- [NextTask](NextTask/README.md) · [TR](NextTask/README.tr.md)
-- [NextView](NextView/README.md) · [TR](NextView/README.tr.md)
+- [NextRole](NextRole/README.md) · [EN](NextRole/README.md) · [DE](NextRole/README.de.md) · [TR](NextRole/README.tr.md) · [AR](NextRole/README.ar.md)
+- [NextSearch](NextSearch/README.md) · [EN](NextSearch/README.md) · [DE](NextSearch/README.de.md) · [TR](NextSearch/README.tr.md) · [AR](NextSearch/README.ar.md)
+- [NextStorage](NextStorage/README.md) · [EN](NextStorage/README.md) · [DE](NextStorage/README.de.md) · [TR](NextStorage/README.tr.md) · [AR](NextStorage/README.ar.md)
+- [NextTask](NextTask/README.md) · [EN](NextTask/README.md) · [DE](NextTask/README.de.md) · [TR](NextTask/README.tr.md) · [AR](NextTask/README.ar.md)
+- [NextView](NextView/README.md) · [EN](NextView/README.md) · [DE](NextView/README.de.md) · [TR](NextView/README.tr.md) · [AR](NextView/README.ar.md)
 - [NextVoice](NextVoice/README.md) · [TR](NextVoice/README.tr.md) · [DE](NextVoice/README.de.md) — individual problems, proposals and human-centered outcome measurements.
 - [NextVote](NextVote/README.md) · [TR](NextVote/README.tr.md) · [DE](NextVote/README.de.md) — collective information gathering and authorized voting.
 

@@ -1,6 +1,6 @@
 # NextLife
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
 ## Vision
 
@@ -13,40 +13,40 @@ In [**NextAgora**](NextAgora/README.de.md) werden Ideen diskutiert, weiterentwic
 ## Arbeitsbereiche
 
 - [NextAgora](NextAgora/README.de.md) — Ideen, Diskussionen, wissenschaftliche Arbeiten und Projekte.
-- [NextCode](NextCode/README.md) — anbieterunabhängige Quellcodeverwaltung; zuerst GitHub, danach lokale Weiterarbeit und Integration. [TR](NextCode/README.tr.md)
-- [NextContribution](NextContribution/README.md) — Erfassung und Anerkennung von Beiträgen (Dokumentation derzeit auf Englisch und Türkisch).
-- [Core](Core/README.md) — zentrales Verzeichnis gemeinsamer Kernkomponenten (Dokumentation derzeit auf Englisch und Türkisch).
+- [NextCode](NextCode/README.de.md) · [EN](NextCode/README.md) · [DE](NextCode/README.de.md) · [TR](NextCode/README.tr.md) · [AR](NextCode/README.ar.md) — anbieterunabhängige Quellcodeverwaltung; zuerst GitHub, danach lokale Weiterarbeit und Integration.
+- [NextContribution](NextContribution/README.md) — Erfassung und Anerkennung von Beiträgen.
+- [Core](Core/README.md) — zentrales Verzeichnis gemeinsamer Kernkomponenten.
 
 ## Anwendungsmodule
 
-Für die folgenden 28 Module sind Verzeichnisse und Beschreibungen vorbereitet. Die bestehenden Module besitzen vorwiegend englische und türkische READMEs; NextProject ist auch auf Deutsch dokumentiert. Der Quellcode und projektspezifische Konfigurationen wurden noch nicht migriert.
+Für die folgenden 28 Module sind Verzeichnisse und Beschreibungen vorbereitet. Der Quellcode und projektspezifische Konfigurationen wurden noch nicht migriert.
 
-- [NextAI](NextAI/README.md) · [Türkçe](NextAI/README.tr.md)
-- [NextApproval](NextApproval/README.md) · [Türkçe](NextApproval/README.tr.md)
-- [NextArchive](NextArchive/README.md) · [Türkçe](NextArchive/README.tr.md)
-- [NextAudit](NextAudit/README.md) · [Türkçe](NextAudit/README.tr.md)
-- [NextData](NextData/README.md) · [Türkçe](NextData/README.tr.md)
-- [NextDeveloper](NextDeveloper/README.md) · [Türkçe](NextDeveloper/README.tr.md) — geplante eigenständige Softwarefabrik für Mensch und KI.
-- [NextDocs](NextDocs/README.md) · [Türkçe](NextDocs/README.tr.md)
-- [NextFlow](NextFlow/README.md) · [Türkçe](NextFlow/README.tr.md)
-- [NextForm](NextForm/README.md) · [Türkçe](NextForm/README.tr.md)
-- [NextID](NextID/README.md) · [Türkçe](NextID/README.tr.md)
-- [NextIntegration](NextIntegration/README.md) · [Türkçe](NextIntegration/README.tr.md)
-- [NextKnowledge](NextKnowledge/README.md) · [Türkçe](NextKnowledge/README.tr.md)
-- [NextLog](NextLog/README.md) · [Türkçe](NextLog/README.tr.md)
-- [NextMessage](NextMessage/README.md) · [Türkçe](NextMessage/README.tr.md)
-- [NextMonitor](NextMonitor/README.md) · [Türkçe](NextMonitor/README.tr.md)
-- [NextNotify](NextNotify/README.md) · [Türkçe](NextNotify/README.tr.md)
-- [NextOrg](NextOrg/README.md) · [Türkçe](NextOrg/README.tr.md)
-- [NextPerson](NextPerson/README.md) · [Türkçe](NextPerson/README.tr.md)
+- [NextAI](NextAI/README.de.md) · [EN](NextAI/README.md) · [DE](NextAI/README.de.md) · [TR](NextAI/README.tr.md) · [AR](NextAI/README.ar.md)
+- [NextApproval](NextApproval/README.de.md) · [EN](NextApproval/README.md) · [DE](NextApproval/README.de.md) · [TR](NextApproval/README.tr.md) · [AR](NextApproval/README.ar.md)
+- [NextArchive](NextArchive/README.de.md) · [EN](NextArchive/README.md) · [DE](NextArchive/README.de.md) · [TR](NextArchive/README.tr.md) · [AR](NextArchive/README.ar.md)
+- [NextAudit](NextAudit/README.de.md) · [EN](NextAudit/README.md) · [DE](NextAudit/README.de.md) · [TR](NextAudit/README.tr.md) · [AR](NextAudit/README.ar.md)
+- [NextData](NextData/README.de.md) · [EN](NextData/README.md) · [DE](NextData/README.de.md) · [TR](NextData/README.tr.md) · [AR](NextData/README.ar.md)
+- [NextDeveloper](NextDeveloper/README.de.md) · [EN](NextDeveloper/README.md) · [DE](NextDeveloper/README.de.md) · [TR](NextDeveloper/README.tr.md) · [AR](NextDeveloper/README.ar.md) — geplante eigenständige Softwarefabrik für Mensch und KI.
+- [NextDocs](NextDocs/README.de.md) · [EN](NextDocs/README.md) · [DE](NextDocs/README.de.md) · [TR](NextDocs/README.tr.md) · [AR](NextDocs/README.ar.md)
+- [NextFlow](NextFlow/README.de.md) · [EN](NextFlow/README.md) · [DE](NextFlow/README.de.md) · [TR](NextFlow/README.tr.md) · [AR](NextFlow/README.ar.md)
+- [NextForm](NextForm/README.de.md) · [EN](NextForm/README.md) · [DE](NextForm/README.de.md) · [TR](NextForm/README.tr.md) · [AR](NextForm/README.ar.md)
+- [NextID](NextID/README.de.md) · [EN](NextID/README.md) · [DE](NextID/README.de.md) · [TR](NextID/README.tr.md) · [AR](NextID/README.ar.md)
+- [NextIntegration](NextIntegration/README.de.md) · [EN](NextIntegration/README.md) · [DE](NextIntegration/README.de.md) · [TR](NextIntegration/README.tr.md) · [AR](NextIntegration/README.ar.md)
+- [NextKnowledge](NextKnowledge/README.de.md) · [EN](NextKnowledge/README.md) · [DE](NextKnowledge/README.de.md) · [TR](NextKnowledge/README.tr.md) · [AR](NextKnowledge/README.ar.md)
+- [NextLog](NextLog/README.de.md) · [EN](NextLog/README.md) · [DE](NextLog/README.de.md) · [TR](NextLog/README.tr.md) · [AR](NextLog/README.ar.md)
+- [NextMessage](NextMessage/README.de.md) · [EN](NextMessage/README.md) · [DE](NextMessage/README.de.md) · [TR](NextMessage/README.tr.md) · [AR](NextMessage/README.ar.md)
+- [NextMonitor](NextMonitor/README.de.md) · [EN](NextMonitor/README.md) · [DE](NextMonitor/README.de.md) · [TR](NextMonitor/README.tr.md) · [AR](NextMonitor/README.ar.md)
+- [NextNotify](NextNotify/README.de.md) · [EN](NextNotify/README.md) · [DE](NextNotify/README.de.md) · [TR](NextNotify/README.tr.md) · [AR](NextNotify/README.ar.md)
+- [NextOrg](NextOrg/README.de.md) · [EN](NextOrg/README.md) · [DE](NextOrg/README.de.md) · [TR](NextOrg/README.tr.md) · [AR](NextOrg/README.ar.md)
+- [NextPerson](NextPerson/README.de.md) · [EN](NextPerson/README.md) · [DE](NextPerson/README.de.md) · [TR](NextPerson/README.tr.md) · [AR](NextPerson/README.ar.md)
 - [NextProject](NextProject/README.de.md) · [English](NextProject/README.md) · [Türkçe](NextProject/README.tr.md) — Projekte zur dauerhaften institutionellen Transformation aus ausgewerteten Rückmeldungen.
-- [NextReport](NextReport/README.md) · [Türkçe](NextReport/README.tr.md)
+- [NextReport](NextReport/README.de.md) · [EN](NextReport/README.md) · [DE](NextReport/README.de.md) · [TR](NextReport/README.tr.md) · [AR](NextReport/README.ar.md)
 - [NextResult](NextResult/README.de.md) · [English](NextResult/README.md) · [Türkçe](NextResult/README.tr.md) — Prüfung tatsächlicher menschenzentrierter Ergebnisse und möglicher Schäden
-- [NextRole](NextRole/README.md) · [Türkçe](NextRole/README.tr.md)
-- [NextSearch](NextSearch/README.md) · [Türkçe](NextSearch/README.tr.md)
-- [NextStorage](NextStorage/README.md) · [Türkçe](NextStorage/README.tr.md)
-- [NextTask](NextTask/README.md) · [Türkçe](NextTask/README.tr.md)
-- [NextView](NextView/README.md) · [Türkçe](NextView/README.tr.md)
+- [NextRole](NextRole/README.de.md) · [EN](NextRole/README.md) · [DE](NextRole/README.de.md) · [TR](NextRole/README.tr.md) · [AR](NextRole/README.ar.md)
+- [NextSearch](NextSearch/README.de.md) · [EN](NextSearch/README.md) · [DE](NextSearch/README.de.md) · [TR](NextSearch/README.tr.md) · [AR](NextSearch/README.ar.md)
+- [NextStorage](NextStorage/README.de.md) · [EN](NextStorage/README.md) · [DE](NextStorage/README.de.md) · [TR](NextStorage/README.tr.md) · [AR](NextStorage/README.ar.md)
+- [NextTask](NextTask/README.de.md) · [EN](NextTask/README.md) · [DE](NextTask/README.de.md) · [TR](NextTask/README.tr.md) · [AR](NextTask/README.ar.md)
+- [NextView](NextView/README.de.md) · [EN](NextView/README.md) · [DE](NextView/README.de.md) · [TR](NextView/README.tr.md) · [AR](NextView/README.ar.md)
 - [NextVoice](NextVoice/README.de.md) · [English](NextVoice/README.md) · [Türkçe](NextVoice/README.tr.md) — individuelle Rückmeldungen und menschenzentrierte Wirkungsmessung.
 - [NextVote](NextVote/README.de.md) · [English](NextVote/README.md) · [Türkçe](NextVote/README.tr.md) — Gruppenbefragungen und zulässige Abstimmungen.
 
@@ -56,7 +56,11 @@ Jede Rückmeldung wird auf drei Wirkungen geprüft: **(1) begründete Antwort un
 
 ## Dokumentationssprachen
 
-Englisch ist die maßgebliche Dokumentationssprache. Türkisch und Deutsch werden zusätzlich unterstützt. Fehlende Modulübersetzungen werden nicht als bereits verfügbar ausgegeben; weitere Sprachen können später folgen.
+Englisch ist die maßgebliche Standard- und Ausweichsprache. Deutsch, Türkisch und Arabisch sind die weiteren auswählbaren Standardsprachen. Übersetzungen müssen Umfang, Projektstatus, Nachweise, Links und Einschränkungen der englischen Quelle bewahren. Weitere vorhandene Projektsprachen können beibehalten werden. Arabische Benutzeroberflächen müssen Rechts-nach-links-Layout unterstützen. Fehlende Übersetzungen werden nicht als verfügbar ausgegeben.
+
+## Umsetzung und Lokalisierung
+
+NextRoadmap dient der Analyse und Planung; NextDeveloper koordiniert autorisierte Softwarelieferungen. Jedes unabhängige Produkt besitzt weiterhin seinen Quellcode, seine Releases und seinen Betrieb. Siehe [Softwarefabrik-Architektur](docs/software-factory-architecture.md). Sprachauswahl ist eine Dokumentations- und Entwurfsanforderung, kein Nachweis einer bereitgestellten mehrsprachigen Anwendung.
 
 ## Lizenz und Beiträge
 
