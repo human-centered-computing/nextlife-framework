@@ -1,6 +1,6 @@
 # NextVoice — Individuelle Beteiligung und Daten zu menschenzentrierten Wirkungen
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 **Zweck:** NextVoice ist als NextLife-Anwendung konzipiert, in der Menschen nicht nur Probleme, Beschwerden, Ideen, Einwände und Lösungsvorschläge mitteilen, sondern auch **individuelle Erfahrungen und Messdaten zu den tatsächlichen Auswirkungen institutioneller Maßnahmen** bereitstellen.
 

@@ -1,6 +1,6 @@
 # Informatik und menschenzentrierte Transformation: Von partizipativer Governance zur institutionellen Transformation
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 **Status:** Geplanter gemeinsamer wissenschaftlicher Artikel; erste Konzeption und Manuskriptgliederung. **Noch nicht eingereicht, veröffentlicht oder begutachtet.**
 

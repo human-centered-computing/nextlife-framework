@@ -1,6 +1,6 @@
 # NextResult — Human-Centered Results and Impact Verification
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 **Purpose:** NextResult is the proposed NextLife application module for evaluating, verifying, documenting and communicating the **real human outcomes** of institutional decisions, feedback responses, tasks, projects and participatory votes. It asks not merely "Was the action completed?" but **"What changed for the people affected, whose rights were protected, who benefited, and who may have been harmed?"**
 

@@ -1,6 +1,6 @@
 # Menschenzentrierte Wirkungsbewertung
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 **Leitfrage:** Eine erledigte Aufgabe, ein abgehaltenes Votum oder ein abgeschlossenes Projekt beweist keinen Erfolg. **Was hat sich für betroffene Menschen tatsächlich verbessert, wurden ihre Rechte gewahrt und welche Schäden entstanden?**
 

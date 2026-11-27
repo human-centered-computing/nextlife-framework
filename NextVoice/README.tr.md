@@ -1,6 +1,6 @@
 # NextVoice — Bireysel Katılım ve İnsan Merkezli Ölçüm Verileri
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 **Amaç:** NextVoice, bireylerin yalnızca sorun, şikâyet, fikir, itiraz ve çözüm önerilerini değil, **kurumsal müdahalelerin insan yaşamını ne ölçüde değiştirdiğini araştırmaya yarayan verileri** de iletebileceği NextLife uygulaması olarak planlanır.
 

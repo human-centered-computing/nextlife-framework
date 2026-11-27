@@ -1,6 +1,6 @@
 # NextResult — Menschenzentrierte Ergebnisse und Wirkungsnachweis
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 **Zweck:** NextResult ist ein geplantes NextLife-Anwendungsmodul, das die **tatsächlichen Auswirkungen** von Rückmeldungen, Entscheidungen, Aufgaben, Projekten und partizipativen Abstimmungen auf Menschen untersucht, evidenzbasiert dokumentiert und die verantwortliche Überprüfung unterstützt. Entscheidend ist nicht nur „Wurde die Maßnahme erledigt?“, sondern **„Was hat sich für die Betroffenen verbessert, wurden Rechte geschützt und wer könnte Schaden erlitten haben?“**
 

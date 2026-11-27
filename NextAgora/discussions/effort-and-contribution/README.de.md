@@ -1,6 +1,6 @@
 # Arbeit und Beiträge
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 **Status:** Themenbezogene Diskussion in der Anfangsphase; keine technische oder organisatorische Regel ist bereits umgesetzt.
 

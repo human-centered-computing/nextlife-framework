@@ -1,6 +1,6 @@
 # Katılımcı Yönetişim
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 **Tartışma konusu:** Bireylerin yönetim süreçlerine yalnızca görüş bildiren kişiler olarak değil, sorunların belirlenmesine, çözüm geliştirmeye, ortak kararlara ve sonuçların denetimine katılan **etkin paydaşlar** olarak nasıl dâhil olacağını araştırıyoruz.
 

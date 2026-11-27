@@ -1,6 +1,6 @@
 # NextContribution
 
-[English](README.md) | **Türkçe**
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 **Her Emek Görünür, Her Katkı Değerli.**
 

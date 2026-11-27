@@ -1,6 +1,6 @@
 # Informatics and Human-Centered Transformation: From Participatory Governance to Institutional Transformation
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 **Status:** Early scientific manuscript — planning and outline stage, **not submitted or peer-reviewed**.
 

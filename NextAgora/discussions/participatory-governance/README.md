@@ -1,6 +1,6 @@
 # Participatory Governance
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 **Discussion topic:** How can individuals take part in institutional governance, influence decisions and verify that their participation leads to real improvements?
 

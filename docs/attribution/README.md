@@ -1,5 +1,7 @@
 # Attribution and Provenance
 
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+
 This directory documents the origin of NextLife and the people whose work shapes it.
 
 ## Records

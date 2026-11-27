@@ -1,6 +1,6 @@
 # NextResult — İnsan Merkezli Sonuç ve Etki Doğrulama
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 **Amaç:** NextResult, NextLife'ta geri bildirimlerin, kararların, görevlerin, projelerin ve katılımcı oylamaların **insanlar üzerinde oluşturduğu gerçek sonuçları değerlendiren, kanıtlarla doğrulayan ve izleyen** uygulama modülü olarak tasarlanacaktır. Temel sorumuz yalnızca “İş yapıldı mı?” değildir: **“İnsanın hayatında ne iyileşti, hakları korundu mu, kim yarar gördü ve kim zarar gördü?”**
 

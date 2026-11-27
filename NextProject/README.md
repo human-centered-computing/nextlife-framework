@@ -1,6 +1,6 @@
 # NextProject — Institutional Transformation and Project Delivery
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 **Purpose:** NextProject is the proposed NextLife application for turning validated, structural needs and stakeholder feedback into accountable institutional transformation projects. It owns the **project lifecycle**, not the intake or routine task queues.
 

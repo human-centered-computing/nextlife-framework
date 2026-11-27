@@ -1,6 +1,6 @@
 # Emek ve Katkı
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 **Durum:** Başlangıç aşamasındaki konu tartışmasıdır; herhangi bir teknolojik sistem veya onay politikası henüz uygulanmamıştır.
 

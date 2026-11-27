@@ -1,6 +1,6 @@
 # Article — Akademik ve bilimsel makaleler
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 Bu klasör, NextAgora'da konu bazlı yürütülen tartışma ve araştırmaların **bilimsel makaleye dönüştürüldüğü ana çalışma alanıdır**. İlk sorular ve tartışmalar ilgili konu klasörlerinde korunur; makale taslakları burada geliştirilir ve kaynak konulara bağlantı verilir.
 

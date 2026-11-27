@@ -1,6 +1,6 @@
 # Partizipative Governance
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 **Diskussionsthema:** Wie können Menschen bei der Feststellung gesellschaftlicher und institutioneller Probleme, bei der Entwicklung von Lösungen, an gemeinsamen Entscheidungen und bei der Bewertung ihrer Auswirkungen **wirksam an der Verwaltung und Governance mitwirken**?
 

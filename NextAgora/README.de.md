@@ -1,6 +1,6 @@
 # NextAgora
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 **Von Ideen zu Geschichten, von Geschichten zu Erkenntnissen – und von Erkenntnissen zu Forschung und Umsetzung.**
 

@@ -1,6 +1,6 @@
 # Article — Wissenschaftliche Artikel
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 Dies ist der **zentrale Arbeitsbereich für wissenschaftliche Artikel in NextAgora**. Forschungsfragen, Argumente und Diskussionen bleiben in ihren Themenordnern; Manuskripte werden hier entwickelt und mit ihren Quellen verknüpft.
 

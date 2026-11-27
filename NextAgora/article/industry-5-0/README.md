@@ -1,6 +1,6 @@
 # Industry 5.0 — Research and Article Workspace
 
-[English](README.md) · [Türkçe](README.tr.md) · [Annotated bibliography](references.md) · [Türkçe kaynakça](references.tr.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 **Status:** Initial literature and research workspace (created 27 October 2026). No manuscript, empirical study, submitted article, or validated impact claims yet.
 

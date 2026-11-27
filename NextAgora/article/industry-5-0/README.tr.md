@@ -1,5 +1,7 @@
 # Sanayi 5.0 (Industry 5.0) — Araştırma ve Makale Çalışma Alanı
 
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+
 [Türkçe](README.tr.md) · [English](README.md) · [Türkçe kaynakça](references.tr.md) · [English references](references.md)
 
 **Durum:** 27 Ekim 2026'da başlatılan literatür ve makale hazırlık klasörü. Henüz yazılmış/tamamlanmış makale, saha çalışması, hakem değerlendirmesi veya kanıtlanmış etki bulunmuyor.

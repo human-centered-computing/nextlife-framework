@@ -1,6 +1,6 @@
 # NextProject — Institutionelle Transformation und Projektsteuerung
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 **Zweck:** NextProject ist ein geplantes NextLife-Modul, das begründete strukturelle Bedürfnisse und Rückmeldungen in verantwortungsvoll gesteuerte **institutionelle Transformationsprojekte** überführt und deren Wirkung bewertet. Es verwaltet den **Projektlebenszyklus**, nicht die Sammlung von Rückmeldungen oder gewöhnliche Aufgabenlisten.
 

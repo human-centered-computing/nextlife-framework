@@ -1,6 +1,6 @@
 # Projelendirme
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 Tartışılarak olgunlaştırılan fikirler gereksinimlere, prototiplere, bilişim veya kurumsal proje önerilerine, kilometre taşlarına ve değerlendirme planlarına dönüştürülür. Görevler gerektiğinde NextTask ile takip edilir.
 

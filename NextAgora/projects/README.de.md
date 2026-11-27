@@ -1,6 +1,6 @@
 # Projektentwicklung
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 Geprüfte Ideen werden in Anforderungen, Prototypen, IT- oder Organisationsprojekte, Schutzmaßnahmen, Meilensteine und Evaluationspläne überführt. Aufgaben können später über NextTask koordiniert werden.
 

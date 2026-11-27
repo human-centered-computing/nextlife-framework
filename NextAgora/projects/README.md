@@ -1,6 +1,6 @@
 # Project development
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 Turn reviewed ideas into requirements, prototypes, software or institutional project proposals, safeguards, milestones, and evaluation plans. Coordinate implementation through NextTask where appropriate.
 

@@ -1,6 +1,6 @@
 # Bilişim ve İnsan Merkezli Dönüşüm: Katılımcı Yönetişimden Kurumsal Dönüşüme
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 **Durum:** Ortak bilimsel makale çalışmasının başlangıcı; araştırma ve taslak planlama aşamasında. **Henüz gönderilmiş, yayımlanmış veya hakem değerlendirmesinden geçmiş bir makale değildir.**
 

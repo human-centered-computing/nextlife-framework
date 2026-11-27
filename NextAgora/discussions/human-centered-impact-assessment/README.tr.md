@@ -1,6 +1,6 @@
 # İnsan Merkezli Etki Değerlendirmesi
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 **Temel soru:** Bir görevin tamamlanması, oylama yapılması veya projenin teslim edilmesi yetmez: **İnsanın yaşamında gerçekten ne iyileşti? Hakları korundu mu? Kimler zarar gördü veya dışarıda kaldı?**
 

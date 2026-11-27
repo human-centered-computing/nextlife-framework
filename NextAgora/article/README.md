@@ -1,6 +1,6 @@
 # Article — Scientific and academic manuscripts
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 This is **NextAgora's primary workspace for developing research articles** from the questions, contributions and evidence gathered in its topic folders. Research discussions remain in their topic folders; manuscripts are developed here and link back to those discussions.
 

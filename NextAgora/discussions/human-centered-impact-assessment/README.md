@@ -1,6 +1,6 @@
 # Human-Centered Impact Assessment
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 **Core question:** Beyond completing a task, launching a project or holding a vote, **did people actually benefit, were their rights protected, and what unintended harms occurred?**
 

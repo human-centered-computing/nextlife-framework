@@ -1,6 +1,6 @@
 # NextProject — Kurumsal Dönüşüm ve Proje Yönetimi
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 **Amaç:** NextProject, paydaş geri bildirimlerinden ve doğrulanan yapısal ihtiyaçlardan **kalıcı kurumsal dönüşüm projeleri** oluşturmak, yürütmek ve etkilerini ölçmek üzere planlanan NextLife uygulama modülüdür. Geri bildirim toplama veya günlük görev listesi değil, **proje yaşam döngüsü** burada yönetilir.
 
