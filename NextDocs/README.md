@@ -1,10 +1,16 @@
 # NextDocs
 
-[English](README.md) | [Türkçe](README.tr.md)
+[English](README.md) · [Türkçe](README.tr.md)
+
+> **Localization standard:** English is the canonical and fallback language; German, Turkish and Arabic are required selectable translations. Links to translations are added when those files exist. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 ## Purpose
 
 NextDocs is the NextLife application workspace for document creation, collaboration, versioning, and document workflows.
+
+## Design and acceptance criteria (proposed)
+
+Support document collaboration, revision history and access boundaries. Keep approval decisions and publication authorization explicit.
 
 ## Architecture
 

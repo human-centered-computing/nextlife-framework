@@ -1,10 +1,16 @@
 # NextPerson
 
-[English](README.md) | [Türkçe](README.tr.md)
+[English](README.md) · [Türkçe](README.tr.md)
+
+> **Localization standard:** English is the canonical and fallback language; German, Turkish and Arabic are required selectable translations. Links to translations are added when those files exist. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 ## Purpose
 
 NextPerson is the NextLife application workspace for person profiles, profile relationships, and privacy-aware person records.
+
+## Design and acceptance criteria (proposed)
+
+Define data minimization, consent or lawful basis, profile visibility, correction and separation from authentication credentials.
 
 ## Architecture
 

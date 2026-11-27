@@ -1,6 +1,6 @@
 # NextLife
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md)
 
 ## Vision
 
@@ -18,7 +18,11 @@ NextLife is a human-centered digital platform initiative. Development is organiz
 - [NextCode](NextCode/README.md) — provider-neutral code management; GitHub first, local continuity and integration later. [TR](NextCode/README.tr.md)
 - [NextContribution](NextContribution/README.md) — recognition, evidence, and verification of contributions across projects. [Türkçe](NextContribution/README.tr.md)
 
-**Documentation languages:** English is the canonical language; Turkish (`README.tr.md`) and German (`README.de.md`) are supported translations. Additional languages may be added later.
+**Documentation languages:** English (`README.md`) is the canonical, default and fallback language. German (`README.de.md`), Turkish (`README.tr.md`) and Arabic (`README.ar.md`) are the standard selectable translations. Translations must preserve the scope, project status, evidence, links and limitations of the English source. Existing additional project languages may be retained. Arabic interfaces must support right-to-left layout. See the [HCC language policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+
+## Implementation and localization boundaries
+
+NextRoadmap is the analysis and planning workspace, while NextDeveloper coordinates authorized software delivery. Each independent product retains ownership of its source, releases and operations. See the [software factory architecture](docs/software-factory-architecture.md). Language selection is a documentation and design requirement, not evidence of a deployed multilingual application.
 
 ## Shared Core
 

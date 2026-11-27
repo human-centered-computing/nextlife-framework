@@ -1,10 +1,16 @@
 # NextStorage
 
-[English](README.md) | [Türkçe](README.tr.md)
+[English](README.md) · [Türkçe](README.tr.md)
+
+> **Localization standard:** English is the canonical and fallback language; German, Turkish and Arabic are required selectable translations. Links to translations are added when those files exist. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 ## Purpose
 
 NextStorage is the NextLife application workspace for file and object storage, storage permissions, and secure content delivery.
+
+## Design and acceptance criteria (proposed)
+
+Specify object ownership, access rules, encryption, lifecycle, backup and verified recovery. Never place secrets or unrestricted sensitive files in public storage.
 
 ## Architecture
 

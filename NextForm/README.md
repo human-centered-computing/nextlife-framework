@@ -1,10 +1,16 @@
 # NextForm
 
-[English](README.md) | [Türkçe](README.tr.md)
+[English](README.md) · [Türkçe](README.tr.md)
+
+> **Localization standard:** English is the canonical and fallback language; German, Turkish and Arabic are required selectable translations. Links to translations are added when those files exist. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 ## Purpose
 
 NextForm is the NextLife application workspace for forms, data collection, validation, and structured submissions.
+
+## Design and acceptance criteria (proposed)
+
+Specify accessible field labels, validation, consent and data minimization, multilingual form definitions and submission permissions.
 
 ## Architecture
 

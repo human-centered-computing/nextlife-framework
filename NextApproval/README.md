@@ -1,10 +1,16 @@
 # NextApproval
 
-[English](README.md) | [Türkçe](README.tr.md)
+[English](README.md) · [Türkçe](README.tr.md)
+
+> **Localization standard:** English is the canonical and fallback language; German, Turkish and Arabic are required selectable translations. Links to translations are added when those files exist. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 ## Purpose
 
 NextApproval is the NextLife application workspace for approval requests, decision steps, authorization, and approval history.
+
+## Design and acceptance criteria (proposed)
+
+Keep approval authority, decision rationale, scope and timestamps traceable. Approval does not replace independent verification or human accountability.
 
 ## Architecture
 

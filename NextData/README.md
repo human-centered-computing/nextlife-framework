@@ -1,10 +1,16 @@
 # NextData
 
-[English](README.md) | [Türkçe](README.tr.md)
+[English](README.md) · [Türkçe](README.tr.md)
+
+> **Localization standard:** English is the canonical and fallback language; German, Turkish and Arabic are required selectable translations. Links to translations are added when those files exist. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 ## Purpose
 
 NextData is the NextLife application workspace for data access, structured data integration, metadata, and governance.
+
+## Design and acceptance criteria (proposed)
+
+Define data ownership, schemas, quality checks, provenance, and permission-aware exchange. Minimize sensitive data and document retention.
 
 ## Architecture
 

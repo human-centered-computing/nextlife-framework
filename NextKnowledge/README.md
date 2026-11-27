@@ -1,10 +1,16 @@
 # NextKnowledge
 
-[English](README.md) | [Türkçe](README.tr.md)
+[English](README.md) · [Türkçe](README.tr.md)
+
+> **Localization standard:** English is the canonical and fallback language; German, Turkish and Arabic are required selectable translations. Links to translations are added when those files exist. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 ## Purpose
 
 NextKnowledge is the NextLife application workspace for knowledge bases, institutional information discovery, and reusable guidance.
+
+## Design and acceptance criteria (proposed)
+
+Specify source provenance, ownership, access boundaries and revision history. Distinguish reviewed institutional knowledge from unverified claims.
 
 ## Architecture
 

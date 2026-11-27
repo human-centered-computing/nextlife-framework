@@ -1,10 +1,16 @@
 # NextIntegration
 
-[English](README.md) | [Türkçe](README.tr.md)
+[English](README.md) · [Türkçe](README.tr.md)
+
+> **Localization standard:** English is the canonical and fallback language; German, Turkish and Arabic are required selectable translations. Links to translations are added when those files exist. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 ## Purpose
 
 NextIntegration is the NextLife application workspace for connectors, external system integrations, and interoperable data exchange.
+
+## Design and acceptance criteria (proposed)
+
+Define versioned interface contracts, mapping, error handling, retries and secure service access. Avoid duplicating authoritative records.
 
 ## Architecture
 

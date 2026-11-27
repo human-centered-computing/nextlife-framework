@@ -1,6 +1,8 @@
 # Article — Scientific and academic manuscripts
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md)
+
+> **Localization standard:** English is the canonical and fallback language; German, Turkish and Arabic are required selectable translations. Links to translations are added when those files exist. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 This is **NextAgora's primary workspace for developing research articles** from the questions, contributions and evidence gathered in its topic folders. Research discussions remain in their topic folders; manuscripts are developed here and link back to those discussions.
 

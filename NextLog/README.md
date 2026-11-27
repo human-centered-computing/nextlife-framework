@@ -1,10 +1,16 @@
 # NextLog
 
-[English](README.md) | [Türkçe](README.tr.md)
+[English](README.md) · [Türkçe](README.tr.md)
+
+> **Localization standard:** English is the canonical and fallback language; German, Turkish and Arabic are required selectable translations. Links to translations are added when those files exist. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 ## Purpose
 
 NextLog is the NextLife application workspace for application logs, operational telemetry, error investigation, and security event collection.
+
+## Design and acceptance criteria (proposed)
+
+Define structured events, sensitive-data redaction, retention and least-privilege access. Distinguish operational logs from independent audit evidence.
 
 ## Architecture
 
