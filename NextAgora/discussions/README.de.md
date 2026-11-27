@@ -1,6 +1,6 @@
 # Diskussionen und gemeinsame Beratung
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 Argumente, Gegenargumente, Quellen, Sichtweisen der Beteiligten, offene Fragen und Beschlüsse werden nachvollziehbar festgehalten. Abweichende Positionen bleiben erhalten.
 

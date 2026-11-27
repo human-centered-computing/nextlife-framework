@@ -1,5 +1,7 @@
 # Ortak Kurumsal Çerçeve
 
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+
 Bu klasör, **Bilişim ve İnsan Merkezli Dönüşüm** yaklaşımının Koordinatörlük, Başkanlık ve Bakanlık gibi farklı kurumsal ölçeklerde değişmeden korunması gereken ortak ilkelerini geliştirir.
 
 ## Temel amaç

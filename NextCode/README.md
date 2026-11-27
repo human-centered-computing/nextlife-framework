@@ -1,6 +1,6 @@
 # NextCode
 
-[English](README.md) | [Türkçe](README.tr.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 NextCode is the proposed provider-independent source-code and version-management component of NextLife. GitHub is the first operational backend; local infrastructure is a continuity and future integration option, not an optional publication-only destination.
 

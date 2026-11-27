@@ -1,6 +1,6 @@
 # Common Institutional Framework
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 This folder develops the shared institutional principles of **Information Technology and Human-Centered Transformation** that should remain stable across coordination-office, presidency and ministry models.
 

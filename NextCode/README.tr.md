@@ -1,6 +1,6 @@
 # NextCode
 
-[English](README.md) | [Türkçe](README.tr.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 NextCode, NextLife'ın sağlayıcıdan bağımsız kaynak kod ve sürüm yönetimi bileşeni olarak planlanmaktadır. GitHub ilk çalışma altyapısıdır; yerel altyapı yalnızca yayın hedefi değil, iş sürekliliği ve gelecekteki entegrasyon seçeneğidir.
 

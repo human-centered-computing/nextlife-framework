@@ -1,6 +1,6 @@
 # Discussions and deliberation
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 Record arguments, counterarguments, evidence, stakeholder positions, unresolved questions, and decisions. Link each discussion to a proposal; maintain dissent rather than rewriting history.
 

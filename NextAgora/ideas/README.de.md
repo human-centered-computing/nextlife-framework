@@ -1,6 +1,6 @@
 # Ideenvorschläge
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 Hier werden Problem, betroffene Personen, Annahmen, Alternativen, Belege, Fragen sowie verknüpfte Diskussionen oder Geschichten dokumentiert. Eine stabile Ideenkennung erhält den Verlauf.
 

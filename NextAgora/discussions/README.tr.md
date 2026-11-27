@@ -1,6 +1,6 @@
 # Tartışmalar ve ortak değerlendirme
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 Fikirlere ilişkin argümanlar, karşı görüşler, kaynaklar, paydaş değerlendirmeleri, açık sorular ve kararlar kaydedilir. Farklı görüşler korunur.
 

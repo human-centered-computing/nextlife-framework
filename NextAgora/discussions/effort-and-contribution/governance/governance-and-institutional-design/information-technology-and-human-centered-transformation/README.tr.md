@@ -1,5 +1,7 @@
 # Bilişim ve İnsan Merkezli Dönüşüm
 
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+
 Bu alan, bilişim ile insan merkezli dönüşümü aynı kurumsal çerçevede ele alan yapıların farklı ölçeklerde tasarlanması için kullanılır.
 
 - [Koordinatörlük](coordination-office/)
