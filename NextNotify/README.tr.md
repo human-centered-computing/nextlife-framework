@@ -1,10 +1,16 @@
 # NextNotify
 
-[English](README.md) | [Türkçe](README.tr.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Yerelleştirme standardı:** İngilizce ana ve varsayılan yedek dildir; Almanca, Türkçe ve Arapça seçilebilir çevirilerdir. Bkz. [HCC politikası](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 ## Amaç
 
-NextNotify, NextLife platformunda olay tetiklemeli uyarılar, bildirimler ve teslim tercihleri. alanı için planlanan uygulama çalışma alanıdır.
+NextNotify, NextLife platformunda olay tetiklemeli uyarılar, bildirimler ve teslim tercihleri alanı için planlanan uygulama çalışma alanıdır.
+
+## Tasarım ve kabul ölçütleri (önerilen)
+
+Olay kaynaklarını, iletişim kanallarını, rızayı, teslim tercihlerini, yeniden denemeleri ve erişilebilirliği belirleyin. Gereksiz veya yanıltıcı bildirimlerden kaçının.
 
 ## Mimari
 

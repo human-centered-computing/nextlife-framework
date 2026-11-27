@@ -1,10 +1,16 @@
 # NextData
 
-[English](README.md) | [Türkçe](README.tr.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Yerelleştirme standardı:** İngilizce ana ve varsayılan yedek dildir; Almanca, Türkçe ve Arapça seçilebilir çevirilerdir. Bkz. [HCC politikası](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 ## Amaç
 
-NextData, NextLife platformunda veriye erişim, yapılandırılmış veri entegrasyonu, üst veri ve veri yönetişimi. alanı için planlanan uygulama çalışma alanıdır.
+NextData, NextLife platformunda veriye erişim, yapılandırılmış veri entegrasyonu, üst veri ve veri yönetişimi alanı için planlanan uygulama çalışma alanıdır.
+
+## Tasarım ve kabul ölçütleri (önerilen)
+
+Veri sahipliğini, şemaları, kalite kontrollerini, kaynak bilgisini ve yetkilere duyarlı veri alışverişini tanımlayın. Hassas verileri en aza indirin ve saklama koşullarını belgeleyin.
 
 ## Mimari
 

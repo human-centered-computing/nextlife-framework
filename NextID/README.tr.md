@@ -1,10 +1,16 @@
 # NextID
 
-[English](README.md) | [Türkçe](README.tr.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Yerelleştirme standardı:** İngilizce ana ve varsayılan yedek dildir; Almanca, Türkçe ve Arapça seçilebilir çevirilerdir. Bkz. [HCC politikası](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 ## Amaç
 
-NextID, NextLife platformunda merkezî kimlik, kimlik doğrulama, tek oturum açma ve hesap yaşam döngüsü. alanı için planlanan uygulama çalışma alanıdır.
+NextID, NextLife platformunda merkezî kimlik, kimlik doğrulama, tek oturum açma ve hesap yaşam döngüsü alanı için planlanan uygulama çalışma alanıdır.
+
+## Tasarım ve kabul ölçütleri (önerilen)
+
+Kimlik doğrulama, kimlik yaşam döngüsü ve federasyonu rol yetkilendirmesinden ayrı tanımlayın. Seçim veya geçişten önce mevcut kimlik sağlayıcılarını değerlendirin.
 
 ## Mimari
 

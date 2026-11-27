@@ -1,10 +1,16 @@
 # NextFlow
 
-[English](README.md) | [Türkçe](README.tr.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Yerelleştirme standardı:** İngilizce ana ve varsayılan yedek dildir; Almanca, Türkçe ve Arapça seçilebilir çevirilerdir. Bkz. [HCC politikası](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 ## Amaç
 
-NextFlow, NextLife platformunda yapılandırılabilir iş süreçleri, orkestrasyon ve iş akışı yürütme. alanı için planlanan uygulama çalışma alanıdır.
+NextFlow, NextLife platformunda yapılandırılabilir iş süreçleri, orkestrasyon ve iş akışı yürütme alanı için planlanan uygulama çalışma alanıdır.
+
+## Tasarım ve kabul ölçütleri (önerilen)
+
+İş akışı tetikleyicilerini, durum geçişlerini, hata kurtarmayı, insan karar noktalarını ve denetim olaylarını tanımlayın. İş akışı tanımlarını görev ve onay yetkilerinden ayrı tutun.
 
 ## Mimari
 
