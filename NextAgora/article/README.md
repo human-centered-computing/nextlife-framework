@@ -1,6 +1,6 @@
 # Article — Scientific and academic manuscripts
 
-[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
 > **Localization standard:** English is the canonical, default and fallback language; German, Turkish and Arabic are required selectable translations. Existing additional languages may be retained. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
@@ -11,7 +11,7 @@ This is **NextAgora's primary workspace for developing research articles** from 
 1. **Define the research question.** Link the originating NextAgora topic, relevant discussion documents, and any related Human-Centered Universe scenarios.
 2. **Build the evidence base.** Review scholarly literature, methods, alternative explanations, human-rights and ethical implications. A fictional scenario is not empirical evidence.
 3. **Create one folder per article**, named in lowercase English with hyphens: `article/<article-slug>/`.
-4. **Document the article.** Each new article folder starts with a `README.md` explaining its purpose, research question, scope, development status, supporting materials, contributors and draft authorship roles. Add `README.tr.md` / `README.de.md` translations when helpful.
+4. **Document the article.** Each new article folder starts with a `README.md` explaining its purpose, research question, scope, development status, supporting materials, contributors and draft authorship roles. Add `README.de.md`, `README.tr.md` and `README.ar.md` translations.
 5. **Develop the manuscript** in `manuscript.md` or `manuscript.tex`. Cite sources; differentiate open hypotheses, AI assistance and validated findings.
 6. **Review and submit.** Record revisions, research-ethics checks, author approvals, publication status and DOI when available. Publication is not automatic.
 7. **Link the findings back** to the source topic's README, while preserving discussion history and dissent.

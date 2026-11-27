@@ -1,5 +1,9 @@
 # Sanayi 5.0 (Industry 5.0) — Araştırma ve Makale Çalışma Alanı
 
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Yerelleştirme standardı:** İngilizce esas, varsayılan ve yedek dildir; Almanca, Türkçe ve Arapça zorunlu seçilebilir çevirilerdir. Mevcut ek diller korunabilir. Bkz. [HCC politikası](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+
 [Türkçe](README.tr.md) · [English](README.md) · [Türkçe kaynakça](references.tr.md) · [English references](references.md)
 
 **Durum:** 27 Ekim 2026'da başlatılan literatür ve makale hazırlık klasörü. Henüz yazılmış/tamamlanmış makale, saha çalışması, hakem değerlendirmesi veya kanıtlanmış etki bulunmuyor.

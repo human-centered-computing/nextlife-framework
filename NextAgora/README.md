@@ -1,6 +1,6 @@
 # NextAgora
 
-[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
 > **Localization standard:** English is the canonical, default and fallback language; German, Turkish and Arabic are required selectable translations. Existing additional languages may be retained. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
@@ -45,7 +45,7 @@ A story can reveal overlooked assumptions, conflicts, unintended consequences, o
 
 ## Folder and project documentation standard
 
-Every new directory under **NextAgora** must contain its own `README.md` explaining **what the directory is for**, what belongs there, how it is used, and who maintains it. Link each new directory from the README of its parent folder so it can be discovered without searching GitHub. English is canonical; add `README.tr.md` and `README.de.md` translations when available. Do not leave undocumented or empty directories.
+Every new directory under **NextAgora** must contain its own `README.md` explaining **what the directory is for**, what belongs there, how it is used, and who maintains it. Link each new directory from the README of its parent folder so it can be discovered without searching GitHub. English is canonical; add `README.de.md`, `README.tr.md` and `README.ar.md` translations. Do not leave undocumented or empty directories.
 
 Create **one dedicated directory per project** under [projects](projects/README.md), using a short, unique, lowercase `kebab-case` name (e.g. `projects/citizen-feedback/`). Each project directory starts with a `README.md` based on the [project template](projects/PROJECT_TEMPLATE.md), including its aim, scope, participants, status, related idea/discussion/research/scenario links, and contribution history. Register the project in the [projects index](projects/README.md). Keep idea, discussion, scenario, and paper records in their existing workspaces and cross-link rather than duplicating histories.
 
