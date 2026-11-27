@@ -1,6 +1,8 @@
 # İnsan Merkezli Etki Değerlendirmesi
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Yerelleştirme standardı:** İngilizce esas, varsayılan ve yedek dildir; Almanca, Türkçe ve Arapça zorunlu seçilebilir çevirilerdir. Mevcut ek diller korunabilir. Bkz. [HCC politikası](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 **Temel soru:** Bir görevin tamamlanması, oylama yapılması veya projenin teslim edilmesi yetmez: **İnsanın yaşamında gerçekten ne iyileşti? Hakları korundu mu? Kimler zarar gördü veya dışarıda kaldı?**
 
@@ -70,7 +72,7 @@ Bu tartışmada geliştirilen araştırma soruları, ölçütler ve değerlendir
 
 ## Belgelendirme, haklar ve mevcut durum
 
-Varsayımlar, ilgili kişiler, kanıt kaynakları, karşı görüşler, karar sorumlusu ve kontrol tarihleri korunur. Kişisel veriler, hassas bilgiler veya gizli oy kayıtları izinsiz yayımlanmaz. Yeni alt klasörün kendi açıklayıcı README'si ve burada bağlantısı olmalıdır. İngilizce temel, Türkçe ve Almanca ek belge dilleridir.
+Varsayımlar, ilgili kişiler, kanıt kaynakları, karşı görüşler, karar sorumlusu ve kontrol tarihleri korunur. Kişisel veriler, hassas bilgiler veya gizli oy kayıtları izinsiz yayımlanmaz. Yeni alt klasörün kendi açıklayıcı README'si ve burada bağlantısı olmalıdır. İngilizce temel, Almanca, Türkçe ve Arapça diğer belge dilleridir.
 
 **Durum:** Yalnızca tartışma çerçevesi ve değerlendirme şablonu hazırlandı. Henüz veri toplanmadı, insani etki doğrulanmadı ve yeni bir teknik entegrasyon yapılmadı. Gerçek değerlendiriciler ile kurumsal karar yetkisi daha sonra belirlenecek.
 

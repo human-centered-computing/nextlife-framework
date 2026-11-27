@@ -1,6 +1,8 @@
 # Human-Centered Impact Assessment
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Localization standard:** English is the canonical, default and fallback language; German, Turkish and Arabic are required selectable translations. Existing additional languages may be retained. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 **Core question:** Beyond completing a task, launching a project or holding a vote, **did people actually benefit, were their rights protected, and what unintended harms occurred?**
 
@@ -70,7 +72,7 @@ The research and assessment criteria developed in this discussion are intended t
 
 ## Documentation, governance and status
 
-Record assumptions, affected groups, evidence sources, dissent, real contributors, review dates and the decision owner. Do not publish identifiable feedback, sensitive data or confidential ballots. Future subfolders require their own README and an index link here. English is canonical; Turkish and German documentation accompanies it.
+Record assumptions, affected groups, evidence sources, dissent, real contributors, review dates and the decision owner. Do not publish identifiable feedback, sensitive data or confidential ballots. Future subfolders require their own README and an index link here. English is canonical; German, Turkish and Arabic documentation accompanies it.
 
 **Status:** Discussion framework and evaluation template only. No evaluation data have been collected, no impact has been verified and no new software integration was deployed through this folder. Reviewers and institutional authority remain to be determined.
 

@@ -1,6 +1,8 @@
 # Menschenzentrierte Wirkungsbewertung
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Lokalisierungsstandard:** Englisch ist die maßgebliche Standard- und Ausweichsprache; Deutsch, Türkisch und Arabisch sind obligatorische auswählbare Übersetzungen. Bestehende zusätzliche Sprachen können beibehalten werden. Siehe [HCC-Richtlinie](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 **Leitfrage:** Eine erledigte Aufgabe, ein abgehaltenes Votum oder ein abgeschlossenes Projekt beweist keinen Erfolg. **Was hat sich für betroffene Menschen tatsächlich verbessert, wurden ihre Rechte gewahrt und welche Schäden entstanden?**
 
@@ -70,7 +72,7 @@ Die Forschungsfragen, Bewertungskriterien und Fallvorlagen dieser Diskussion bil
 
 ## Dokumentation und Status
 
-Annahmen, Quellen, Betroffene, Gegenpositionen, Entscheidungsträger und Prüftermine bleiben dokumentiert. Keine unbefugte Veröffentlichung von personenbezogenen Daten oder vertraulichen Wahlunterlagen. Neue Unterordner benötigen eine eigene erklärende README und eine Verlinkung hier. Englisch ist die maßgebliche Dokumentationssprache; Türkisch und Deutsch sind vorhanden.
+Annahmen, Quellen, Betroffene, Gegenpositionen, Entscheidungsträger und Prüftermine bleiben dokumentiert. Keine unbefugte Veröffentlichung von personenbezogenen Daten oder vertraulichen Wahlunterlagen. Neue Unterordner benötigen eine eigene erklärende README und eine Verlinkung hier. Englisch ist die maßgebliche Dokumentationssprache; Deutsch, Türkisch und Arabisch begleiten die englische Fassung.
 
 **Status:** Nur Diskussionsrahmen und Bewertungsformular. Bisher keine Datenerhebung, keine verifizierte Wirkung und keine neue technische Integration. Verantwortliche Prüfer und Entscheidungskompetenzen sind noch festzulegen.
 

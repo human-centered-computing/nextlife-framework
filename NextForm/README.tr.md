@@ -1,10 +1,16 @@
 # NextForm
 
-[English](README.md) | [Türkçe](README.tr.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Yerelleştirme standardı:** İngilizce esas, varsayılan ve yedek dildir; Almanca, Türkçe ve Arapça zorunlu seçilebilir çevirilerdir. Mevcut ek diller korunabilir. Bkz. [HCC politikası](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 ## Amaç
 
-NextForm, NextLife platformunda formlar, veri toplama, doğrulama ve yapılandırılmış başvurular. alanı için planlanan uygulama çalışma alanıdır.
+NextForm, NextLife platformunda formlar, veri toplama, doğrulama ve yapılandırılmış başvurular için planlanan uygulama çalışma alanıdır.
+
+## Tasarım ve kabul ölçütleri (önerilen)
+
+Erişilebilir alan etiketlerini, doğrulamayı, rızayı, veri minimizasyonunu, çok dilli form tanımlarını ve gönderim yetkilerini belirleyin.
 
 ## Mimari
 

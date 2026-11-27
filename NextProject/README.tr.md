@@ -1,6 +1,8 @@
 # NextProject — Kurumsal Dönüşüm ve Proje Yönetimi
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Yerelleştirme standardı:** İngilizce esas, varsayılan ve yedek dildir; Almanca, Türkçe ve Arapça zorunlu seçilebilir çevirilerdir. Mevcut ek diller korunabilir. Bkz. [HCC politikası](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 **Amaç:** NextProject, paydaş geri bildirimlerinden ve doğrulanan yapısal ihtiyaçlardan **kalıcı kurumsal dönüşüm projeleri** oluşturmak, yürütmek ve etkilerini ölçmek üzere planlanan NextLife uygulama modülüdür. Geri bildirim toplama veya günlük görev listesi değil, **proje yaşam döngüsü** burada yönetilir.
 
@@ -70,7 +72,7 @@ Projenin teslim edilmesi, görevlerin kapanması veya takvime uyulması **insanl
 
 ## Belgelendirme ve mevcut durum
 
-Bu README `NextProject/` klasörünün amacını ve işleyişini açıklar. Gelecekte açılacak her alt klasörde ayrı açıklayıcı README olacak ve üst klasör README'sinden bağlantı verilecektir. Temel belge İngilizcedir; Türkçe ve Almanca sürümler de burada tutulur.
+Bu README `NextProject/` klasörünün amacını ve işleyişini açıklar. Gelecekte açılacak her alt klasörde ayrı açıklayıcı README olacak ve üst klasör README'sinden bağlantı verilecektir. Temel belge İngilizcedir; Almanca, Türkçe ve Arapça sürümler de burada tutulur.
 
 **Durum: Tasarım ve belgelendirme aşaması.** NextProject servis kodu, veritabanı, API, gerçek yetkilendirme, NextVoice entegrasyonu ve otomatik görev/proje oluşturma bu depoda henüz bulunmuyor.
 

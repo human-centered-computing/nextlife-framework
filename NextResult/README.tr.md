@@ -1,6 +1,8 @@
 # NextResult — İnsan Merkezli Sonuç ve Etki Doğrulama
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Yerelleştirme standardı:** İngilizce esas, varsayılan ve yedek dildir; Almanca, Türkçe ve Arapça zorunlu seçilebilir çevirilerdir. Mevcut ek diller korunabilir. Bkz. [HCC politikası](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 **Amaç:** NextResult, NextLife'ta geri bildirimlerin, kararların, görevlerin, projelerin ve katılımcı oylamaların **insanlar üzerinde oluşturduğu gerçek sonuçları değerlendiren, kanıtlarla doğrulayan ve izleyen** uygulama modülü olarak tasarlanacaktır. Temel sorumuz yalnızca “İş yapıldı mı?” değildir: **“İnsanın hayatında ne iyileşti, hakları korundu mu, kim yarar gördü ve kim zarar gördü?”**
 

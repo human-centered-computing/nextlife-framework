@@ -1,6 +1,8 @@
 # Projektentwicklung
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Lokalisierungsstandard:** Englisch ist die maßgebliche Standard- und Ausweichsprache; Deutsch, Türkisch und Arabisch sind obligatorische auswählbare Übersetzungen. Bestehende zusätzliche Sprachen können beibehalten werden. Siehe [HCC-Richtlinie](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 Geprüfte Ideen werden in Anforderungen, Prototypen, IT- oder Organisationsprojekte, Schutzmaßnahmen, Meilensteine und Evaluationspläne überführt. Aufgaben können später über NextTask koordiniert werden.
 
@@ -9,7 +11,7 @@ Geprüfte Ideen werden in Anforderungen, Prototypen, IT- oder Organisationsproje
 1. Projektziel festlegen und gegebenenfalls auf Einträge in `../ideas/`, `../discussions/` und `../article/` sowie HCU-Geschichten im zugehörigen Diskussionsthema verweisen.
 2. Für jedes Projekt einen **eigenen Ordner** `projects/<projektname>/` mit eindeutigem, stabilem Namen in Kleinbuchstaben und `kebab-case` erstellen, z. B. `projects/citizen-feedback/`.
 3. `README.md` anhand von [PROJECT_TEMPLATE.md](PROJECT_TEMPLATE.md) anlegen. Zweck, Problem, Zielgruppe, Umfang, Verantwortliche, Beiträge, Status, Verknüpfungen und nächste Schritte beschreiben; keine Platzhalter in einem eingetragenen Projekt belassen.
-4. Bei Bedarf mit [PROJECT_TEMPLATE.tr.md](PROJECT_TEMPLATE.tr.md) und [PROJECT_TEMPLATE.de.md](PROJECT_TEMPLATE.de.md) Übersetzungen anlegen; die englische README ist maßgeblich.
+4. Deutsche, türkische und arabische Übersetzungen der maßgeblichen englischen README anlegen. Vorhandene [PROJECT_TEMPLATE.tr.md](PROJECT_TEMPLATE.tr.md) und [PROJECT_TEMPLATE.de.md](PROJECT_TEMPLATE.de.md) verwenden; für Arabisch die englische Vorlage übersetzen.
 5. Das Projekt unten im **Projektverzeichnis** mit Link und Kurzbeschreibung eintragen. Auch jeder später angelegte Unterordner braucht eine eigene README und einen Eintrag in der README des Elternordners.
 6. Beiträge und Entscheidungen nachvollziehbar halten; Aufgaben gegebenenfalls in NextTask koordinieren. Private Inhalte nicht ohne Freigabe veröffentlichen.
 

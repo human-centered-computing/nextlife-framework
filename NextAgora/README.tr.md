@@ -1,6 +1,8 @@
 # NextAgora
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Yerelleştirme standardı:** İngilizce esas, varsayılan ve yedek dildir; Almanca, Türkçe ve Arapça zorunlu seçilebilir çevirilerdir. Mevcut ek diller korunabilir. Bkz. [HCC politikası](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 **Fikirden hikâyeye, hikâyeden çıkarıma; çıkarımdan araştırmaya ve uygulamaya.**
 
@@ -43,7 +45,7 @@ Hikâyelerde gözlenen çelişkiler, beklenmedik sonuçlar veya eksik varsayıml
 
 ## Klasör ve proje belgelendirme standardı
 
-**NextAgora altında açılan her yeni klasörde**, klasörün **ne amaçla oluşturulduğunu**, hangi içeriği barındırdığını, nasıl kullanılacağını ve sorumlusunu açıklayan bir `README.md` bulunur. Her yeni klasör üst klasörün README dosyasından bağlantılanır. İngilizce temel belgedir; mümkün olduğunda `README.tr.md` ve `README.de.md` çevirileri eklenir. Açıklamasız veya boş klasör oluşturulmaz.
+**NextAgora altında açılan her yeni klasörde**, klasörün **ne amaçla oluşturulduğunu**, hangi içeriği barındırdığını, nasıl kullanılacağını ve sorumlusunu açıklayan bir `README.md` bulunur. Her yeni klasör üst klasörün README dosyasından bağlantılanır. İngilizce temel belgedir; `README.de.md`, `README.tr.md` ve `README.ar.md` çevirileri eklenir. Açıklamasız veya boş klasör oluşturulmaz.
 
 **Her proje için** [projects](projects/README.tr.md) altında ayrı bir klasör açılır. Klasör adı kısa, benzersiz, küçük harfli ve `kebab-case` biçiminde olur (örnek: `projects/citizen-feedback/`). Proje klasörü, [proje şablonundan](projects/PROJECT_TEMPLATE.tr.md) yararlanılarak hazırlanmış bir `README.md` ile başlar. Bu dosya projenin amacını, kapsamını, sorumlularını, durumunu, ilgili fikir/tartışma/araştırma/senaryo bağlantılarını ve katkı kayıtlarını açıklar. Yeni proje [proje dizinine](projects/README.tr.md) de eklenir. Fikir ve tartışma geçmişi kendi çalışma alanında korunur; proje içinden bağlantı verilir.
 
