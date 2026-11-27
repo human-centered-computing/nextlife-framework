@@ -1,6 +1,6 @@
 # NextLife
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 ## Vizyon
 

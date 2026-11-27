@@ -1,6 +1,6 @@
 # NextLife
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 ## Vision
 
@@ -18,7 +18,7 @@ NextLife is a human-centered digital platform initiative. Development is organiz
 - [NextCode](NextCode/README.md) — provider-neutral code management; GitHub first, local continuity and integration later. [TR](NextCode/README.tr.md)
 - [NextContribution](NextContribution/README.md) — recognition, evidence, and verification of contributions across projects. [Türkçe](NextContribution/README.tr.md)
 
-**Documentation languages:** English is the canonical language; Turkish (`README.tr.md`) and German (`README.de.md`) are supported translations. Additional languages may be added later.
+**Documentation languages:** English is the canonical language; Turkish (`README.tr.md`), German (`README.de.md`) and Arabic (`README.ar.md`) are supported translations.
 
 ## Shared Core
 

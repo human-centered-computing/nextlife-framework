@@ -1,6 +1,6 @@
 # NextLife
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 ## Vision
 
@@ -54,7 +54,7 @@ Für die folgenden 28 Module sind Verzeichnisse und Beschreibungen vorbereitet. 
 
 Jede Rückmeldung wird auf drei Wirkungen geprüft: **(1) begründete Antwort und Information**, **(2) bei Bedarf eine interne Aufgabe in [NextTask](NextTask/README.md)** und **(3) bei strukturellem Bedarf ein genehmigtes Transformationsprojekt in [NextProject](NextProject/README.de.md)**. Alle drei Prüfungen samt Begründung werden erfasst. Nicht benötigte Aufgaben oder Projekte werden nicht automatisch erzeugt. [NextResult](NextResult/README.de.md) ist als übergreifendes Modul zur evidenzbasierten Prüfung menschlicher Auswirkungen, Rechte und Korrekturmaßnahmen vorgesehen. [NextVoice](NextVoice/README.de.md) besitzt jetzt einen dokumentierten Arbeitsbereich für individuelle Anliegen **und Messdaten vor/nach Maßnahmen**; [NextVote](NextVote/README.de.md) dient der **kollektiven Informationserhebung und berechtigten Abstimmung**. [NextResult](NextResult/EVALUATION_ALGORITHM.de.md) soll diese Informationen mit institutioneller Evidenz durch ein laufend geprüftes, **von Menschen freigegebenes KI-gestütztes Verfahren** auswerten. Weder ein Dienst noch ein validiertes Wirkungsverfahren existiert bereits.
 
-## Dokumentationssprachen
+**Dokumentationssprachen:** Englisch ist maßgeblich; Türkisch, Deutsch und Arabisch werden als Übersetzungen unterstützt.
 
 Englisch ist die maßgebliche Dokumentationssprache. Türkisch und Deutsch werden zusätzlich unterstützt. Fehlende Modulübersetzungen werden nicht als bereits verfügbar ausgegeben; weitere Sprachen können später folgen.
 
