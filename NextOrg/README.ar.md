@@ -4,6 +4,17 @@
 
 > **معيار التوطين:** الإنجليزية هي اللغة المرجعية والافتراضية والاحتياطية؛ والألمانية والتركية والعربية ترجمات إلزامية قابلة للاختيار. يجوز الاحتفاظ باللغات الإضافية الموجودة. راجع [سياسة HCC](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
+## المستودع واعتماديات الوحدات
+
+- **مستودع المنتج المستقل:** لم يُنشأ بعد
+- [دليل مستودعات إطار العمل](../README.ar.md)
+
+**الوحدات والمستودعات المرتبطة (مراجع تصميمية وليست دليلًا على تكامل عامل):**
+
+- [NextID](https://github.com/human-centered-computing/nextid) · [مواصفات إطار العمل](../NextID/README.ar.md)
+- **NextRole** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextRole/README.ar.md)
+- [NextPerson](https://github.com/human-centered-computing/next-person) · [مواصفات إطار العمل](../NextPerson/README.ar.md)
+
 ## الغرض
 
 NextOrg هو مساحة عمل تطبيق ضمن NextLife مخصصة لـالهياكل التنظيمية والوحدات التنظيمية وعلاقات العضوية.

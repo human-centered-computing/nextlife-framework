@@ -1,8 +1,52 @@
 # NextLife
 
-> Lokaler Stand (30. November 2026): NextLife-Oberfläche, NextRole und NextSupport wurden migriert; NextLog nutzt den festgelegten Core als eigenes Paket. Die Module werden unabhängig mit gemeinsamem NextID-Login betrieben. Harran-Konfiguration liegt ausschließlich in NextConfig/harran.edu.tr. Andere Migrationen stehen im Modulkatalog; keine Produktionsumstellung.
-
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+## Framework-Repository-Katalog
+
+Das Framework enthält Modulnamen, Verantwortlichkeiten, Schnittstellen und Integrationsreferenzen. Implementierung, Releases und Betrieb gehören in das jeweils eigenständige Produkt-Repository. Links verweisen auf vorhandene Repositories; andernfalls wird nur die Framework-Spezifikation verlinkt.
+
+### Verifizierte eigenständige Repositories (3)
+
+- [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper) · [Framework-Spezifikation](NextDeveloper/README.de.md)
+- [NextID](https://github.com/human-centered-computing/nextid) · [Framework-Spezifikation](NextID/README.de.md)
+- [NextPerson](https://github.com/human-centered-computing/next-person) · [Framework-Spezifikation](NextPerson/README.de.md)
+
+### Eigenständiges Repository noch nicht erstellt (28)
+
+- [NextAgora](NextAgora/README.de.md) — Noch nicht erstellt
+- [NextCode](NextCode/README.de.md) — Noch nicht erstellt
+- [NextContribution](NextContribution/README.de.md) — Noch nicht erstellt
+- [NextAI](NextAI/README.de.md) — Noch nicht erstellt
+- [NextApproval](NextApproval/README.de.md) — Noch nicht erstellt
+- [NextArchive](NextArchive/README.de.md) — Noch nicht erstellt
+- [NextAudit](NextAudit/README.de.md) — Noch nicht erstellt
+- [NextData](NextData/README.de.md) — Noch nicht erstellt
+- [NextDocs](NextDocs/README.de.md) — Noch nicht erstellt
+- [NextFlow](NextFlow/README.de.md) — Noch nicht erstellt
+- [NextForm](NextForm/README.de.md) — Noch nicht erstellt
+- [NextIntegration](NextIntegration/README.de.md) — Noch nicht erstellt
+- [NextKnowledge](NextKnowledge/README.de.md) — Noch nicht erstellt
+- [NextLog](NextLog/README.de.md) — Noch nicht erstellt
+- [NextMessage](NextMessage/README.de.md) — Noch nicht erstellt
+- [NextMonitor](NextMonitor/README.de.md) — Noch nicht erstellt
+- [NextNotify](NextNotify/README.de.md) — Noch nicht erstellt
+- [NextOrg](NextOrg/README.de.md) — Noch nicht erstellt
+- [NextProject](NextProject/README.de.md) — Noch nicht erstellt
+- [NextReport](NextReport/README.de.md) — Noch nicht erstellt
+- [NextResult](NextResult/README.de.md) — Noch nicht erstellt
+- [NextRole](NextRole/README.de.md) — Noch nicht erstellt
+- [NextSearch](NextSearch/README.de.md) — Noch nicht erstellt
+- [NextStorage](NextStorage/README.de.md) — Noch nicht erstellt
+- [NextTask](NextTask/README.de.md) — Noch nicht erstellt
+- [NextView](NextView/README.de.md) — Noch nicht erstellt
+- [NextVoice](NextVoice/README.de.md) — Noch nicht erstellt
+- [NextVote](NextVote/README.de.md) — Noch nicht erstellt
+
+### Verbundene Grundlagen-Repositories
+
+- [NextConfig](https://github.com/human-centered-computing/nextconfig)
+- [NextRoadmap](https://github.com/human-centered-computing/nextroadmap)
 
 ## Vision
 
@@ -21,7 +65,7 @@ In [**NextAgora**](NextAgora/README.de.md) werden Ideen diskutiert, weiterentwic
 
 ## Anwendungsmodule
 
-Für die folgenden 28 Module sind Verzeichnisse und Beschreibungen vorbereitet. Der Quellcode und projektspezifische Konfigurationen wurden noch nicht migriert.
+Die meisten Anwendungsverzeichnisse bleiben Dokumentationsgerüste. Die bisherige Angular-Oberfläche liegt in [NextLife/frontend](NextLife/README.de.md); NextRole- und [NextSupport](NextSupport/README.de.md)-Dienstcode wurden migriert, und NextLog baut sein migriertes ursprüngliches privates Backend (kein Core eines Dritten). NextID bleibt ein eigenständiges Produkt-Repository. Einzelheiten: [Migrationsherkunft](migration-provenance.json) und die Modul-READMEs. Die Harran-Konfiguration liegt ausschließlich im privaten NextConfig. Die lokalen Prüfungen vom 30. November 2026 wurden als erfolgreich gemeldet; keine Produktionsumstellung wird behauptet.
 
 - [NextAI](NextAI/README.de.md) · [EN](NextAI/README.md) · [DE](NextAI/README.de.md) · [TR](NextAI/README.tr.md) · [AR](NextAI/README.ar.md)
 - [NextApproval](NextApproval/README.de.md) · [EN](NextApproval/README.md) · [DE](NextApproval/README.de.md) · [TR](NextApproval/README.tr.md) · [AR](NextApproval/README.ar.md)
@@ -40,7 +84,7 @@ Für die folgenden 28 Module sind Verzeichnisse und Beschreibungen vorbereitet. 
 - [NextMonitor](NextMonitor/README.de.md) · [EN](NextMonitor/README.md) · [DE](NextMonitor/README.de.md) · [TR](NextMonitor/README.tr.md) · [AR](NextMonitor/README.ar.md)
 - [NextNotify](NextNotify/README.de.md) · [EN](NextNotify/README.md) · [DE](NextNotify/README.de.md) · [TR](NextNotify/README.tr.md) · [AR](NextNotify/README.ar.md)
 - [NextOrg](NextOrg/README.de.md) · [EN](NextOrg/README.md) · [DE](NextOrg/README.de.md) · [TR](NextOrg/README.tr.md) · [AR](NextOrg/README.ar.md)
-- [NextPerson](NextPerson/README.de.md) · [EN](NextPerson/README.md) · [DE](NextPerson/README.de.md) · [TR](NextPerson/README.tr.md) · [AR](NextPerson/README.ar.md)
+- [NextPerson](NextPerson/README.de.md) · [EN](NextPerson/README.md) · [DE](NextPerson/README.de.md) · [TR](NextPerson/README.tr.md) · [AR](NextPerson/README.ar.md) — eigenständige Personeninformationsverwaltung und autorisierte Integration mit NextID und Quelldiensten.
 - [NextProject](NextProject/README.de.md) · [English](NextProject/README.md) · [Türkçe](NextProject/README.tr.md) — Projekte zur dauerhaften institutionellen Transformation aus ausgewerteten Rückmeldungen. · [AR](NextProject/README.ar.md)
 - [NextReport](NextReport/README.de.md) · [EN](NextReport/README.md) · [DE](NextReport/README.de.md) · [TR](NextReport/README.tr.md) · [AR](NextReport/README.ar.md)
 - [NextResult](NextResult/README.de.md) · [English](NextResult/README.md) · [Türkçe](NextResult/README.tr.md) — Prüfung tatsächlicher menschenzentrierter Ergebnisse und möglicher Schäden · [AR](NextResult/README.ar.md)

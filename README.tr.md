@@ -1,8 +1,52 @@
 # NextLife
 
-> Güncel yerel durum (30 Kasım 2026): NextLife arayüzü, NextRole ve NextSupport kodları taşındı; NextLog özel ürün servis koduyla ayrı paketlendi. Modüller bağımsız kuruluyor ve ortak NextID girişini kullanıyor. Harran ayarları yalnızca NextConfig/harran.edu.tr altında. Diğer modüllerin taşıma durumu kurum kataloğunda; canlı sisteme geçiş yapılmadı.
-
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+## Framework depo kataloğu
+
+Framework modül adlarını, sorumluluklarını, arayüzlerini ve entegrasyon bağlantılarını korur. Her ürünün kaynak kodu, sürümleri ve işletimi kendi bağımsız deposunda yer alır. Aşağıdaki bağlantılar mevcut bağımsız depoları gösterir; henüz açılmamış depolar için yalnızca Framework tanımı gösterilir.
+
+### Doğrulanmış bağımsız depolar (3)
+
+- [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper) · [Framework tanımı](NextDeveloper/README.tr.md)
+- [NextID](https://github.com/human-centered-computing/nextid) · [Framework tanımı](NextID/README.tr.md)
+- [NextPerson](https://github.com/human-centered-computing/next-person) · [Framework tanımı](NextPerson/README.tr.md)
+
+### Bağımsız deposu henüz oluşturulmadı (28)
+
+- [NextAgora](NextAgora/README.tr.md) — Henüz oluşturulmadı
+- [NextCode](NextCode/README.tr.md) — Henüz oluşturulmadı
+- [NextContribution](NextContribution/README.tr.md) — Henüz oluşturulmadı
+- [NextAI](NextAI/README.tr.md) — Henüz oluşturulmadı
+- [NextApproval](NextApproval/README.tr.md) — Henüz oluşturulmadı
+- [NextArchive](NextArchive/README.tr.md) — Henüz oluşturulmadı
+- [NextAudit](NextAudit/README.tr.md) — Henüz oluşturulmadı
+- [NextData](NextData/README.tr.md) — Henüz oluşturulmadı
+- [NextDocs](NextDocs/README.tr.md) — Henüz oluşturulmadı
+- [NextFlow](NextFlow/README.tr.md) — Henüz oluşturulmadı
+- [NextForm](NextForm/README.tr.md) — Henüz oluşturulmadı
+- [NextIntegration](NextIntegration/README.tr.md) — Henüz oluşturulmadı
+- [NextKnowledge](NextKnowledge/README.tr.md) — Henüz oluşturulmadı
+- [NextLog](NextLog/README.tr.md) — Henüz oluşturulmadı
+- [NextMessage](NextMessage/README.tr.md) — Henüz oluşturulmadı
+- [NextMonitor](NextMonitor/README.tr.md) — Henüz oluşturulmadı
+- [NextNotify](NextNotify/README.tr.md) — Henüz oluşturulmadı
+- [NextOrg](NextOrg/README.tr.md) — Henüz oluşturulmadı
+- [NextProject](NextProject/README.tr.md) — Henüz oluşturulmadı
+- [NextReport](NextReport/README.tr.md) — Henüz oluşturulmadı
+- [NextResult](NextResult/README.tr.md) — Henüz oluşturulmadı
+- [NextRole](NextRole/README.tr.md) — Henüz oluşturulmadı
+- [NextSearch](NextSearch/README.tr.md) — Henüz oluşturulmadı
+- [NextStorage](NextStorage/README.tr.md) — Henüz oluşturulmadı
+- [NextTask](NextTask/README.tr.md) — Henüz oluşturulmadı
+- [NextView](NextView/README.tr.md) — Henüz oluşturulmadı
+- [NextVoice](NextVoice/README.tr.md) — Henüz oluşturulmadı
+- [NextVote](NextVote/README.tr.md) — Henüz oluşturulmadı
+
+### İlgili temel depolar
+
+- [NextConfig](https://github.com/human-centered-computing/nextconfig)
+- [NextRoadmap](https://github.com/human-centered-computing/nextroadmap)
 
 ## Vizyon
 
@@ -21,7 +65,7 @@ NextLife; insanları, kurumları, araştırmaları ve modüler dijital hizmetler
 
 ## Uygulama modülleri
 
-Aşağıdaki 28 modülün klasörleri ve açıklamaları hazırlanmıştır. Kaynak kodu ve özel yapılandırmalar kişisel NextLife deposundan henüz taşınmadı.
+Uygulama klasörlerinin çoğu başlangıç dokümantasyonu olarak kalmaktadır. Eski Angular arayüzü [NextLife/frontend](NextLife/README.tr.md) içindedir; NextRole ve [NextSupport](NextSupport/README.tr.md) servis kodları taşındı, NextLog ise taşınan özgün özel backend kodunu derler (üçüncü taraf Core değildir). NextID ayrı ürün deposunda kalır. Ayrıntılı durum için [taşıma kaynak bilgisi](migration-provenance.json) ve modül README'lerine bakın. Harran ayarları yalnızca özel NextConfig'te tutulur. 30 Kasım 2026 yerel kontrollerinin başarılı olduğu raporlandı; canlı geçiş yapılmış olduğu iddia edilmez.
 
 - [NextAI](NextAI/README.tr.md) · [EN](NextAI/README.md) · [DE](NextAI/README.de.md) · [TR](NextAI/README.tr.md) · [AR](NextAI/README.ar.md)
 - [NextApproval](NextApproval/README.tr.md) · [EN](NextApproval/README.md) · [DE](NextApproval/README.de.md) · [TR](NextApproval/README.tr.md) · [AR](NextApproval/README.ar.md)
@@ -40,7 +84,7 @@ Aşağıdaki 28 modülün klasörleri ve açıklamaları hazırlanmıştır. Kay
 - [NextMonitor](NextMonitor/README.tr.md) · [EN](NextMonitor/README.md) · [DE](NextMonitor/README.de.md) · [TR](NextMonitor/README.tr.md) · [AR](NextMonitor/README.ar.md)
 - [NextNotify](NextNotify/README.tr.md) · [EN](NextNotify/README.md) · [DE](NextNotify/README.de.md) · [TR](NextNotify/README.tr.md) · [AR](NextNotify/README.ar.md)
 - [NextOrg](NextOrg/README.tr.md) · [EN](NextOrg/README.md) · [DE](NextOrg/README.de.md) · [TR](NextOrg/README.tr.md) · [AR](NextOrg/README.ar.md)
-- [NextPerson](NextPerson/README.tr.md) · [EN](NextPerson/README.md) · [DE](NextPerson/README.de.md) · [TR](NextPerson/README.tr.md) · [AR](NextPerson/README.ar.md)
+- [NextPerson](NextPerson/README.tr.md) · [EN](NextPerson/README.md) · [DE](NextPerson/README.de.md) · [TR](NextPerson/README.tr.md) · [AR](NextPerson/README.ar.md) — bağımsız kişi bilgi yönetimi ve NextID ile kaynak servislerin yetkili entegrasyonu.
 - [NextProject](NextProject/README.md) · [Türkçe](NextProject/README.tr.md) · [Deutsch](NextProject/README.de.md) — geri bildirimlerden kalıcı kurumsal dönüşüm projeleri. · [AR](NextProject/README.ar.md)
 - [NextReport](NextReport/README.tr.md) · [EN](NextReport/README.md) · [DE](NextReport/README.de.md) · [TR](NextReport/README.tr.md) · [AR](NextReport/README.ar.md)
 - [NextResult](NextResult/README.md) · [Türkçe](NextResult/README.tr.md) · [Deutsch](NextResult/README.de.md) — işlemlerin insanlara gerçek faydasını ve olası zararlarını kanıtla değerlendirme · [AR](NextResult/README.ar.md)

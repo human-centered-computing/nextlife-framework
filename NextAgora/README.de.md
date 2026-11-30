@@ -8,6 +8,17 @@
 
 NextAgora ist der gemeinsame Denk-, Diskussions- und Forschungsraum innerhalb von NextLife. Ideen, wissenschaftliche Fragen, Artikelentwürfe und Projektvorschläge werden hier gesammelt, kritisch geprüft und gemeinsam weiterentwickelt.
 
+## Repository und Modulabhängigkeiten
+
+- **Eigenständiges Produkt-Repository:** Noch nicht erstellt
+- [Framework-Repository-Katalog](../README.de.md)
+
+**Verbundene Module und Repositories (Entwurfsreferenzen, kein Nachweis laufender Integrationen):**
+
+- [Human-Centered-Universe](https://github.com/human-centered-computing/human-centered-universe)
+- **NextKnowledge** — Noch nicht erstellt · [Framework-Spezifikation](../NextKnowledge/README.de.md)
+- **NextContribution** — Noch nicht erstellt · [Framework-Spezifikation](../NextContribution/README.de.md)
+
 ## Warum der Name „Agora“?
 
 In antiken griechischen Städten war die **Agora** ein öffentlicher Treffpunkt für Versammlungen, gesellschaftliche Debatten, Austausch, Handel und das tägliche Leben. **NextAgora** überträgt diesen Gedanken in die digitale Welt von NextLife: einen gemeinsamen Raum, in dem Menschen und KI-Systeme zusammen nachdenken, Vorschläge diskutieren, Beiträge dokumentieren und Ideen zu wissenschaftlicher Forschung oder verantwortungsvoll umsetzbaren Projekten weiterentwickeln. Anders als in einem gewöhnlichen Forum bleiben Begründungen, Gegenpositionen und Beiträge nachvollziehbar festgehalten.

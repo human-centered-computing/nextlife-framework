@@ -2,6 +2,52 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
+## Framework repository catalog
+
+The Framework retains module names, responsibilities, interfaces and integration references. Each product's implementation, releases and operational configuration belong in its independently owned repository. The following links identify existing independent repositories; a pending entry links only to its Framework specification until the corresponding repository exists.
+
+### Verified independent repositories (3)
+
+- [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper) · [Framework specification](NextDeveloper/README.md)
+- [NextID](https://github.com/human-centered-computing/nextid) · [Framework specification](NextID/README.md)
+- [NextPerson](https://github.com/human-centered-computing/next-person) · [Framework specification](NextPerson/README.md)
+
+### Independent repository not yet created (28)
+
+- [NextAgora](NextAgora/README.md) — Not yet created
+- [NextCode](NextCode/README.md) — Not yet created
+- [NextContribution](NextContribution/README.md) — Not yet created
+- [NextAI](NextAI/README.md) — Not yet created
+- [NextApproval](NextApproval/README.md) — Not yet created
+- [NextArchive](NextArchive/README.md) — Not yet created
+- [NextAudit](NextAudit/README.md) — Not yet created
+- [NextData](NextData/README.md) — Not yet created
+- [NextDocs](NextDocs/README.md) — Not yet created
+- [NextFlow](NextFlow/README.md) — Not yet created
+- [NextForm](NextForm/README.md) — Not yet created
+- [NextIntegration](NextIntegration/README.md) — Not yet created
+- [NextKnowledge](NextKnowledge/README.md) — Not yet created
+- [NextLog](NextLog/README.md) — Not yet created
+- [NextMessage](NextMessage/README.md) — Not yet created
+- [NextMonitor](NextMonitor/README.md) — Not yet created
+- [NextNotify](NextNotify/README.md) — Not yet created
+- [NextOrg](NextOrg/README.md) — Not yet created
+- [NextProject](NextProject/README.md) — Not yet created
+- [NextReport](NextReport/README.md) — Not yet created
+- [NextResult](NextResult/README.md) — Not yet created
+- [NextRole](NextRole/README.md) — Not yet created
+- [NextSearch](NextSearch/README.md) — Not yet created
+- [NextStorage](NextStorage/README.md) — Not yet created
+- [NextTask](NextTask/README.md) — Not yet created
+- [NextView](NextView/README.md) — Not yet created
+- [NextVoice](NextVoice/README.md) — Not yet created
+- [NextVote](NextVote/README.md) — Not yet created
+
+### Related foundation repositories
+
+- [NextConfig](https://github.com/human-centered-computing/nextconfig)
+- [NextRoadmap](https://github.com/human-centered-computing/nextroadmap)
+
 ## Vision
 
 NextLife aims to support human-centered digital transformation by connecting people, organizations, research, and modular digital services. The platform prioritizes participation, accountability, human rights, transparent contributions, interoperable open-source components, and responsible experimentation.
@@ -32,7 +78,7 @@ NextRoadmap is the analysis and planning workspace, while NextDeveloper coordina
 
 ## Application Modules
 
-Most application folders remain documentation scaffolds. The previous Angular shell is now in `NextLife/frontend`; NextRole and NextSupport service code has been migrated, and NextLog builds its migrated original private backend. NextID remains a separate product repository. See `migration-provenance.json` and each module README for the precise status. Harran configuration is maintained exclusively in private NextConfig.
+Most application folders remain documentation scaffolds. The previous Angular shell is now in [NextLife/frontend](NextLife/README.md); NextRole and [NextSupport](NextSupport/README.md) service code has been migrated, and NextLog builds its migrated original private backend (not a third-party Core). NextID remains a separate product repository. See [migration provenance](migration-provenance.json) and each module README for precise status. Harran configuration is maintained exclusively in private NextConfig. Local checks were reported successful on 30 November 2026; no production cutover is claimed.
 
 - [NextAI](NextAI/README.md) · [EN](NextAI/README.md) · [DE](NextAI/README.de.md) · [TR](NextAI/README.tr.md) · [AR](NextAI/README.ar.md)
 - [NextApproval](NextApproval/README.md) · [EN](NextApproval/README.md) · [DE](NextApproval/README.de.md) · [TR](NextApproval/README.tr.md) · [AR](NextApproval/README.ar.md)
@@ -51,7 +97,7 @@ Most application folders remain documentation scaffolds. The previous Angular sh
 - [NextMonitor](NextMonitor/README.md) · [EN](NextMonitor/README.md) · [DE](NextMonitor/README.de.md) · [TR](NextMonitor/README.tr.md) · [AR](NextMonitor/README.ar.md)
 - [NextNotify](NextNotify/README.md) · [EN](NextNotify/README.md) · [DE](NextNotify/README.de.md) · [TR](NextNotify/README.tr.md) · [AR](NextNotify/README.ar.md)
 - [NextOrg](NextOrg/README.md) · [EN](NextOrg/README.md) · [DE](NextOrg/README.de.md) · [TR](NextOrg/README.tr.md) · [AR](NextOrg/README.ar.md)
-- [NextPerson](NextPerson/README.md) · [EN](NextPerson/README.md) · [DE](NextPerson/README.de.md) · [TR](NextPerson/README.tr.md) · [AR](NextPerson/README.ar.md)
+- [NextPerson](NextPerson/README.md) · [EN](NextPerson/README.md) · [DE](NextPerson/README.de.md) · [TR](NextPerson/README.tr.md) · [AR](NextPerson/README.ar.md) — independent person-information management and authorized integration with NextID and source services.
 - [NextProject](NextProject/README.md) · [TR](NextProject/README.tr.md) · [DE](NextProject/README.de.md) — institutional transformation projects originating from evaluated feedback. · [AR](NextProject/README.ar.md)
 - [NextReport](NextReport/README.md) · [EN](NextReport/README.md) · [DE](NextReport/README.de.md) · [TR](NextReport/README.tr.md) · [AR](NextReport/README.ar.md)
 - [NextResult](NextResult/README.md) · [TR](NextResult/README.tr.md) · [DE](NextResult/README.de.md) — evidence-based, human-centered outcome and impact verification · [AR](NextResult/README.ar.md)

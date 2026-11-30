@@ -8,6 +8,17 @@
 
 NextAgora, NextLife bünyesindeki ortak düşünme, tartışma ve bilimsel çalışma alanıdır. Burada fikirler kaydedilir; gerekçeleri, karşı görüşleri, araştırma kaynakları ve etik-hukuki etkileri tartışılır. Makale taslakları ve bilişim projeleri de bu alanda geliştirilir.
 
+## Depo ve modül bağımlılıkları
+
+- **Bağımsız ürün deposu:** Henüz oluşturulmadı
+- [Framework depo kataloğu](../README.tr.md)
+
+**İlgili modüller ve depolar (tasarım bağlantılarıdır; çalışan entegrasyon kanıtı değildir):**
+
+- [Human-Centered-Universe](https://github.com/human-centered-computing/human-centered-universe)
+- **NextKnowledge** — Henüz oluşturulmadı · [Framework tanımı](../NextKnowledge/README.tr.md)
+- **NextContribution** — Henüz oluşturulmadı · [Framework tanımı](../NextContribution/README.tr.md)
+
 ## Neden “Agora” adı?
 
 **Agora**, Antik Yunan kentlerinde insanların buluştuğu; kamusal meseleleri tartıştığı, fikir alışverişinde bulunduğu, ticaret yaptığı ve toplumsal yaşamı paylaştığı meydandı. **NextAgora**, bu kamusal buluşma alanı fikrini NextLife'ın dijital dünyasına taşır. İnsanların ve yapay zekâ sistemlerinin birlikte düşündüğü, önerileri tartıştığı, katkıları kayıt altına aldığı ve fikirleri bilimsel araştırmalara veya uygulanabilir projelere dönüştürdüğü ortak bir alandır. Sıradan bir forumdan farklı olarak tartışmaların gerekçeleri, karşıt görüşleri ve katkı geçmişi izlenebilir biçimde korunur.

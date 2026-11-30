@@ -1,10 +1,20 @@
 # NextLog
 
-> Güncel yerel durum (30 Kasım 2026): NextLife arayüzü, NextRole ve NextSupport kodları taşındı; NextLog özel ürün servis koduyla ayrı paketlendi. Modüller bağımsız kuruluyor ve ortak NextID girişini kullanıyor. Harran ayarları yalnızca NextConfig/harran.edu.tr altında. Diğer modüllerin taşıma durumu kurum kataloğunda; canlı sisteme geçiş yapılmadı.
-
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
 > **Yerelleştirme standardı:** İngilizce esas, varsayılan ve yedek dildir; Almanca, Türkçe ve Arapça zorunlu seçilebilir çevirilerdir. Mevcut ek diller korunabilir. Bkz. [HCC politikası](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+
+## Depo ve modül bağımlılıkları
+
+- **Bağımsız ürün deposu:** Henüz oluşturulmadı
+- [Framework depo kataloğu](../README.tr.md)
+
+**İlgili modüller ve depolar (tasarım bağlantılarıdır; çalışan entegrasyon kanıtı değildir):**
+
+- [NextID](https://github.com/human-centered-computing/nextid) · [Framework tanımı](../NextID/README.tr.md)
+- **NextRole** — Henüz oluşturulmadı · [Framework tanımı](../NextRole/README.tr.md)
+- **NextMonitor** — Henüz oluşturulmadı · [Framework tanımı](../NextMonitor/README.tr.md)
+- **NextAudit** — Henüz oluşturulmadı · [Framework tanımı](../NextAudit/README.tr.md)
 
 ## Amaç
 
@@ -18,8 +28,12 @@ Yapılandırılmış olayları, hassas verilerin maskelenmesini, saklama koşull
 
 Uygulamaya özgü ayarlar, arayüzler ve entegrasyonlar burada bulunur. Ortak açık kaynak Core bileşenlerini buraya kopyalamak yerine [merkezî Core kataloğundan](../Core/README.tr.md) sürümleri belirlenerek kullanırız.
 
-## Mevcut çalışma
+## Mevcut çalışma ve yerel uygulama
 
-Kişisel NextLife deposunda [mevcut NextLog uygulama klasörü](https://github.com/muratdelen/NextLife/tree/main/apps/NextLog) bulunuyor. Bu bağlantı ileride inceleme ve uyarlama için referanstır; **kaynak kodlar ve yapılandırmalar bu depoya henüz aktarılmadı**. Taşımadan önce bağımlılıklar, lisanslar, gizlilik ve sır niteliğindeki veriler gözden geçirilmelidir.
+[Kişisel NextLife uygulama klasörü](https://github.com/muratdelen/NextLife/tree/main/apps/NextLog) tarihsel referans olarak korunur. Sonraki taşımalardan önce bağımlılıklar, lisanslar, gizlilik ve sır niteliğindeki veriler gözden geçirilmelidir.
 
-**Durum:** Yalnızca başlangıç dokümantasyonu; uygulama kodunun aktarımı yapılmadı.
+Bu çalışma alanı artık bağımsız bir Compose projesi içerir. Arayüz `../NextLife/frontend` üzerinden, özel NextConfig tarafından sağlanan modüle özgü çalışma zamanı ayarlarıyla derlenir. Her kurulum kendi ağına ve yaşam döngüsüne sahiptir. NextID'ye modüller arası Compose bağımlılığı yerine URL üzerinden erişilir.
+
+NextLog, kullanıcıya ait özel günlük ürününü `backend/` altında derler; kaynak sahipliği ve köken bilgisi korunarak f8b19a813c419a636af01ccd95b5c187473301f2 revizyonundan taşınmıştır. Üçüncü taraf açık kaynak Core değildir.
+
+Harran ayarları yalnızca [NextConfig](https://github.com/human-centered-computing/nextconfig/tree/main/harran.edu.tr) içinde tutulur. `scripts/module.sh` başlatıcısını kullanın. Bkz. [taşıma kaynak bilgisi](../migration-provenance.json). 30 Kasım 2026 yerel SSO/API kontrollerinin başarılı olduğu raporlandı; canlı sisteme geçiş iddiası yoktur. Bağımsız ürün deposu henüz açılmadı.

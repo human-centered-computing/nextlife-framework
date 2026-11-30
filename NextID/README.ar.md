@@ -4,9 +4,26 @@
 
 > **معيار التوطين:** الإنجليزية هي اللغة المرجعية والافتراضية والاحتياطية؛ والألمانية والتركية والعربية ترجمات إلزامية قابلة للاختيار. يجوز الاحتفاظ باللغات الإضافية الموجودة. راجع [سياسة HCC](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
+## المستودع واعتماديات الوحدات
+
+- **مستودع المنتج المستقل:** [NextID](https://github.com/human-centered-computing/nextid)
+- [دليل مستودعات إطار العمل](../README.ar.md)
+
+**الوحدات والمستودعات المرتبطة (مراجع تصميمية وليست دليلًا على تكامل عامل):**
+
+- **NextRole** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextRole/README.ar.md)
+- **NextOrg** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextOrg/README.ar.md)
+- **NextLog** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextLog/README.ar.md)
+- [NextPerson](https://github.com/human-centered-computing/next-person) · [مواصفات إطار العمل](../NextPerson/README.ar.md)
+- [NextConfig](https://github.com/human-centered-computing/nextconfig)
+
 ## الغرض
 
 NextID هو مساحة عمل تطبيق ضمن NextLife مخصصة لـالهوية المركزية والمصادقة وتسجيل الدخول الموحد ودورة حياة الحسابات.
+
+## تكامل NextPerson (مقترح)
+
+يبقى [NextPerson](../NextPerson/README.ar.md) وحدة مستقلة لإدارة معلومات الأشخاص. يصادق NextID على الحسابات ويدير بيانات الاعتماد والجلسات ويوفر تعيينات الهوية المتحقق منها، ولا يصبح المستودع المرجعي لجميع البيانات الشخصية أو بيانات الطلاب والموظفين. يدمج NextPerson سجلات الأنظمة المصدرية المصرح بها ويمكنه تمثيل الأشخاص دون حسابات. تظل سياسة التفويض لدى NextRole والعلاقات التنظيمية لدى NextOrg. هذا حد تصميمي وليس تكاملًا مُشغّلًا.
 
 ## معايير التصميم والقبول (مقترحة)
 

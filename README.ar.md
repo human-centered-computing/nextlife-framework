@@ -1,8 +1,52 @@
 # NextLife
 
-> الحالة المحلية (30 نوفمبر 2026): تم نقل واجهة NextLife وخدمتي NextRole وNextSupport، وتجهيز NextLog بشكل مستقل باستخدام مصدر Core المثبت. تعمل الوحدات بنشر مستقل وتسجيل دخول مشترك عبر NextID. إعدادات حران موجودة حصراً في NextConfig/harran.edu.tr. حالة بقية الوحدات موثقة في الفهرس؛ لم يتم تحويل النظام الحي.
-
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+## دليل مستودعات إطار العمل
+
+يحتفظ إطار العمل بأسماء الوحدات ومسؤولياتها وواجهاتها ومراجع التكامل. يُحفظ التنفيذ والإصدارات والتشغيل في المستودع المستقل لكل منتج. تشير الروابط إلى المستودعات الموجودة؛ وفي حال عدم إنشاء المستودع بعد يُربط بمواصفات إطار العمل فقط.
+
+### المستودعات المستقلة المتحقق منها (3)
+
+- [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper) · [مواصفات إطار العمل](NextDeveloper/README.ar.md)
+- [NextID](https://github.com/human-centered-computing/nextid) · [مواصفات إطار العمل](NextID/README.ar.md)
+- [NextPerson](https://github.com/human-centered-computing/next-person) · [مواصفات إطار العمل](NextPerson/README.ar.md)
+
+### لم يُنشأ المستودع المستقل بعد (28)
+
+- [NextAgora](NextAgora/README.ar.md) — لم يُنشأ بعد
+- [NextCode](NextCode/README.ar.md) — لم يُنشأ بعد
+- [NextContribution](NextContribution/README.ar.md) — لم يُنشأ بعد
+- [NextAI](NextAI/README.ar.md) — لم يُنشأ بعد
+- [NextApproval](NextApproval/README.ar.md) — لم يُنشأ بعد
+- [NextArchive](NextArchive/README.ar.md) — لم يُنشأ بعد
+- [NextAudit](NextAudit/README.ar.md) — لم يُنشأ بعد
+- [NextData](NextData/README.ar.md) — لم يُنشأ بعد
+- [NextDocs](NextDocs/README.ar.md) — لم يُنشأ بعد
+- [NextFlow](NextFlow/README.ar.md) — لم يُنشأ بعد
+- [NextForm](NextForm/README.ar.md) — لم يُنشأ بعد
+- [NextIntegration](NextIntegration/README.ar.md) — لم يُنشأ بعد
+- [NextKnowledge](NextKnowledge/README.ar.md) — لم يُنشأ بعد
+- [NextLog](NextLog/README.ar.md) — لم يُنشأ بعد
+- [NextMessage](NextMessage/README.ar.md) — لم يُنشأ بعد
+- [NextMonitor](NextMonitor/README.ar.md) — لم يُنشأ بعد
+- [NextNotify](NextNotify/README.ar.md) — لم يُنشأ بعد
+- [NextOrg](NextOrg/README.ar.md) — لم يُنشأ بعد
+- [NextProject](NextProject/README.ar.md) — لم يُنشأ بعد
+- [NextReport](NextReport/README.ar.md) — لم يُنشأ بعد
+- [NextResult](NextResult/README.ar.md) — لم يُنشأ بعد
+- [NextRole](NextRole/README.ar.md) — لم يُنشأ بعد
+- [NextSearch](NextSearch/README.ar.md) — لم يُنشأ بعد
+- [NextStorage](NextStorage/README.ar.md) — لم يُنشأ بعد
+- [NextTask](NextTask/README.ar.md) — لم يُنشأ بعد
+- [NextView](NextView/README.ar.md) — لم يُنشأ بعد
+- [NextVoice](NextVoice/README.ar.md) — لم يُنشأ بعد
+- [NextVote](NextVote/README.ar.md) — لم يُنشأ بعد
+
+### مستودعات الأساس المرتبطة
+
+- [NextConfig](https://github.com/human-centered-computing/nextconfig)
+- [NextRoadmap](https://github.com/human-centered-computing/nextroadmap)
 
 ## الرؤية
 
@@ -34,7 +78,7 @@ NextRoadmap مساحة عمل التحليل والتخطيط، بينما ين�
 
 ## وحدات التطبيق
 
-المجلدات الثمانية والعشرون التالية هياكل توثيقية لوحدات تطبيق NextLife. لم يُرحّل كود التطبيق أو إعداداته من مستودع NextLife الشخصي بعد.
+تبقى معظم مجلدات التطبيقات هياكل توثيقية. توجد واجهة Angular السابقة في [NextLife/frontend](NextLife/README.ar.md)؛ ورُحّل كود خدمتي NextRole و[NextSupport](NextSupport/README.ar.md)، ويُبنى NextLog من كود الواجهة الخلفية الخاص الأصلي الذي رُحّل (وليس Core لطرف ثالث). يبقى NextID في مستودع منتج مستقل. راجع [مصدر الترحيل](migration-provenance.json) ووثائق الوحدات لمعرفة الحالة. تُحفظ إعدادات حران حصريًا في NextConfig الخاص. أُبلغ عن نجاح الفحوص المحلية في 30 نوفمبر 2026؛ ولا يُدّعى تحويل نظام الإنتاج.
 
 - [NextAI](NextAI/README.ar.md) · [EN](NextAI/README.md) · [DE](NextAI/README.de.md) · [TR](NextAI/README.tr.md)
 - [NextApproval](NextApproval/README.ar.md) · [EN](NextApproval/README.md) · [DE](NextApproval/README.de.md) · [TR](NextApproval/README.tr.md)
@@ -53,7 +97,7 @@ NextRoadmap مساحة عمل التحليل والتخطيط، بينما ين�
 - [NextMonitor](NextMonitor/README.ar.md) · [EN](NextMonitor/README.md) · [DE](NextMonitor/README.de.md) · [TR](NextMonitor/README.tr.md)
 - [NextNotify](NextNotify/README.ar.md) · [EN](NextNotify/README.md) · [DE](NextNotify/README.de.md) · [TR](NextNotify/README.tr.md)
 - [NextOrg](NextOrg/README.ar.md) · [EN](NextOrg/README.md) · [DE](NextOrg/README.de.md) · [TR](NextOrg/README.tr.md)
-- [NextPerson](NextPerson/README.ar.md) · [EN](NextPerson/README.md) · [DE](NextPerson/README.de.md) · [TR](NextPerson/README.tr.md)
+- [NextPerson](NextPerson/README.ar.md) · [EN](NextPerson/README.md) · [DE](NextPerson/README.de.md) · [TR](NextPerson/README.tr.md) — إدارة مستقلة لمعلومات الأشخاص وتكامل مصرح به مع NextID والخدمات المصدرية.
 - [NextProject](NextProject/README.md) — مشاريع التحول المؤسسي الناشئة عن الملاحظات المقيّمة. · [DE](NextProject/README.de.md) · [TR](NextProject/README.tr.md) · [AR](NextProject/README.ar.md)
 - [NextReport](NextReport/README.ar.md) · [EN](NextReport/README.md) · [DE](NextReport/README.de.md) · [TR](NextReport/README.tr.md)
 - [NextResult](NextResult/README.md) — التحقق من النتائج والأثر المتمحور حول الإنسان استنادًا إلى الأدلة. · [DE](NextResult/README.de.md) · [TR](NextResult/README.tr.md) · [AR](NextResult/README.ar.md)

@@ -4,6 +4,18 @@
 
 > **Yerelleştirme standardı:** İngilizce esas, varsayılan ve yedek dildir; Almanca, Türkçe ve Arapça zorunlu seçilebilir çevirilerdir. Mevcut ek diller korunabilir. Bkz. [HCC politikası](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
+## Depo ve modül bağımlılıkları
+
+- **Bağımsız ürün deposu:** Henüz oluşturulmadı
+- [Framework depo kataloğu](../README.tr.md)
+
+**İlgili modüller ve depolar (tasarım bağlantılarıdır; çalışan entegrasyon kanıtı değildir):**
+
+- **NextRole** — Henüz oluşturulmadı · [Framework tanımı](../NextRole/README.tr.md)
+- **NextData** — Henüz oluşturulmadı · [Framework tanımı](../NextData/README.tr.md)
+- **NextReport** — Henüz oluşturulmadı · [Framework tanımı](../NextReport/README.tr.md)
+- **NextResult** — Henüz oluşturulmadı · [Framework tanımı](../NextResult/README.tr.md)
+
 ## Amaç
 
 NextView, NextLife platformunda yeniden kullanılabilir kullanıcı arayüzleri, panolar ve bilgi gösterimi için planlanan uygulama çalışma alanıdır.

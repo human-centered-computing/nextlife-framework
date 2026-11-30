@@ -4,6 +4,18 @@
 
 > **Yerelleştirme standardı:** İngilizce esas, varsayılan ve yedek dildir; Almanca, Türkçe ve Arapça zorunlu seçilebilir çevirilerdir. Mevcut ek diller korunabilir. Bkz. [HCC politikası](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
+## Depo ve modül bağımlılıkları
+
+- **Bağımsız ürün deposu:** Henüz oluşturulmadı
+- [Framework depo kataloğu](../README.tr.md)
+
+**İlgili modüller ve depolar (tasarım bağlantılarıdır; çalışan entegrasyon kanıtı değildir):**
+
+- [NextID](https://github.com/human-centered-computing/nextid) · [Framework tanımı](../NextID/README.tr.md)
+- **NextRole** — Henüz oluşturulmadı · [Framework tanımı](../NextRole/README.tr.md)
+- **NextOrg** — Henüz oluşturulmadı · [Framework tanımı](../NextOrg/README.tr.md)
+- **NextNotify** — Henüz oluşturulmadı · [Framework tanımı](../NextNotify/README.tr.md)
+
 ## Amaç
 
 NextMessage, NextLife platformunda platform içi mesajlaşma, görüşmeler ve iletişim servisleri için planlanan uygulama çalışma alanıdır.

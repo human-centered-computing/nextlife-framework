@@ -1,10 +1,20 @@
 # NextRole
 
-> Lokaler Stand (30. November 2026): NextLife-Oberfläche, NextRole und NextSupport wurden migriert; NextLog nutzt den festgelegten Core als eigenes Paket. Die Module werden unabhängig mit gemeinsamem NextID-Login betrieben. Harran-Konfiguration liegt ausschließlich in NextConfig/harran.edu.tr. Andere Migrationen stehen im Modulkatalog; keine Produktionsumstellung.
-
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
 > **Lokalisierungsstandard:** Englisch ist die maßgebliche Standard- und Ausweichsprache; Deutsch, Türkisch und Arabisch sind obligatorische auswählbare Übersetzungen. Bestehende zusätzliche Sprachen können beibehalten werden. Siehe [HCC-Richtlinie](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+
+## Repository und Modulabhängigkeiten
+
+- **Eigenständiges Produkt-Repository:** Noch nicht erstellt
+- [Framework-Repository-Katalog](../README.de.md)
+
+**Verbundene Module und Repositories (Entwurfsreferenzen, kein Nachweis laufender Integrationen):**
+
+- [NextID](https://github.com/human-centered-computing/nextid) · [Framework-Spezifikation](../NextID/README.de.md)
+- **NextApproval** — Noch nicht erstellt · [Framework-Spezifikation](../NextApproval/README.de.md)
+- **NextAudit** — Noch nicht erstellt · [Framework-Spezifikation](../NextAudit/README.de.md)
+- [NextPerson](https://github.com/human-centered-computing/next-person) · [Framework-Spezifikation](../NextPerson/README.de.md)
 
 ## Zweck
 
@@ -18,8 +28,12 @@ Definieren Sie Rollenbereich, Zuweisungsgenehmigung, geringste Rechte, Widerruf 
 
 Anwendungsspezifische Konfiguration, Schnittstellen und Integrationen gehören hierher. Gemeinsame Open-Source-Core-Komponenten bleiben unabhängig versioniert und werden über den zentralen [Core-Katalog](../Core/README.md) referenziert, statt in dieses Modul kopiert zu werden.
 
-## Bestehende Arbeiten
+## Bestehende Arbeiten und lokale Implementierung
 
-Das persönliche NextLife-Repository enthält einen [bestehenden NextRole-Anwendungsarbeitsbereich](https://github.com/muratdelen/NextLife/tree/main/apps/NextRole). Er dient als Referenz für spätere Bewertung und Migration; **sein Quellcode und seine Konfiguration wurden noch nicht hierher kopiert**. Prüfen Sie Abhängigkeiten, Lizenzen, Datenschutz und Geheimnisse vor jeder Migration.
+Der [persönliche NextLife-Anwendungsarbeitsbereich](https://github.com/muratdelen/NextLife/tree/main/apps/NextRole) bleibt als historische Referenz erhalten. Abhängigkeiten, Lizenzen, Datenschutz und Geheimnisse sind vor weiteren Migrationen zu prüfen.
 
-**Status:** Nur Dokumentationsgerüst; dieses Repository enthält noch keine migrierte Anwendungsimplementierung.
+Dieser Arbeitsbereich enthält nun ein eigenständiges Compose-Projekt. Die Oberfläche wird aus `../NextLife/frontend` mit modulspezifischer Laufzeitkonfiguration aus dem privaten NextConfig gebaut. Jede Bereitstellung hat ein eigenes Netzwerk und einen eigenen Lebenszyklus. NextID wird über eine URL statt einer modulübergreifenden Compose-Abhängigkeit erreicht.
+
+Der NextRole-Dienstcode wurde aus der NextLife-Arbeitskopie des Nutzers nach `service/` migriert.
+
+Die Harran-Konfiguration wird ausschließlich in [NextConfig](https://github.com/human-centered-computing/nextconfig/tree/main/harran.edu.tr) verwaltet. Verwenden Sie dessen `scripts/module.sh`. Siehe [Migrationsherkunft](../migration-provenance.json). Die lokalen SSO/API-Prüfungen vom 30. November 2026 wurden als erfolgreich gemeldet; keine Produktionsumstellung wird behauptet. Das eigenständige Produkt-Repository wurde noch nicht erstellt.

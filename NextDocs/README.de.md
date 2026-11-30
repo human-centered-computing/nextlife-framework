@@ -4,6 +4,18 @@
 
 > **Lokalisierungsstandard:** Englisch ist die maßgebliche Standard- und Ausweichsprache; Deutsch, Türkisch und Arabisch sind obligatorische auswählbare Übersetzungen. Bestehende zusätzliche Sprachen können beibehalten werden. Siehe [HCC-Richtlinie](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
+## Repository und Modulabhängigkeiten
+
+- **Eigenständiges Produkt-Repository:** Noch nicht erstellt
+- [Framework-Repository-Katalog](../README.de.md)
+
+**Verbundene Module und Repositories (Entwurfsreferenzen, kein Nachweis laufender Integrationen):**
+
+- **NextStorage** — Noch nicht erstellt · [Framework-Spezifikation](../NextStorage/README.de.md)
+- **NextSearch** — Noch nicht erstellt · [Framework-Spezifikation](../NextSearch/README.de.md)
+- **NextApproval** — Noch nicht erstellt · [Framework-Spezifikation](../NextApproval/README.de.md)
+- **NextArchive** — Noch nicht erstellt · [Framework-Spezifikation](../NextArchive/README.de.md)
+
 ## Zweck
 
 NextDocs ist der NextLife-Anwendungsarbeitsbereich für Dokumenterstellung, Zusammenarbeit, Versionierung und Dokumentenworkflows.

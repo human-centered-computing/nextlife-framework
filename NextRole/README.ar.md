@@ -1,10 +1,20 @@
 # NextRole
 
-> الحالة المحلية (30 نوفمبر 2026): تم نقل واجهة NextLife وخدمتي NextRole وNextSupport، وتجهيز NextLog بشكل مستقل باستخدام مصدر Core المثبت. تعمل الوحدات بنشر مستقل وتسجيل دخول مشترك عبر NextID. إعدادات حران موجودة حصراً في NextConfig/harran.edu.tr. حالة بقية الوحدات موثقة في الفهرس؛ لم يتم تحويل النظام الحي.
-
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
 > **معيار التوطين:** الإنجليزية هي اللغة المرجعية والافتراضية والاحتياطية؛ والألمانية والتركية والعربية ترجمات إلزامية قابلة للاختيار. يجوز الاحتفاظ باللغات الإضافية الموجودة. راجع [سياسة HCC](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+
+## المستودع واعتماديات الوحدات
+
+- **مستودع المنتج المستقل:** لم يُنشأ بعد
+- [دليل مستودعات إطار العمل](../README.ar.md)
+
+**الوحدات والمستودعات المرتبطة (مراجع تصميمية وليست دليلًا على تكامل عامل):**
+
+- [NextID](https://github.com/human-centered-computing/nextid) · [مواصفات إطار العمل](../NextID/README.ar.md)
+- **NextApproval** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextApproval/README.ar.md)
+- **NextAudit** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextAudit/README.ar.md)
+- [NextPerson](https://github.com/human-centered-computing/next-person) · [مواصفات إطار العمل](../NextPerson/README.ar.md)
 
 ## الغرض
 
@@ -18,8 +28,12 @@ NextRole هو مساحة عمل تطبيق ضمن NextLife مخصصة لـتعر
 
 تندرج هنا الإعدادات والواجهات والتكاملات الخاصة بالتطبيق. يجب أن تبقى مكونات Core المشتركة مفتوحة المصدر ذات إصدارات مستقلة، وأن تتم الإشارة إليها عبر [دليل Core المركزي](../Core/README.md) بدلًا من نسخها إلى هذه الوحدة.
 
-## العمل الحالي
+## العمل الحالي والتنفيذ المحلي
 
-يحتوي مستودع NextLife الشخصي على [مساحة عمل تطبيق NextRole القائمة](https://github.com/muratdelen/NextLife/tree/main/apps/NextRole). وهي مرجع للتقييم والترحيل لاحقًا؛ **لم يُنسخ كودها المصدري أو إعداداتها إلى هنا بعد**. راجع التبعيات والتراخيص والخصوصية والأسرار قبل أي ترحيل.
+تبقى [مساحة تطبيق NextLife الشخصية](https://github.com/muratdelen/NextLife/tree/main/apps/NextRole) مرجعًا تاريخيًا. يجب مراجعة التبعيات والتراخيص والخصوصية والأسرار قبل أي ترحيل إضافي.
 
-**الحالة:** هيكل توثيقي فقط؛ لا يحتوي هذا المستودع بعد على تنفيذ التطبيق المُرحّل.
+تتضمن مساحة العمل الآن مشروع Compose مستقلًا. تُبنى الواجهة من `../NextLife/frontend` باستخدام إعدادات وقت التشغيل الخاصة بالوحدة من NextConfig الخاص. لكل نشر شبكته ودورة حياته المستقلتان. يُوصل إلى NextID عبر عنوان URL بدلًا من اعتماد Compose بين الوحدات.
+
+رُحّل كود خدمة NextRole من نسخة عمل NextLife الخاصة بالمستخدم إلى `service/`.
+
+تُحفظ إعدادات حران حصريًا في [NextConfig](https://github.com/human-centered-computing/nextconfig/tree/main/harran.edu.tr). استخدم المشغّل `scripts/module.sh`. راجع [مصدر الترحيل](../migration-provenance.json). أُبلغ عن نجاح فحوص SSO/API المحلية في 30 نوفمبر 2026؛ ولا يُدّعى تحويل نظام الإنتاج. لم يُنشأ مستودع المنتج المستقل بعد.

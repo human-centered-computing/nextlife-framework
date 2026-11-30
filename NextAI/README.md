@@ -4,6 +4,18 @@
 
 > **Localization standard:** English is the canonical and fallback language; German, Turkish and Arabic are selectable translations. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
+## Repository and module dependencies
+
+- **Independent product repository:** Not yet created
+- [Framework repository catalog](../README.md)
+
+**Related modules and repositories (design references; not proof of runtime integration):**
+
+- [NextID](https://github.com/human-centered-computing/nextid) · [Framework specification](../NextID/README.md)
+- **NextRole** — Not yet created · [Framework specification](../NextRole/README.md)
+- **NextAudit** — Not yet created · [Framework specification](../NextAudit/README.md)
+- [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper) · [Framework specification](../NextDeveloper/README.md)
+
 ## Purpose
 
 NextAI is the NextLife application workspace for responsible AI services, model access, prompts, and human-in-the-loop workflows.
