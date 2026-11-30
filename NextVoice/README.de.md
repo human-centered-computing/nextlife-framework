@@ -8,6 +8,18 @@
 
 **Status:** Konzeptdokumentation. In diesem Repository gibt es noch keine laufende NextVoice-Anwendung, Datenbank, API oder NextResult-Anbindung.
 
+## Repository und Modulabhängigkeiten
+
+- **Eigenständiges Produkt-Repository:** Noch nicht erstellt
+- [Framework-Repository-Katalog](../README.de.md)
+
+**Verbundene Module und Repositories (Entwurfsreferenzen, kein Nachweis laufender Integrationen):**
+
+- **NextForm** — Noch nicht erstellt · [Framework-Spezifikation](../NextForm/README.de.md)
+- **NextTask** — Noch nicht erstellt · [Framework-Spezifikation](../NextTask/README.de.md)
+- **NextProject** — Noch nicht erstellt · [Framework-Spezifikation](../NextProject/README.de.md)
+- **NextResult** — Noch nicht erstellt · [Framework-Spezifikation](../NextResult/README.de.md)
+
 ## Zwei Kernfunktionen
 
 1. **Beteiligung und Rückmeldung:** Bedürfnisse, Schwierigkeiten, Anliegen, Vorschläge, Einwände und Lösungswege einer einzelnen Person erfassen und die weitere Bearbeitung sichtbar machen.

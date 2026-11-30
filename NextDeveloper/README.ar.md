@@ -4,6 +4,21 @@
 
 > **معيار التوطين:** الإنجليزية هي اللغة المرجعية والافتراضية والاحتياطية؛ والألمانية والتركية والعربية ترجمات إلزامية قابلة للاختيار. يجوز الاحتفاظ باللغات الإضافية الموجودة. راجع [سياسة HCC](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
+## المستودع واعتماديات الوحدات
+
+- **مستودع المنتج المستقل:** [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper)
+- [دليل مستودعات إطار العمل](../README.ar.md)
+
+**الوحدات والمستودعات المرتبطة (مراجع تصميمية وليست دليلًا على تكامل عامل):**
+
+- **NextCode** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextCode/README.ar.md)
+- **NextAI** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextAI/README.ar.md)
+- **NextProject** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextProject/README.ar.md)
+- **NextContribution** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextContribution/README.ar.md)
+- **NextAudit** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextAudit/README.ar.md)
+- **NextResult** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextResult/README.ar.md)
+- [NextRoadmap](https://github.com/human-centered-computing/nextroadmap)
+
 ## الغرض
 
 NextDeveloper هو مصنع البرمجيات المستقل المخطط له والمفتوح المصدر والمتمحور حول الإنسان التابع لـ Human-Centered Computing. ينسق التطوير البشري وتطوير الذكاء الاصطناعي والهجين بدل امتلاك مستودعات المصادر للمنتجات التي يبنيها. تحدد مساحة عمل NextLife هذه علاقته بالإطار الأوسع.
@@ -27,5 +42,3 @@ NextDeveloper هو مصنع البرمجيات المستقل المخطط له 
 يحتوي مستودع NextLife الشخصي على [مساحة عمل تطبيق NextDeveloper القائمة](https://github.com/muratdelen/NextLife/tree/main/apps/NextDeveloper). وهي مرجع للتقييم والترحيل لاحقًا؛ **لم يُنسخ كودها المصدري أو إعداداتها إلى هنا بعد**. راجع التبعيات والتراخيص والخصوصية والأسرار قبل أي ترحيل.
 
 **الحالة:** هيكل توثيقي فقط؛ لا يحتوي هذا المستودع بعد على تنفيذ التطبيق المُرحّل.
-
-

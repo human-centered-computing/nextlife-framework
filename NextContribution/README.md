@@ -8,6 +8,19 @@
 
 NextContribution is a NextLife initiative for recording, verifying, attributing, and appropriately recognizing human contributions across projects. It is designed to start within NextLife and eventually support deployment as an independent service.
 
+## Repository and module dependencies
+
+- **Independent product repository:** Not yet created
+- [Framework repository catalog](../README.md)
+
+**Related modules and repositories (design references; not proof of runtime integration):**
+
+- [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper) · [Framework specification](../NextDeveloper/README.md)
+- **NextCode** — Not yet created · [Framework specification](../NextCode/README.md)
+- **NextAudit** — Not yet created · [Framework specification](../NextAudit/README.md)
+- **NextResult** — Not yet created · [Framework specification](../NextResult/README.md)
+- [NextID](https://github.com/human-centered-computing/nextid) · [Framework specification](../NextID/README.md)
+
 ## Scope
 
 Contributions may include software development, ideas, architecture, research, scholarly work, book and content authorship, design, translation, editing, testing, and review. The person who uploads a file to GitHub or GitLab is not necessarily its author.

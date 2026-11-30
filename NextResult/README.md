@@ -8,6 +8,18 @@
 
 **Status:** Architecture and documentation only. No functioning NextResult service, database, API, scoring engine, assessment pipeline or integration is deployed in this repository.
 
+## Repository and module dependencies
+
+- **Independent product repository:** Not yet created
+- [Framework repository catalog](../README.md)
+
+**Related modules and repositories (design references; not proof of runtime integration):**
+
+- **NextVoice** — Not yet created · [Framework specification](../NextVoice/README.md)
+- **NextVote** — Not yet created · [Framework specification](../NextVote/README.md)
+- **NextProject** — Not yet created · [Framework specification](../NextProject/README.md)
+- **NextAudit** — Not yet created · [Framework specification](../NextAudit/README.md)
+
 ## Distinguish activities, outputs and human outcomes
 
 - **Activity:** The organization answered a submission, held a vote, assigned a task or started a project.

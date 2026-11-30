@@ -4,6 +4,16 @@
 
 > **Yerelleştirme standardı:** İngilizce esas, varsayılan ve yedek dildir; Almanca, Türkçe ve Arapça zorunlu seçilebilir çevirilerdir. Mevcut ek diller korunabilir. Bkz. [HCC politikası](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
+## Depo ve modül bağımlılıkları
+
+- **Bağımsız ürün deposu:** Henüz oluşturulmadı
+- [Framework depo kataloğu](../README.tr.md)
+
+**İlgili modüller ve depolar (tasarım bağlantılarıdır; çalışan entegrasyon kanıtı değildir):**
+
+- **NextLog** — Henüz oluşturulmadı · [Framework tanımı](../NextLog/README.tr.md)
+- **NextIntegration** — Henüz oluşturulmadı · [Framework tanımı](../NextIntegration/README.tr.md)
+
 ## Amaç
 
 NextMonitor, NextLife platformunda servis sağlığı, gözlemlenebilirlik, metrikler ve operasyonel izleme için planlanan uygulama çalışma alanıdır.

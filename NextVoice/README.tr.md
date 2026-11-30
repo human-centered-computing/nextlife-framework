@@ -8,6 +8,18 @@
 
 **Durum:** Bu depoda henüz çalışan NextVoice yazılımı, veri tabanı, API veya NextResult entegrasyonu yoktur; bu dosya uygulama tasarımıdır.
 
+## Depo ve modül bağımlılıkları
+
+- **Bağımsız ürün deposu:** Henüz oluşturulmadı
+- [Framework depo kataloğu](../README.tr.md)
+
+**İlgili modüller ve depolar (tasarım bağlantılarıdır; çalışan entegrasyon kanıtı değildir):**
+
+- **NextForm** — Henüz oluşturulmadı · [Framework tanımı](../NextForm/README.tr.md)
+- **NextTask** — Henüz oluşturulmadı · [Framework tanımı](../NextTask/README.tr.md)
+- **NextProject** — Henüz oluşturulmadı · [Framework tanımı](../NextProject/README.tr.md)
+- **NextResult** — Henüz oluşturulmadı · [Framework tanımı](../NextResult/README.tr.md)
+
 ## NextVoice'un iki temel işlevi
 
 1. **Geri bildirim ve yönetime katılım:** Bireyin sorununu, ihtiyacını, önerisini, çözüm fikrini, talebini veya itirazını bildirmesi ve süreci izlemesi.

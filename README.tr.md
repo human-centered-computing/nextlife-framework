@@ -2,6 +2,52 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
+## Framework depo kataloğu
+
+Framework modül adlarını, sorumluluklarını, arayüzlerini ve entegrasyon bağlantılarını korur. Her ürünün kaynak kodu, sürümleri ve işletimi kendi bağımsız deposunda yer alır. Aşağıdaki bağlantılar mevcut bağımsız depoları gösterir; henüz açılmamış depolar için yalnızca Framework tanımı gösterilir.
+
+### Doğrulanmış bağımsız depolar (3)
+
+- [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper) · [Framework tanımı](NextDeveloper/README.tr.md)
+- [NextID](https://github.com/human-centered-computing/nextid) · [Framework tanımı](NextID/README.tr.md)
+- [NextPerson](https://github.com/human-centered-computing/next-person) · [Framework tanımı](NextPerson/README.tr.md)
+
+### Bağımsız deposu henüz oluşturulmadı (28)
+
+- [NextAgora](NextAgora/README.tr.md) — Henüz oluşturulmadı
+- [NextCode](NextCode/README.tr.md) — Henüz oluşturulmadı
+- [NextContribution](NextContribution/README.tr.md) — Henüz oluşturulmadı
+- [NextAI](NextAI/README.tr.md) — Henüz oluşturulmadı
+- [NextApproval](NextApproval/README.tr.md) — Henüz oluşturulmadı
+- [NextArchive](NextArchive/README.tr.md) — Henüz oluşturulmadı
+- [NextAudit](NextAudit/README.tr.md) — Henüz oluşturulmadı
+- [NextData](NextData/README.tr.md) — Henüz oluşturulmadı
+- [NextDocs](NextDocs/README.tr.md) — Henüz oluşturulmadı
+- [NextFlow](NextFlow/README.tr.md) — Henüz oluşturulmadı
+- [NextForm](NextForm/README.tr.md) — Henüz oluşturulmadı
+- [NextIntegration](NextIntegration/README.tr.md) — Henüz oluşturulmadı
+- [NextKnowledge](NextKnowledge/README.tr.md) — Henüz oluşturulmadı
+- [NextLog](NextLog/README.tr.md) — Henüz oluşturulmadı
+- [NextMessage](NextMessage/README.tr.md) — Henüz oluşturulmadı
+- [NextMonitor](NextMonitor/README.tr.md) — Henüz oluşturulmadı
+- [NextNotify](NextNotify/README.tr.md) — Henüz oluşturulmadı
+- [NextOrg](NextOrg/README.tr.md) — Henüz oluşturulmadı
+- [NextProject](NextProject/README.tr.md) — Henüz oluşturulmadı
+- [NextReport](NextReport/README.tr.md) — Henüz oluşturulmadı
+- [NextResult](NextResult/README.tr.md) — Henüz oluşturulmadı
+- [NextRole](NextRole/README.tr.md) — Henüz oluşturulmadı
+- [NextSearch](NextSearch/README.tr.md) — Henüz oluşturulmadı
+- [NextStorage](NextStorage/README.tr.md) — Henüz oluşturulmadı
+- [NextTask](NextTask/README.tr.md) — Henüz oluşturulmadı
+- [NextView](NextView/README.tr.md) — Henüz oluşturulmadı
+- [NextVoice](NextVoice/README.tr.md) — Henüz oluşturulmadı
+- [NextVote](NextVote/README.tr.md) — Henüz oluşturulmadı
+
+### İlgili temel depolar
+
+- [NextConfig](https://github.com/human-centered-computing/nextconfig)
+- [NextRoadmap](https://github.com/human-centered-computing/nextroadmap)
+
 ## Vizyon
 
 NextLife; insanları, kurumları, araştırmaları ve modüler dijital hizmetleri bir araya getirerek **bilişim ve insan merkezli dönüşümü** desteklemeyi amaçlar. Katılım, hesap verebilirlik, insan hakları, emeğin görünürlüğü, açık kaynak bileşenlerle birlikte çalışabilirlik ve sorumlu araştırma temel ilkelerdir.

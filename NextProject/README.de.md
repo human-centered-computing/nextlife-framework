@@ -6,6 +6,18 @@
 
 **Zweck:** NextProject ist ein geplantes NextLife-Modul, das begründete strukturelle Bedürfnisse und Rückmeldungen in verantwortungsvoll gesteuerte **institutionelle Transformationsprojekte** überführt und deren Wirkung bewertet. Es verwaltet den **Projektlebenszyklus**, nicht die Sammlung von Rückmeldungen oder gewöhnliche Aufgabenlisten.
 
+## Repository und Modulabhängigkeiten
+
+- **Eigenständiges Produkt-Repository:** Noch nicht erstellt
+- [Framework-Repository-Katalog](../README.de.md)
+
+**Verbundene Module und Repositories (Entwurfsreferenzen, kein Nachweis laufender Integrationen):**
+
+- **NextVoice** — Noch nicht erstellt · [Framework-Spezifikation](../NextVoice/README.de.md)
+- **NextTask** — Noch nicht erstellt · [Framework-Spezifikation](../NextTask/README.de.md)
+- **NextApproval** — Noch nicht erstellt · [Framework-Spezifikation](../NextApproval/README.de.md)
+- **NextResult** — Noch nicht erstellt · [Framework-Spezifikation](../NextResult/README.de.md)
+
 ## Drei Wirkungsdimensionen jeder Rückmeldung
 
 **Jede Rückmeldung wird in drei getrennten Wirkungsdimensionen beurteilt.** Die Entscheidung und ihre Begründung werden jeweils dokumentiert.

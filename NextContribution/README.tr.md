@@ -8,6 +8,19 @@
 
 NextContribution, NextLife içinde geliştirilen; projelerdeki insan emeğini kaydetmeyi, doğru kişilere atfetmeyi, doğrulamayı ve uygun yetkiler çerçevesinde görünür kılmayı amaçlayan bir çalışmadır.
 
+## Depo ve modül bağımlılıkları
+
+- **Bağımsız ürün deposu:** Henüz oluşturulmadı
+- [Framework depo kataloğu](../README.tr.md)
+
+**İlgili modüller ve depolar (tasarım bağlantılarıdır; çalışan entegrasyon kanıtı değildir):**
+
+- [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper) · [Framework tanımı](../NextDeveloper/README.tr.md)
+- **NextCode** — Henüz oluşturulmadı · [Framework tanımı](../NextCode/README.tr.md)
+- **NextAudit** — Henüz oluşturulmadı · [Framework tanımı](../NextAudit/README.tr.md)
+- **NextResult** — Henüz oluşturulmadı · [Framework tanımı](../NextResult/README.tr.md)
+- [NextID](https://github.com/human-centered-computing/nextid) · [Framework tanımı](../NextID/README.tr.md)
+
 ## Kapsam
 
 Yazılım geliştirme, fikir ve tasarım, araştırma, akademik çalışma, kitap ve içerik yazarlığı, çeviri, editörlük, test ve inceleme gibi farklı katkılar kayıt altına alınabilir. Bir projeye katkı yapan kişi ile dosyayı GitHub/GitLab'a yükleyen kişi aynı olmak zorunda değildir.

@@ -8,6 +8,18 @@
 
 **Status:** Bisher nur Konzept und Dokumentation; noch kein laufender Dienst, keine Datenbank, API oder automatische Integration.
 
+## Repository und Modulabhängigkeiten
+
+- **Eigenständiges Produkt-Repository:** Noch nicht erstellt
+- [Framework-Repository-Katalog](../README.de.md)
+
+**Verbundene Module und Repositories (Entwurfsreferenzen, kein Nachweis laufender Integrationen):**
+
+- **NextVoice** — Noch nicht erstellt · [Framework-Spezifikation](../NextVoice/README.de.md)
+- **NextVote** — Noch nicht erstellt · [Framework-Spezifikation](../NextVote/README.de.md)
+- **NextProject** — Noch nicht erstellt · [Framework-Spezifikation](../NextProject/README.de.md)
+- **NextAudit** — Noch nicht erstellt · [Framework-Spezifikation](../NextAudit/README.de.md)
+
 ## Tätigkeiten sind keine nachgewiesenen Wirkungen
 
 - **Tätigkeit:** Antworten, abstimmen, Aufgaben verteilen oder Projekte starten.

@@ -4,6 +4,18 @@
 
 > **Localization standard:** English is the canonical, default and fallback language; German, Turkish and Arabic are required selectable translations. Existing additional languages may be retained. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
+## Repository and module dependencies
+
+- **Independent product repository:** Not yet created
+- [Framework repository catalog](../README.md)
+
+**Related modules and repositories (design references; not proof of runtime integration):**
+
+- [NextID](https://github.com/human-centered-computing/nextid) · [Framework specification](../NextID/README.md)
+- **NextApproval** — Not yet created · [Framework specification](../NextApproval/README.md)
+- **NextAudit** — Not yet created · [Framework specification](../NextAudit/README.md)
+- [NextPerson](https://github.com/human-centered-computing/next-person) · [Framework specification](../NextPerson/README.md)
+
 ## Purpose
 
 NextRole is the NextLife application workspace for role definitions, role assignment, and role-based access control.

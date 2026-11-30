@@ -4,6 +4,17 @@
 
 > **معيار التوطين:** الإنجليزية هي اللغة المرجعية والافتراضية والاحتياطية؛ والألمانية والتركية والعربية ترجمات إلزامية قابلة للاختيار. يجوز الاحتفاظ باللغات الإضافية الموجودة. راجع [سياسة HCC](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
+## المستودع واعتماديات الوحدات
+
+- **مستودع المنتج المستقل:** لم يُنشأ بعد
+- [دليل مستودعات إطار العمل](../README.ar.md)
+
+**الوحدات والمستودعات المرتبطة (مراجع تصميمية وليست دليلًا على تكامل عامل):**
+
+- **NextIntegration** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextIntegration/README.ar.md)
+- **NextMessage** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextMessage/README.ar.md)
+- [NextID](https://github.com/human-centered-computing/nextid) · [مواصفات إطار العمل](../NextID/README.ar.md)
+
 ## الغرض
 
 NextNotify هو مساحة عمل تطبيق ضمن NextLife مخصصة لـالتنبيهات والإشعارات التي تحفزها الأحداث وتفضيلات التسليم.
