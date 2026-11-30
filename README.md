@@ -6,7 +6,7 @@
 
 The Framework retains module names, responsibilities, interfaces and integration references. Each product's implementation, releases and operational configuration belong in its independently owned repository. All listed independent repositories exist; repository creation is not proof of implementation, acceptance or deployment.
 
-### Verified independent repositories (35)
+### Verified independent repositories (36)
 
 - [NextAgora](https://github.com/human-centered-computing/nextagora) · [Framework specification](NextAgora/README.md)
 - [NextAI](https://github.com/human-centered-computing/nextai) · [Framework specification](NextAI/README.md)
@@ -25,6 +25,7 @@ The Framework retains module names, responsibilities, interfaces and integration
 - [NextID](https://github.com/human-centered-computing/nextid) · [Framework specification](NextID/README.md)
 - [NextIntegration](https://github.com/human-centered-computing/nextintegration) · [Framework specification](NextIntegration/README.md)
 - [NextKnowledge](https://github.com/human-centered-computing/nextknowledge) · [Framework specification](NextKnowledge/README.md)
+- [NextLedger](https://github.com/human-centered-computing/nextledger) · [Framework specification](NextLedger/README.md)
 - [NextLife](https://github.com/human-centered-computing/nextlife) · [Framework specification](NextLife/README.md)
 - [NextLog](https://github.com/human-centered-computing/nextlog) · [Framework specification](NextLog/README.md)
 - [NextMessage](https://github.com/human-centered-computing/nextmessage) · [Framework specification](NextMessage/README.md)
@@ -94,6 +95,7 @@ Most application folders remain documentation scaffolds. The previous Angular sh
 - [NextID](NextID/README.md) · [EN](NextID/README.md) · [DE](NextID/README.de.md) · [TR](NextID/README.tr.md) · [AR](NextID/README.ar.md)
 - [NextIntegration](NextIntegration/README.md) · [EN](NextIntegration/README.md) · [DE](NextIntegration/README.de.md) · [TR](NextIntegration/README.tr.md) · [AR](NextIntegration/README.ar.md)
 - [NextKnowledge](NextKnowledge/README.md) · [EN](NextKnowledge/README.md) · [DE](NextKnowledge/README.de.md) · [TR](NextKnowledge/README.tr.md) · [AR](NextKnowledge/README.ar.md)
+- [NextLedger](NextLedger/README.md) · [EN](NextLedger/README.md) · [DE](NextLedger/README.de.md) · [TR](NextLedger/README.tr.md) · [AR](NextLedger/README.ar.md) — Shared cryptographic commitments, signed receipts and independently verifiable, permissioned blockchain evidence for record revisions.
 - [NextLog](NextLog/README.md) · [EN](NextLog/README.md) · [DE](NextLog/README.de.md) · [TR](NextLog/README.tr.md) · [AR](NextLog/README.ar.md)
 - [NextMessage](NextMessage/README.md) · [EN](NextMessage/README.md) · [DE](NextMessage/README.de.md) · [TR](NextMessage/README.tr.md) · [AR](NextMessage/README.ar.md)
 - [NextMonitor](NextMonitor/README.md) · [EN](NextMonitor/README.md) · [DE](NextMonitor/README.de.md) · [TR](NextMonitor/README.tr.md) · [AR](NextMonitor/README.ar.md)

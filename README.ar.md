@@ -6,7 +6,7 @@
 
 يحتفظ إطار العمل بأسماء الوحدات ومسؤولياتها وواجهاتها ومراجع التكامل. يُحفظ التنفيذ والإصدارات والتشغيل في المستودع المستقل لكل منتج. جميع المستودعات المستقلة المدرجة موجودة؛ ولا يُعد إنشاء المستودع دليلاً على التنفيذ أو القبول أو النشر.
 
-### المستودعات المستقلة المتحقق منها (35)
+### المستودعات المستقلة المتحقق منها (36)
 
 - [NextAgora](https://github.com/human-centered-computing/nextagora) · [مواصفات إطار العمل](NextAgora/README.ar.md)
 - [NextAI](https://github.com/human-centered-computing/nextai) · [مواصفات إطار العمل](NextAI/README.ar.md)
@@ -25,6 +25,7 @@
 - [NextID](https://github.com/human-centered-computing/nextid) · [مواصفات إطار العمل](NextID/README.ar.md)
 - [NextIntegration](https://github.com/human-centered-computing/nextintegration) · [مواصفات إطار العمل](NextIntegration/README.ar.md)
 - [NextKnowledge](https://github.com/human-centered-computing/nextknowledge) · [مواصفات إطار العمل](NextKnowledge/README.ar.md)
+- [NextLedger](https://github.com/human-centered-computing/nextledger) · [مواصفات إطار العمل](NextLedger/README.ar.md)
 - [NextLife](https://github.com/human-centered-computing/nextlife) · [مواصفات إطار العمل](NextLife/README.ar.md)
 - [NextLog](https://github.com/human-centered-computing/nextlog) · [مواصفات إطار العمل](NextLog/README.ar.md)
 - [NextMessage](https://github.com/human-centered-computing/nextmessage) · [مواصفات إطار العمل](NextMessage/README.ar.md)
@@ -94,6 +95,7 @@ NextRoadmap مساحة عمل التحليل والتخطيط، بينما ين�
 - [NextID](NextID/README.ar.md) · [EN](NextID/README.md) · [DE](NextID/README.de.md) · [TR](NextID/README.tr.md)
 - [NextIntegration](NextIntegration/README.ar.md) · [EN](NextIntegration/README.md) · [DE](NextIntegration/README.de.md) · [TR](NextIntegration/README.tr.md)
 - [NextKnowledge](NextKnowledge/README.ar.md) · [EN](NextKnowledge/README.md) · [DE](NextKnowledge/README.de.md) · [TR](NextKnowledge/README.tr.md)
+- [NextLedger](NextLedger/README.ar.md) · [EN](NextLedger/README.md) · [DE](NextLedger/README.de.md) · [TR](NextLedger/README.tr.md) · [AR](NextLedger/README.ar.md) — التزامات تشفيرية وإيصالات موقعة وأدلة على سلسلة كتل مأذونة قابلة للتحقق المستقل لإصدارات السجلات.
 - [NextLog](NextLog/README.ar.md) · [EN](NextLog/README.md) · [DE](NextLog/README.de.md) · [TR](NextLog/README.tr.md)
 - [NextMessage](NextMessage/README.ar.md) · [EN](NextMessage/README.md) · [DE](NextMessage/README.de.md) · [TR](NextMessage/README.tr.md)
 - [NextMonitor](NextMonitor/README.ar.md) · [EN](NextMonitor/README.md) · [DE](NextMonitor/README.de.md) · [TR](NextMonitor/README.tr.md)

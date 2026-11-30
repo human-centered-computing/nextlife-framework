@@ -6,7 +6,7 @@
 
 Das Framework enthält Modulnamen, Verantwortlichkeiten, Schnittstellen und Integrationsreferenzen. Implementierung, Releases und Betrieb gehören in das jeweils eigenständige Produkt-Repository. Alle aufgeführten eigenständigen Repositories existieren; ihre Einrichtung belegt weder Implementierung noch Abnahme oder Bereitstellung.
 
-### Verifizierte eigenständige Repositories (35)
+### Verifizierte eigenständige Repositories (36)
 
 - [NextAgora](https://github.com/human-centered-computing/nextagora) · [Framework-Spezifikation](NextAgora/README.de.md)
 - [NextAI](https://github.com/human-centered-computing/nextai) · [Framework-Spezifikation](NextAI/README.de.md)
@@ -25,6 +25,7 @@ Das Framework enthält Modulnamen, Verantwortlichkeiten, Schnittstellen und Inte
 - [NextID](https://github.com/human-centered-computing/nextid) · [Framework-Spezifikation](NextID/README.de.md)
 - [NextIntegration](https://github.com/human-centered-computing/nextintegration) · [Framework-Spezifikation](NextIntegration/README.de.md)
 - [NextKnowledge](https://github.com/human-centered-computing/nextknowledge) · [Framework-Spezifikation](NextKnowledge/README.de.md)
+- [NextLedger](https://github.com/human-centered-computing/nextledger) · [Framework-Spezifikation](NextLedger/README.de.md)
 - [NextLife](https://github.com/human-centered-computing/nextlife) · [Framework-Spezifikation](NextLife/README.de.md)
 - [NextLog](https://github.com/human-centered-computing/nextlog) · [Framework-Spezifikation](NextLog/README.de.md)
 - [NextMessage](https://github.com/human-centered-computing/nextmessage) · [Framework-Spezifikation](NextMessage/README.de.md)
@@ -81,6 +82,7 @@ Die meisten Anwendungsverzeichnisse bleiben Dokumentationsgerüste. Die bisherig
 - [NextID](NextID/README.de.md) · [EN](NextID/README.md) · [DE](NextID/README.de.md) · [TR](NextID/README.tr.md) · [AR](NextID/README.ar.md)
 - [NextIntegration](NextIntegration/README.de.md) · [EN](NextIntegration/README.md) · [DE](NextIntegration/README.de.md) · [TR](NextIntegration/README.tr.md) · [AR](NextIntegration/README.ar.md)
 - [NextKnowledge](NextKnowledge/README.de.md) · [EN](NextKnowledge/README.md) · [DE](NextKnowledge/README.de.md) · [TR](NextKnowledge/README.tr.md) · [AR](NextKnowledge/README.ar.md)
+- [NextLedger](NextLedger/README.de.md) · [EN](NextLedger/README.md) · [DE](NextLedger/README.de.md) · [TR](NextLedger/README.tr.md) · [AR](NextLedger/README.ar.md) — Kryptografische Nachweise, signierte Belege und unabhängig prüfbare Blockchain-Nachweise für Datensatzrevisionen.
 - [NextLog](NextLog/README.de.md) · [EN](NextLog/README.md) · [DE](NextLog/README.de.md) · [TR](NextLog/README.tr.md) · [AR](NextLog/README.ar.md)
 - [NextMessage](NextMessage/README.de.md) · [EN](NextMessage/README.md) · [DE](NextMessage/README.de.md) · [TR](NextMessage/README.tr.md) · [AR](NextMessage/README.ar.md)
 - [NextMonitor](NextMonitor/README.de.md) · [EN](NextMonitor/README.md) · [DE](NextMonitor/README.de.md) · [TR](NextMonitor/README.tr.md) · [AR](NextMonitor/README.ar.md)

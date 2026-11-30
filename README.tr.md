@@ -6,7 +6,7 @@
 
 Framework modül adlarını, sorumluluklarını, arayüzlerini ve entegrasyon bağlantılarını korur. Her ürünün kaynak kodu, sürümleri ve işletimi kendi bağımsız deposunda yer alır. Listelenen tüm bağımsız depolar mevcuttur; depo oluşturulması uygulama, kabul veya canlıya geçiş kanıtı değildir.
 
-### Doğrulanmış bağımsız depolar (35)
+### Doğrulanmış bağımsız depolar (36)
 
 - [NextAgora](https://github.com/human-centered-computing/nextagora) · [Framework tanımı](NextAgora/README.tr.md)
 - [NextAI](https://github.com/human-centered-computing/nextai) · [Framework tanımı](NextAI/README.tr.md)
@@ -25,6 +25,7 @@ Framework modül adlarını, sorumluluklarını, arayüzlerini ve entegrasyon ba
 - [NextID](https://github.com/human-centered-computing/nextid) · [Framework tanımı](NextID/README.tr.md)
 - [NextIntegration](https://github.com/human-centered-computing/nextintegration) · [Framework tanımı](NextIntegration/README.tr.md)
 - [NextKnowledge](https://github.com/human-centered-computing/nextknowledge) · [Framework tanımı](NextKnowledge/README.tr.md)
+- [NextLedger](https://github.com/human-centered-computing/nextledger) · [Framework tanımı](NextLedger/README.tr.md)
 - [NextLife](https://github.com/human-centered-computing/nextlife) · [Framework tanımı](NextLife/README.tr.md)
 - [NextLog](https://github.com/human-centered-computing/nextlog) · [Framework tanımı](NextLog/README.tr.md)
 - [NextMessage](https://github.com/human-centered-computing/nextmessage) · [Framework tanımı](NextMessage/README.tr.md)
@@ -81,6 +82,7 @@ Uygulama klasörlerinin çoğu başlangıç dokümantasyonu olarak kalmaktadır.
 - [NextID](NextID/README.tr.md) · [EN](NextID/README.md) · [DE](NextID/README.de.md) · [TR](NextID/README.tr.md) · [AR](NextID/README.ar.md)
 - [NextIntegration](NextIntegration/README.tr.md) · [EN](NextIntegration/README.md) · [DE](NextIntegration/README.de.md) · [TR](NextIntegration/README.tr.md) · [AR](NextIntegration/README.ar.md)
 - [NextKnowledge](NextKnowledge/README.tr.md) · [EN](NextKnowledge/README.md) · [DE](NextKnowledge/README.de.md) · [TR](NextKnowledge/README.tr.md) · [AR](NextKnowledge/README.ar.md)
+- [NextLedger](NextLedger/README.tr.md) · [EN](NextLedger/README.md) · [DE](NextLedger/README.de.md) · [TR](NextLedger/README.tr.md) · [AR](NextLedger/README.ar.md) — Kayıt sürümleri için kriptografik taahhütler, imzalı makbuzlar ve bağımsız doğrulanabilir izinli blok zinciri kanıtları.
 - [NextLog](NextLog/README.tr.md) · [EN](NextLog/README.md) · [DE](NextLog/README.de.md) · [TR](NextLog/README.tr.md) · [AR](NextLog/README.ar.md)
 - [NextMessage](NextMessage/README.tr.md) · [EN](NextMessage/README.md) · [DE](NextMessage/README.de.md) · [TR](NextMessage/README.tr.md) · [AR](NextMessage/README.ar.md)
 - [NextMonitor](NextMonitor/README.tr.md) · [EN](NextMonitor/README.md) · [DE](NextMonitor/README.de.md) · [TR](NextMonitor/README.tr.md) · [AR](NextMonitor/README.ar.md)
