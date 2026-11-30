@@ -16,8 +16,10 @@ Define structured events, sensitive-data redaction, retention and least-privileg
 
 Application-specific configuration, interfaces, and integrations belong here. Shared open-source Core components should remain independently versioned and be referenced through the central [Core catalog](../Core/README.md), rather than copied into this module.
 
-## Existing work
+## Local implementation and packaging
 
-The personal NextLife repository contains an [existing NextLog app workspace](https://github.com/muratdelen/NextLife/tree/main/apps/NextLog). It is a reference for later assessment and migration; **its source code and configuration have not been copied here**. Review dependencies, licenses, privacy, and secrets before any migration.
+This workspace now includes an independent Compose project. The interface is built from `../NextLife/frontend` with a module-specific runtime configuration supplied by private NextConfig. Each deployment has its own network and lifecycle. NextID is reached by URL rather than a cross-module Compose dependency.
 
-**Status:** Documentation scaffold only; this repository does not yet contain the migrated application implementation.
+NextLog builds the unchanged, pinned `../Core/NextLog-Core/backend` submodule; its independent license and source ownership remain in force.
+
+Harran configuration is maintained only in [NextConfig](https://github.com/human-centered-computing/nextconfig/tree/main/harran.edu.tr). Use its `scripts/module.sh` launcher. See `../migration-provenance.json` for source provenance. Local SSO/API checks passed on 30 November 2026; no production cutover is claimed. Other language READMEs still describe the earlier scaffold and need alignment.

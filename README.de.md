@@ -1,5 +1,7 @@
 # NextLife
 
+> Lokaler Stand (30. November 2026): NextLife-Oberfläche, NextRole und NextSupport wurden migriert; NextLog nutzt den festgelegten Core als eigenes Paket. Die Module werden unabhängig mit gemeinsamem NextID-Login betrieben. Harran-Konfiguration liegt ausschließlich in NextConfig/harran.edu.tr. Andere Migrationen stehen im Modulkatalog; keine Produktionsumstellung.
+
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
 ## Vision

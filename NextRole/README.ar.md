@@ -1,5 +1,7 @@
 # NextRole
 
+> الحالة المحلية (30 نوفمبر 2026): تم نقل واجهة NextLife وخدمتي NextRole وNextSupport، وتجهيز NextLog بشكل مستقل باستخدام مصدر Core المثبت. تعمل الوحدات بنشر مستقل وتسجيل دخول مشترك عبر NextID. إعدادات حران موجودة حصراً في NextConfig/harran.edu.tr. حالة بقية الوحدات موثقة في الفهرس؛ لم يتم تحويل النظام الحي.
+
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
 > **معيار التوطين:** الإنجليزية هي اللغة المرجعية والافتراضية والاحتياطية؛ والألمانية والتركية والعربية ترجمات إلزامية قابلة للاختيار. يجوز الاحتفاظ باللغات الإضافية الموجودة. راجع [سياسة HCC](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).

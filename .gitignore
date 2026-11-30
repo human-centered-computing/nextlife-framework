@@ -1,0 +1,9 @@
+
+.env
+.env.local
+**/.env
+.runtime/
+node_modules/
+dist/
+.angular/
+__pycache__/

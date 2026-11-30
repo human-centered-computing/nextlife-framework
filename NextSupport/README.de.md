@@ -1,0 +1,3 @@
+# NextSupport
+
+Dieses Modul wird unabhängig bereitgestellt und verwendet die gemeinsame NextID-Anmeldung. Harran-Konfiguration und Markenressourcen werden ausschließlich aus harran.edu.tr im privaten NextConfig-Repository geladen. Lokale Anmelde- und Dienstprüfungen erfolgten am 30. November 2026. Keine Übertragung realer Benutzer oder Produktionsdaten und keine Produktionsumstellung. Details und Herkunft: englische README und migration-provenance.json.

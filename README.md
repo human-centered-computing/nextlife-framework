@@ -32,7 +32,7 @@ NextRoadmap is the analysis and planning workspace, while NextDeveloper coordina
 
 ## Application Modules
 
-The following 28 folders are documentation scaffolds for NextLife application modules. Application code and configuration have not yet been migrated from the personal NextLife repository.
+Most application folders remain documentation scaffolds. The previous Angular shell is now in `NextLife/frontend`; NextRole and NextSupport service code has been migrated, and NextLog has independent packaging around its pinned Core submodule. NextID remains a separate product repository. See `migration-provenance.json` and each module README for the precise status. Harran configuration is maintained exclusively in private NextConfig.
 
 - [NextAI](NextAI/README.md) · [EN](NextAI/README.md) · [DE](NextAI/README.de.md) · [TR](NextAI/README.tr.md) · [AR](NextAI/README.ar.md)
 - [NextApproval](NextApproval/README.md) · [EN](NextApproval/README.md) · [DE](NextApproval/README.de.md) · [TR](NextApproval/README.tr.md) · [AR](NextApproval/README.ar.md)
