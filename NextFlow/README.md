@@ -1,10 +1,27 @@
 # NextFlow
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Localization standard:** English is the canonical, default and fallback language; German, Turkish and Arabic are required selectable translations. Existing additional languages may be retained. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+
+## Repository and module dependencies
+
+- **Independent product repository:** Not yet created
+- [Framework repository catalog](../README.md)
+
+**Related modules and repositories (design references; not proof of runtime integration):**
+
+- **NextApproval** — Not yet created · [Framework specification](../NextApproval/README.md)
+- **NextTask** — Not yet created · [Framework specification](../NextTask/README.md)
+- **NextIntegration** — Not yet created · [Framework specification](../NextIntegration/README.md)
 
 ## Purpose
 
 NextFlow is the NextLife application workspace for configurable business processes, orchestration, and workflow execution.
+
+## Design and acceptance criteria (proposed)
+
+Specify workflow triggers, state transitions, error recovery, human decision points and audit events. Keep workflow definitions separate from task and approval authority.
 
 ## Architecture
 

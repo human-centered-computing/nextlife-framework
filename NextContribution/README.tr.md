@@ -1,10 +1,25 @@
 # NextContribution
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Yerelleştirme standardı:** İngilizce esas, varsayılan ve yedek dildir; Almanca, Türkçe ve Arapça zorunlu seçilebilir çevirilerdir. Mevcut ek diller korunabilir. Bkz. [HCC politikası](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 **Her Emek Görünür, Her Katkı Değerli.**
 
 NextContribution, NextLife içinde geliştirilen; projelerdeki insan emeğini kaydetmeyi, doğru kişilere atfetmeyi, doğrulamayı ve uygun yetkiler çerçevesinde görünür kılmayı amaçlayan bir çalışmadır.
+
+## Depo ve modül bağımlılıkları
+
+- **Bağımsız ürün deposu:** Henüz oluşturulmadı
+- [Framework depo kataloğu](../README.tr.md)
+
+**İlgili modüller ve depolar (tasarım bağlantılarıdır; çalışan entegrasyon kanıtı değildir):**
+
+- [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper) · [Framework tanımı](../NextDeveloper/README.tr.md)
+- **NextCode** — Henüz oluşturulmadı · [Framework tanımı](../NextCode/README.tr.md)
+- **NextAudit** — Henüz oluşturulmadı · [Framework tanımı](../NextAudit/README.tr.md)
+- **NextResult** — Henüz oluşturulmadı · [Framework tanımı](../NextResult/README.tr.md)
+- [NextID](https://github.com/human-centered-computing/nextid) · [Framework tanımı](../NextID/README.tr.md)
 
 ## Kapsam
 

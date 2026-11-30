@@ -1,13 +1,44 @@
 # NextDeveloper
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
-> Diese Zusammenfassung ist ein noch zu prüfender Übersetzungsentwurf, keine vollständige Übersetzung. Maßgeblich für Details und Abnahmekriterien ist die [englische Quelle](README.md).
+> **Lokalisierungsstandard:** Englisch ist die maßgebliche Standard- und Ausweichsprache; Deutsch, Türkisch und Arabisch sind obligatorische auswählbare Übersetzungen. Bestehende zusätzliche Sprachen können beibehalten werden. Siehe [HCC-Richtlinie](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
-Geplante eigenständige menschenzentrierte Open-Source-Softwarefabrik; koordiniert Mensch/KI/hybrid, besitzt nicht Produkt-Repositorys. Dieser NextLife-Arbeitsbereich beschreibt Integration; Core unabhängig versioniert. Java/Spring Boot, anbieterneutrale Aufgaben-/Akteurs-/Rollen-/Belegverträge; Temporal Kandidat, Isolation und menschliche Freigabe. Separate Anbieteradapter mit Fähigkeits-, Datenschutz-, Kosten- und Sicherheitsregeln, NextAI künftig gemeinsam. Eigenentwicklung und Upstream-erhaltende Anpassung mit unabhängigem Design/Test/Sicherheit/Review ohne Selbstfreigabe. GitHub zuerst, portable NextProject/NextCode-Schnittstellen und lokale Wiederherstellung; Produkte unabhängig zur Laufzeit. Nachweise an NextContribution/NextAudit, Nutzen über NextResult statt Commit-Zahlen. Eigenes Factory-Repository, persönliche App nur Referenz und nicht migriert. Dokumentation only.
+## Repository und Modulabhängigkeiten
 
-## Verweise aus dem Original
+- **Eigenständiges Produkt-Repository:** [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper)
+- [Framework-Repository-Katalog](../README.de.md)
 
-- [Core catalog](../Core/README.md)
-- [development architecture](../docs/software-factory-architecture.md)
-- [existing NextDeveloper app workspace](https://github.com/muratdelen/NextLife/tree/main/apps/NextDeveloper)
+**Verbundene Module und Repositories (Entwurfsreferenzen, kein Nachweis laufender Integrationen):**
+
+- **NextCode** — Noch nicht erstellt · [Framework-Spezifikation](../NextCode/README.de.md)
+- **NextAI** — Noch nicht erstellt · [Framework-Spezifikation](../NextAI/README.de.md)
+- **NextProject** — Noch nicht erstellt · [Framework-Spezifikation](../NextProject/README.de.md)
+- **NextContribution** — Noch nicht erstellt · [Framework-Spezifikation](../NextContribution/README.de.md)
+- **NextAudit** — Noch nicht erstellt · [Framework-Spezifikation](../NextAudit/README.de.md)
+- **NextResult** — Noch nicht erstellt · [Framework-Spezifikation](../NextResult/README.de.md)
+- [NextRoadmap](https://github.com/human-centered-computing/nextroadmap)
+
+## Zweck
+
+NextDeveloper ist die geplante unabhängige, quelloffene, menschenzentrierte Softwarefabrik von Human-Centered Computing. Sie koordiniert menschliche, KI-gestützte und hybride Entwicklung, statt die Quell-Repositories der erstellten Produkte zu besitzen. Dieser NextLife-Arbeitsbereich definiert die Beziehung zum übergeordneten Framework.
+
+## Architektur
+
+Anwendungsspezifische Konfiguration, Schnittstellen und Integrationen gehören hierher. Gemeinsame Open-Source-Core-Komponenten bleiben unabhängig versioniert und werden über den zentralen [Core-Katalog](../Core/README.md) referenziert, statt in dieses Modul kopiert zu werden.
+
+## Umfang der Fabrik
+
+- Modularer Java/Spring-Boot-Kern und anbieterneutrale Aufgaben-, Akteurs-, Rollen- und Nachweisverträge; dauerhafte Workflows (Temporal als Kandidat), isolierte Ausführung und ausdrückliche menschliche Genehmigung.
+- Separate Anbieteradapter (Codex, andere kommerzielle oder lokale Modelle) mit Fähigkeits-, Datenschutz-, Kosten- und Sicherheitsrichtlinien. NextAI bleibt der geplante gemeinsame Integrationsdienst.
+- Zwei Produktionspfade: native Entwicklung und Open-Source-Anpassung unter Wahrung des Upstream. Unabhängiger Entwurf, Tests, Sicherheit und Review; Autoren dürfen ihre eigene Arbeit nicht genehmigen.
+- Zunächst GitHub Projects/Issues für Projektkoordination und Repositories/PRs/Actions für Quellcode und Lieferung verwenden. Anbieterneutrale Schnittstellen für NextProject, NextCode und lokale Wiederherstellung erhalten; die erzeugten Anwendungen dürfen zur Laufzeit nicht von der Fabrik abhängen.
+- Geprüfte menschliche Beitragsnachweise für NextContribution und unabhängige Audit-Aufzeichnungen für NextAudit erfassen; tatsächlichen Nutzen über NextResult bewerten. Commits oder KI-Nutzung nicht mit menschlichem Wert gleichsetzen.
+
+Die eigene Implementierung der Fabrik soll im separaten Organisations-Repository `human-centered-computing/nextdeveloper` liegen. Produkt-Repositories bleiben unabhängig. Siehe [Entwicklungsarchitektur](../docs/software-factory-architecture.md).
+
+## Bestehende Arbeiten
+
+Das persönliche NextLife-Repository enthält einen [bestehenden NextDeveloper-Anwendungsarbeitsbereich](https://github.com/muratdelen/NextLife/tree/main/apps/NextDeveloper). Er dient als Referenz für spätere Bewertung und Migration; **sein Quellcode und seine Konfiguration wurden noch nicht hierher kopiert**. Prüfen Sie Abhängigkeiten, Lizenzen, Datenschutz und Geheimnisse vor jeder Migration.
+
+**Status:** Nur Dokumentationsgerüst; dieses Repository enthält noch keine migrierte Anwendungsimplementierung.

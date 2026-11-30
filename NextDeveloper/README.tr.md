@@ -1,6 +1,23 @@
 # NextDeveloper
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Yerelleştirme standardı:** İngilizce esas, varsayılan ve yedek dildir; Almanca, Türkçe ve Arapça zorunlu seçilebilir çevirilerdir. Mevcut ek diller korunabilir. Bkz. [HCC politikası](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+
+## Depo ve modül bağımlılıkları
+
+- **Bağımsız ürün deposu:** [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper)
+- [Framework depo kataloğu](../README.tr.md)
+
+**İlgili modüller ve depolar (tasarım bağlantılarıdır; çalışan entegrasyon kanıtı değildir):**
+
+- **NextCode** — Henüz oluşturulmadı · [Framework tanımı](../NextCode/README.tr.md)
+- **NextAI** — Henüz oluşturulmadı · [Framework tanımı](../NextAI/README.tr.md)
+- **NextProject** — Henüz oluşturulmadı · [Framework tanımı](../NextProject/README.tr.md)
+- **NextContribution** — Henüz oluşturulmadı · [Framework tanımı](../NextContribution/README.tr.md)
+- **NextAudit** — Henüz oluşturulmadı · [Framework tanımı](../NextAudit/README.tr.md)
+- **NextResult** — Henüz oluşturulmadı · [Framework tanımı](../NextResult/README.tr.md)
+- [NextRoadmap](https://github.com/human-centered-computing/nextroadmap)
 
 ## Amaç
 

@@ -1,10 +1,27 @@
 # NextData
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Yerelleştirme standardı:** İngilizce esas, varsayılan ve yedek dildir; Almanca, Türkçe ve Arapça zorunlu seçilebilir çevirilerdir. Mevcut ek diller korunabilir. Bkz. [HCC politikası](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+
+## Depo ve modül bağımlılıkları
+
+- **Bağımsız ürün deposu:** Henüz oluşturulmadı
+- [Framework depo kataloğu](../README.tr.md)
+
+**İlgili modüller ve depolar (tasarım bağlantılarıdır; çalışan entegrasyon kanıtı değildir):**
+
+- **NextIntegration** — Henüz oluşturulmadı · [Framework tanımı](../NextIntegration/README.tr.md)
+- **NextRole** — Henüz oluşturulmadı · [Framework tanımı](../NextRole/README.tr.md)
+- **NextAudit** — Henüz oluşturulmadı · [Framework tanımı](../NextAudit/README.tr.md)
 
 ## Amaç
 
-NextData, NextLife platformunda veriye erişim, yapılandırılmış veri entegrasyonu, üst veri ve veri yönetişimi. alanı için planlanan uygulama çalışma alanıdır.
+NextData, NextLife platformunda veriye erişim, yapılandırılmış veri entegrasyonu, üst veri ve veri yönetişimi için planlanan uygulama çalışma alanıdır.
+
+## Tasarım ve kabul ölçütleri (önerilen)
+
+Veri sahipliğini, şemaları, kalite kontrollerini, kaynak bilgisini ve yetkilere duyarlı veri alışverişini tanımlayın. Hassas verileri en aza indirin ve saklama koşullarını belgeleyin.
 
 ## Mimari
 

@@ -1,10 +1,24 @@
 # NextResult — İnsan Merkezli Sonuç ve Etki Doğrulama
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Yerelleştirme standardı:** İngilizce esas, varsayılan ve yedek dildir; Almanca, Türkçe ve Arapça zorunlu seçilebilir çevirilerdir. Mevcut ek diller korunabilir. Bkz. [HCC politikası](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 **Amaç:** NextResult, NextLife'ta geri bildirimlerin, kararların, görevlerin, projelerin ve katılımcı oylamaların **insanlar üzerinde oluşturduğu gerçek sonuçları değerlendiren, kanıtlarla doğrulayan ve izleyen** uygulama modülü olarak tasarlanacaktır. Temel sorumuz yalnızca “İş yapıldı mı?” değildir: **“İnsanın hayatında ne iyileşti, hakları korundu mu, kim yarar gördü ve kim zarar gördü?”**
 
 **Mevcut durum:** Yalnızca mimari ve belgelendirme hazırdır. Bu depoda çalışan NextResult servisi, API, veritabanı, otomatik değerlendirme veya kurumsal entegrasyon henüz yoktur.
+
+## Depo ve modül bağımlılıkları
+
+- **Bağımsız ürün deposu:** Henüz oluşturulmadı
+- [Framework depo kataloğu](../README.tr.md)
+
+**İlgili modüller ve depolar (tasarım bağlantılarıdır; çalışan entegrasyon kanıtı değildir):**
+
+- **NextVoice** — Henüz oluşturulmadı · [Framework tanımı](../NextVoice/README.tr.md)
+- **NextVote** — Henüz oluşturulmadı · [Framework tanımı](../NextVote/README.tr.md)
+- **NextProject** — Henüz oluşturulmadı · [Framework tanımı](../NextProject/README.tr.md)
+- **NextAudit** — Henüz oluşturulmadı · [Framework tanımı](../NextAudit/README.tr.md)
 
 ## Faaliyet, çıktı ve insani sonuç arasındaki fark
 

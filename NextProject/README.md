@@ -1,8 +1,22 @@
 # NextProject — Institutional Transformation and Project Delivery
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Localization standard:** English is the canonical, default and fallback language; German, Turkish and Arabic are required selectable translations. Existing additional languages may be retained. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 **Purpose:** NextProject is the proposed NextLife application for turning validated, structural needs and stakeholder feedback into accountable institutional transformation projects. It owns the **project lifecycle**, not the intake or routine task queues.
+
+## Repository and module dependencies
+
+- **Independent product repository:** Not yet created
+- [Framework repository catalog](../README.md)
+
+**Related modules and repositories (design references; not proof of runtime integration):**
+
+- **NextVoice** — Not yet created · [Framework specification](../NextVoice/README.md)
+- **NextTask** — Not yet created · [Framework specification](../NextTask/README.md)
+- **NextApproval** — Not yet created · [Framework specification](../NextApproval/README.md)
+- **NextResult** — Not yet created · [Framework specification](../NextResult/README.md)
 
 ## Three impacts of every feedback
 
@@ -72,7 +86,7 @@ Project delivery, completion of internal tasks, and compliance with a timetable 
 
 ## Documentation and status
 
-This README is the authoritative explanation of the `NextProject/` folder. All future subfolders need their own descriptive README and a link from their parent. English is the canonical documentation language; Turkish and German versions are maintained here.
+This README is the authoritative explanation of the `NextProject/` folder. All future subfolders need their own descriptive README and a link from their parent. English is the canonical documentation language; German, Turkish and Arabic versions accompany it.
 
 **Status: proposed architecture and documentation only.** No NextProject service, database, API, authorization rule, NextVoice integration, or automatic feedback-to-task/project creation is implemented in this repository.
 

@@ -1,76 +1,129 @@
 # NextLife
 
-> حالة الترجمة: مسودة بمساعدة الذكاء الاصطناعي، بانتظار مراجعة لغوية بشرية.
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+## دليل مستودعات إطار العمل
+
+يحتفظ إطار العمل بأسماء الوحدات ومسؤولياتها وواجهاتها ومراجع التكامل. يُحفظ التنفيذ والإصدارات والتشغيل في المستودع المستقل لكل منتج. تشير الروابط إلى المستودعات الموجودة؛ وفي حال عدم إنشاء المستودع بعد يُربط بمواصفات إطار العمل فقط.
+
+### المستودعات المستقلة المتحقق منها (3)
+
+- [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper) · [مواصفات إطار العمل](NextDeveloper/README.ar.md)
+- [NextID](https://github.com/human-centered-computing/nextid) · [مواصفات إطار العمل](NextID/README.ar.md)
+- [NextPerson](https://github.com/human-centered-computing/next-person) · [مواصفات إطار العمل](NextPerson/README.ar.md)
+
+### لم يُنشأ المستودع المستقل بعد (28)
+
+- [NextAgora](NextAgora/README.ar.md) — لم يُنشأ بعد
+- [NextCode](NextCode/README.ar.md) — لم يُنشأ بعد
+- [NextContribution](NextContribution/README.ar.md) — لم يُنشأ بعد
+- [NextAI](NextAI/README.ar.md) — لم يُنشأ بعد
+- [NextApproval](NextApproval/README.ar.md) — لم يُنشأ بعد
+- [NextArchive](NextArchive/README.ar.md) — لم يُنشأ بعد
+- [NextAudit](NextAudit/README.ar.md) — لم يُنشأ بعد
+- [NextData](NextData/README.ar.md) — لم يُنشأ بعد
+- [NextDocs](NextDocs/README.ar.md) — لم يُنشأ بعد
+- [NextFlow](NextFlow/README.ar.md) — لم يُنشأ بعد
+- [NextForm](NextForm/README.ar.md) — لم يُنشأ بعد
+- [NextIntegration](NextIntegration/README.ar.md) — لم يُنشأ بعد
+- [NextKnowledge](NextKnowledge/README.ar.md) — لم يُنشأ بعد
+- [NextLog](NextLog/README.ar.md) — لم يُنشأ بعد
+- [NextMessage](NextMessage/README.ar.md) — لم يُنشأ بعد
+- [NextMonitor](NextMonitor/README.ar.md) — لم يُنشأ بعد
+- [NextNotify](NextNotify/README.ar.md) — لم يُنشأ بعد
+- [NextOrg](NextOrg/README.ar.md) — لم يُنشأ بعد
+- [NextProject](NextProject/README.ar.md) — لم يُنشأ بعد
+- [NextReport](NextReport/README.ar.md) — لم يُنشأ بعد
+- [NextResult](NextResult/README.ar.md) — لم يُنشأ بعد
+- [NextRole](NextRole/README.ar.md) — لم يُنشأ بعد
+- [NextSearch](NextSearch/README.ar.md) — لم يُنشأ بعد
+- [NextStorage](NextStorage/README.ar.md) — لم يُنشأ بعد
+- [NextTask](NextTask/README.ar.md) — لم يُنشأ بعد
+- [NextView](NextView/README.ar.md) — لم يُنشأ بعد
+- [NextVoice](NextVoice/README.ar.md) — لم يُنشأ بعد
+- [NextVote](NextVote/README.ar.md) — لم يُنشأ بعد
+
+### مستودعات الأساس المرتبطة
+
+- [NextConfig](https://github.com/human-centered-computing/nextconfig)
+- [NextRoadmap](https://github.com/human-centered-computing/nextroadmap)
 
 ## الرؤية
 
-تهدف NextLife إلى دعم التحول الرقمي المتمحور حول الإنسان بربط الأفراد والمؤسسات والبحوث والخدمات الرقمية المعيارية. تعطي الأولوية للمشاركة والمساءلة وحقوق الإنسان وشفافية المساهمات والمكونات المفتوحة القابلة للتشغيل البيني والتجربة المسؤولة.
+يهدف NextLife إلى دعم التحول الرقمي المتمحور حول الإنسان من خلال الربط بين الأشخاص والمنظمات والبحث والخدمات الرقمية المعيارية. وتُعطي المنصة الأولوية للمشاركة والمساءلة وحقوق الإنسان وشفافية المساهمات والمكونات مفتوحة المصدر القابلة للتشغيل البيني والتجريب المسؤول.
 
-تربط دورة البحث والتطبيق **NextAgora**، حيث تناقش الأفكار وتطور، بـ [Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe)، حيث تستكشف أفكار مختارة في تجارب فكرية سردية. تعاد النتائج إلى NextAgora للنقاش النقدي قبل أوراق البحث أو مقترحات التنفيذ. الخيال يولد أسئلة ولا يقدم إثباتاً تجريبياً.
+تربط حلقة مهمة من البحث إلى التطبيق بين **NextAgora**، حيث تُناقش الأفكار وتُطوّر، و[Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe)، حيث يمكن استكشاف الأفكار المختارة عبر تجارب فكرية سردية. وتعود الرؤى إلى NextAgora للمناقشة النقدية قبل تحويلها إلى أوراق بحثية أو مقترحات تنفيذ. تولّد السيناريوهات الخيالية أسئلة ولا تشكّل دليلًا تجريبيًا.
 
-**التسمية:** NextLife المنصة والمنظومة الرقمية المتمحورة حول الإنسان، و[NextLife Framework](https://github.com/human-centered-computing/nextlife-framework) هذا المستودع للبنية المشتركة ومواصفات الوحدات وقواعد التكامل والبحث والتطبيق. معظم الوحدات مقترحات موثقة وليست برمجيات عاملة.
+**التسمية:** **NextLife** هي المنصة الرقمية والنظام البيئي المتمحوران حول الإنسان؛ أما **[NextLife Framework](https://github.com/human-centered-computing/nextlife-framework)** فهو هذا المستودع للهندسة المشتركة ومواصفات التطبيقات المعيارية واتفاقيات التكامل ومساحات العمل للانتقال من البحث إلى التطبيق. معظم الوحدات حاليًا مقترحات موثقة وليست برمجيات قيد التشغيل.
+
+NextLife مبادرة لمنصة رقمية تتمحور حول الإنسان. يُنظّم التطوير في مساحات عمل معيارية للمشاريع.
 
 ## مساحات عمل المشاريع
 
-- [NextAgora](NextAgora/README.md) · [TR](NextAgora/README.tr.md) · [DE](NextAgora/README.de.md) · [AR](NextAgora/README.ar.md)
-- [NextCode](NextCode/README.md) · [TR](NextCode/README.tr.md) · [DE](NextCode/README.de.md) · [AR](NextCode/README.ar.md)
-- [NextContribution](NextContribution/README.md) · [TR](NextContribution/README.tr.md) · [DE](NextContribution/README.de.md) · [AR](NextContribution/README.ar.md)
+- [NextAgora](NextAgora/README.md) — الأفكار التعاونية والمداولات والبحث الأكاديمي والاستقصاء المتكرر القائم على القصص مع Human-Centered Universe. · [DE](NextAgora/README.de.md) · [TR](NextAgora/README.tr.md) · [AR](NextAgora/README.ar.md)
+- [NextCode](NextCode/README.ar.md) — إدارة الكود دون الاعتماد على مزود بعينه؛ GitHub أولًا ثم الاستمرارية المحلية والتكامل. · [EN](NextCode/README.md) · [DE](NextCode/README.de.md) · [TR](NextCode/README.tr.md)
+- [NextContribution](NextContribution/README.md) — تقدير المساهمات عبر المشاريع وتوثيق أدلتها والتحقق منها. · [DE](NextContribution/README.de.md) · [TR](NextContribution/README.tr.md) · [AR](NextContribution/README.ar.md)
 
-NextAgora للأفكار والنقاش والبحث، NextCode لإدارة المصدر دون الارتباط بمزود، GitHub أولاً، واستمرارية محلية لاحقاً؛ NextContribution للاعتراف بالمساهمات وأدلتها والتحقق منها.
+**حالة الترجمة:** ترجمات README المحدّثة أو المضافة في هذه الجولة مسودات توثيق بمساعدة الذكاء الاصطناعي؛ لم تخضع لمراجعة تحريرية بشرية مستقلة. حُفظت المصادر التاريخية والروابط.
 
-**لغات التوثيق:** الإنجليزية مرجعية، والتركية والألمانية والعربية ترجمات مدعومة.
+**لغات التوثيق:** الإنجليزية (`README.md`) هي اللغة المرجعية والافتراضية والاحتياطية. الألمانية (`README.de.md`) والتركية (`README.tr.md`) والعربية (`README.ar.md`) هي الترجمات القياسية القابلة للاختيار. يجب أن تحافظ الترجمات على نطاق المصدر الإنجليزي وحالة المشروع والأدلة والروابط والقيود. ويمكن الحفاظ على اللغات الإضافية الموجودة في المشاريع. يجب أن تدعم الواجهات العربية الاتجاه من اليمين إلى اليسار. راجع [سياسة اللغة في HCC](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+
+## حدود التنفيذ والتوطين
+
+NextRoadmap مساحة عمل التحليل والتخطيط، بينما ينسق NextDeveloper تسليم البرمجيات المصرح به. ويحتفظ كل منتج مستقل بملكية مصدره وإصداراته وعملياته. راجع [هندسة مصنع البرمجيات](docs/software-factory-architecture.md). اختيار اللغة متطلب للتوثيق والتصميم، وليس دليلًا على نشر تطبيق متعدد اللغات.
 
 ## النواة المشتركة
-- [دليل Core وسياسة التكامل](Core/README.md) · [TR](Core/README.tr.md) · [DE](Core/README.de.md) · [AR](Core/README.ar.md)
+
+- [دليل Core وسياسة التكامل](Core/README.md) · [DE](Core/README.de.md) · [TR](Core/README.tr.md) · [AR](Core/README.ar.md)
 
 ## وحدات التطبيق
 
-المجلدات الـ 28 التالية هياكل توثيق أولية لوحدات NextLife. لم تنقل الشفرة والإعدادات من مستودع NextLife الشخصي إلى مستودع الإطار.
+المجلدات الثمانية والعشرون التالية هياكل توثيقية لوحدات تطبيق NextLife. لم يُرحّل كود التطبيق أو إعداداته من مستودع NextLife الشخصي بعد.
 
-- [NextAI](NextAI/README.md) · [TR](NextAI/README.tr.md) · [DE](NextAI/README.de.md) · [AR](NextAI/README.ar.md)
-- [NextApproval](NextApproval/README.md) · [TR](NextApproval/README.tr.md) · [DE](NextApproval/README.de.md) · [AR](NextApproval/README.ar.md)
-- [NextArchive](NextArchive/README.md) · [TR](NextArchive/README.tr.md) · [DE](NextArchive/README.de.md) · [AR](NextArchive/README.ar.md)
-- [NextAudit](NextAudit/README.md) · [TR](NextAudit/README.tr.md) · [DE](NextAudit/README.de.md) · [AR](NextAudit/README.ar.md)
-- [NextData](NextData/README.md) · [TR](NextData/README.tr.md) · [DE](NextData/README.de.md) · [AR](NextData/README.ar.md)
-- [NextDeveloper](NextDeveloper/README.md) · [TR](NextDeveloper/README.tr.md) · [DE](NextDeveloper/README.de.md) · [AR](NextDeveloper/README.ar.md)
-- [NextDocs](NextDocs/README.md) · [TR](NextDocs/README.tr.md) · [DE](NextDocs/README.de.md) · [AR](NextDocs/README.ar.md)
-- [NextFlow](NextFlow/README.md) · [TR](NextFlow/README.tr.md) · [DE](NextFlow/README.de.md) · [AR](NextFlow/README.ar.md)
-- [NextForm](NextForm/README.md) · [TR](NextForm/README.tr.md) · [DE](NextForm/README.de.md) · [AR](NextForm/README.ar.md)
-- [NextID](NextID/README.md) · [TR](NextID/README.tr.md) · [DE](NextID/README.de.md) · [AR](NextID/README.ar.md)
-- [NextIntegration](NextIntegration/README.md) · [TR](NextIntegration/README.tr.md) · [DE](NextIntegration/README.de.md) · [AR](NextIntegration/README.ar.md)
-- [NextKnowledge](NextKnowledge/README.md) · [TR](NextKnowledge/README.tr.md) · [DE](NextKnowledge/README.de.md) · [AR](NextKnowledge/README.ar.md)
-- [NextLog](NextLog/README.md) · [TR](NextLog/README.tr.md) · [DE](NextLog/README.de.md) · [AR](NextLog/README.ar.md)
-- [NextMessage](NextMessage/README.md) · [TR](NextMessage/README.tr.md) · [DE](NextMessage/README.de.md) · [AR](NextMessage/README.ar.md)
-- [NextMonitor](NextMonitor/README.md) · [TR](NextMonitor/README.tr.md) · [DE](NextMonitor/README.de.md) · [AR](NextMonitor/README.ar.md)
-- [NextNotify](NextNotify/README.md) · [TR](NextNotify/README.tr.md) · [DE](NextNotify/README.de.md) · [AR](NextNotify/README.ar.md)
-- [NextOrg](NextOrg/README.md) · [TR](NextOrg/README.tr.md) · [DE](NextOrg/README.de.md) · [AR](NextOrg/README.ar.md)
-- [NextPerson](NextPerson/README.md) · [TR](NextPerson/README.tr.md) · [DE](NextPerson/README.de.md) · [AR](NextPerson/README.ar.md)
-- [NextProject](NextProject/README.md) · [TR](NextProject/README.tr.md) · [DE](NextProject/README.de.md) · [AR](NextProject/README.ar.md)
-- [NextReport](NextReport/README.md) · [TR](NextReport/README.tr.md) · [DE](NextReport/README.de.md) · [AR](NextReport/README.ar.md)
-- [NextResult](NextResult/README.md) · [TR](NextResult/README.tr.md) · [DE](NextResult/README.de.md) · [AR](NextResult/README.ar.md)
-- [NextRole](NextRole/README.md) · [TR](NextRole/README.tr.md) · [DE](NextRole/README.de.md) · [AR](NextRole/README.ar.md)
-- [NextSearch](NextSearch/README.md) · [TR](NextSearch/README.tr.md) · [DE](NextSearch/README.de.md) · [AR](NextSearch/README.ar.md)
-- [NextStorage](NextStorage/README.md) · [TR](NextStorage/README.tr.md) · [DE](NextStorage/README.de.md) · [AR](NextStorage/README.ar.md)
-- [NextTask](NextTask/README.md) · [TR](NextTask/README.tr.md) · [DE](NextTask/README.de.md) · [AR](NextTask/README.ar.md)
-- [NextView](NextView/README.md) · [TR](NextView/README.tr.md) · [DE](NextView/README.de.md) · [AR](NextView/README.ar.md)
-- [NextVoice](NextVoice/README.md) · [TR](NextVoice/README.tr.md) · [DE](NextVoice/README.de.md) · [AR](NextVoice/README.ar.md)
-- [NextVote](NextVote/README.md) · [TR](NextVote/README.tr.md) · [DE](NextVote/README.de.md) · [AR](NextVote/README.ar.md)
+- [NextAI](NextAI/README.ar.md) · [EN](NextAI/README.md) · [DE](NextAI/README.de.md) · [TR](NextAI/README.tr.md)
+- [NextApproval](NextApproval/README.ar.md) · [EN](NextApproval/README.md) · [DE](NextApproval/README.de.md) · [TR](NextApproval/README.tr.md)
+- [NextArchive](NextArchive/README.ar.md) · [EN](NextArchive/README.md) · [DE](NextArchive/README.de.md) · [TR](NextArchive/README.tr.md)
+- [NextAudit](NextAudit/README.ar.md) · [EN](NextAudit/README.md) · [DE](NextAudit/README.de.md) · [TR](NextAudit/README.tr.md)
+- [NextData](NextData/README.ar.md) · [EN](NextData/README.md) · [DE](NextData/README.de.md) · [TR](NextData/README.tr.md)
+- [NextDeveloper](NextDeveloper/README.ar.md) · [EN](NextDeveloper/README.md) · [DE](NextDeveloper/README.de.md) · [TR](NextDeveloper/README.tr.md) — مصنع برمجيات مستقل مخطط له يجمع الإنسان والذكاء الاصطناعي.
+- [NextDocs](NextDocs/README.ar.md) · [EN](NextDocs/README.md) · [DE](NextDocs/README.de.md) · [TR](NextDocs/README.tr.md)
+- [NextFlow](NextFlow/README.ar.md) · [EN](NextFlow/README.md) · [DE](NextFlow/README.de.md) · [TR](NextFlow/README.tr.md)
+- [NextForm](NextForm/README.ar.md) · [EN](NextForm/README.md) · [DE](NextForm/README.de.md) · [TR](NextForm/README.tr.md)
+- [NextID](NextID/README.ar.md) · [EN](NextID/README.md) · [DE](NextID/README.de.md) · [TR](NextID/README.tr.md)
+- [NextIntegration](NextIntegration/README.ar.md) · [EN](NextIntegration/README.md) · [DE](NextIntegration/README.de.md) · [TR](NextIntegration/README.tr.md)
+- [NextKnowledge](NextKnowledge/README.ar.md) · [EN](NextKnowledge/README.md) · [DE](NextKnowledge/README.de.md) · [TR](NextKnowledge/README.tr.md)
+- [NextLog](NextLog/README.ar.md) · [EN](NextLog/README.md) · [DE](NextLog/README.de.md) · [TR](NextLog/README.tr.md)
+- [NextMessage](NextMessage/README.ar.md) · [EN](NextMessage/README.md) · [DE](NextMessage/README.de.md) · [TR](NextMessage/README.tr.md)
+- [NextMonitor](NextMonitor/README.ar.md) · [EN](NextMonitor/README.md) · [DE](NextMonitor/README.de.md) · [TR](NextMonitor/README.tr.md)
+- [NextNotify](NextNotify/README.ar.md) · [EN](NextNotify/README.md) · [DE](NextNotify/README.de.md) · [TR](NextNotify/README.tr.md)
+- [NextOrg](NextOrg/README.ar.md) · [EN](NextOrg/README.md) · [DE](NextOrg/README.de.md) · [TR](NextOrg/README.tr.md)
+- [NextPerson](NextPerson/README.ar.md) · [EN](NextPerson/README.md) · [DE](NextPerson/README.de.md) · [TR](NextPerson/README.tr.md) — إدارة مستقلة لمعلومات الأشخاص وتكامل مصرح به مع NextID والخدمات المصدرية.
+- [NextProject](NextProject/README.md) — مشاريع التحول المؤسسي الناشئة عن الملاحظات المقيّمة. · [DE](NextProject/README.de.md) · [TR](NextProject/README.tr.md) · [AR](NextProject/README.ar.md)
+- [NextReport](NextReport/README.ar.md) · [EN](NextReport/README.md) · [DE](NextReport/README.de.md) · [TR](NextReport/README.tr.md)
+- [NextResult](NextResult/README.md) — التحقق من النتائج والأثر المتمحور حول الإنسان استنادًا إلى الأدلة. · [DE](NextResult/README.de.md) · [TR](NextResult/README.tr.md) · [AR](NextResult/README.ar.md)
+- [NextRole](NextRole/README.ar.md) · [EN](NextRole/README.md) · [DE](NextRole/README.de.md) · [TR](NextRole/README.tr.md)
+- [NextSearch](NextSearch/README.ar.md) · [EN](NextSearch/README.md) · [DE](NextSearch/README.de.md) · [TR](NextSearch/README.tr.md)
+- [NextStorage](NextStorage/README.ar.md) · [EN](NextStorage/README.md) · [DE](NextStorage/README.de.md) · [TR](NextStorage/README.tr.md)
+- [NextTask](NextTask/README.ar.md) · [EN](NextTask/README.md) · [DE](NextTask/README.de.md) · [TR](NextTask/README.tr.md)
+- [NextView](NextView/README.ar.md) · [EN](NextView/README.md) · [DE](NextView/README.de.md) · [TR](NextView/README.tr.md)
+- [NextVoice](NextVoice/README.md) — المشكلات والمقترحات الفردية وقياس النتائج المتمحورة حول الإنسان. · [DE](NextVoice/README.de.md) · [TR](NextVoice/README.tr.md) · [AR](NextVoice/README.ar.md)
+- [NextVote](NextVote/README.md) — جمع المعلومات الجماعية والتصويت المصرح به. · [DE](NextVote/README.de.md) · [TR](NextVote/README.tr.md) · [AR](NextVote/README.ar.md)
 
-NextDeveloper مصنع برمجيات بشري-آلي مستقل مخطط؛ NextProject مشاريع التحول المؤسسي الناتجة عن التقييم؛ NextResult التحقق من النتائج والأثر البشري بالأدلة؛ NextVoice مشكلات ومقترحات الأفراد وقياس تجربتهم؛ NextVote جمع المعلومات الجماعية والتصويت المصرح به.
+## نموذج الانتقال من الملاحظات إلى الأثر
 
-## نموذج الملاحظات والأثر
-
-تقيّم كل ملاحظة وفق ثلاثة آثار: **(1) رد معلل**، **(2) مهمة تشغيلية داخلية في [NextTask](NextTask/README.md)** عند الحاجة، **(3) مشروع تحول بنيوي في [NextProject](NextProject/README.md)** عند التبرير والتفويض. يسجل كل تقييم بما في ذلك سبب عدم إنشاء مهمة أو مشروع؛ التنفيذ ليس نتيجة تلقائية لكل ملاحظة. [NextResult](NextResult/README.md) وحدة مشتركة مقترحة للتحقق من النتائج البشرية والحقوق والآثار السلبية بعد التدخل. [NextVoice](NextVoice/README.md) هيكل توثيق لملاحظات الأفراد وبيانات تجربة الإنسان قبل التدخل وبعده؛ [NextVote](NextVote/README.md) لاستطلاعات المجموعة وجمع المعلومات والتصويت المعتمد. يجمع [NextResult](NextResult/EVALUATION_ALGORITHM.md) المدخلات التي جمعت قانونياً مع الأدلة المؤسسية بخوارزمية مساعدة بالذكاء الاصطناعي تخضع لتقييم مستمر وموافقة بشرية. لا خدمة منفذة ولا خوارزمية أثر متحقق منها.
+تُقيّم كل ملاحظة من حيث ثلاثة آثار: **(1) رد مسبب**، و**(2) مهمة تشغيلية داخلية في [NextTask](NextTask/README.ar.md)** عند الحاجة، و**(3) مشروع تحول هيكلي في [NextProject](NextProject/README.md)** عندما يكون مبررًا ومصرحًا به. ويُسجل كل تقييم، بما في ذلك أسباب عدم إنشاء مهمة أو مشروع. تنفيذ المشروع ليس نتيجة تلقائية لكل ملاحظة. [NextResult](NextResult/README.md) هو الوحدة المشتركة المقترحة للتحقق من النتائج البشرية الفعلية وضمانات الحقوق والآثار السلبية بعد التدخلات ذات الصلة. يتضمن [NextVoice](NextVoice/README.md) الآن **هيكلًا توثيقيًا** للملاحظات الفردية **وبيانات التجربة المتمحورة حول الإنسان قبل التدخل وبعده**؛ وصُمم [NextVote](NextVote/README.md) من أجل **الاستبيانات الجماعية وجمع المعلومات والتصويت المصرح به**. سيجمع [NextResult](NextResult/EVALUATION_ALGORITHM.md) هذه المدخلات التي جُمعت قانونيًا مع الأدلة المؤسسية باستخدام **خوارزمية مدعومة بالذكاء الاصطناعي ومعتمدة من البشر** تُقيّم باستمرار. لم تُنفذ أي خدمة أو خوارزمية أثر متحقق منها.
 
 ## الترخيص
-NextLife مرخصة بموجب **AGPL-3.0**؛ انظر [LICENSE](LICENSE). تقبل المساهمات تحت الترخيص ذاته.
 
-## النسب وأصل المشروع
+يخضع NextLife لترخيص **GNU Affero General Public License v3.0 (AGPL-3.0)**. راجع `LICENSE`.
+
+تُقبل المساهمات بموجب الترخيص نفسه.
+
+## إسناد الفضل وأصل المشروع
+
 - [مفهوم التأسيس وسجل الأصل](docs/attribution/ORIGIN.md)
-- [المساهمون المتحقق منهم والاعتراف بالمساهمات](docs/attribution/CONTRIBUTORS.md)
-- [سياسة النسب والفهرس](docs/attribution/README.md)
+- [المساهمون المتحقق منهم وإسناد الفضل للمساهمات](docs/attribution/CONTRIBUTORS.md)
+- [سياسة إسناد الفضل وفهرس الوثائق](docs/attribution/README.md) · [DE](docs/attribution/README.de.md) · [TR](docs/attribution/README.tr.md) · [AR](docs/attribution/README.ar.md)
 - [الاستشهاد بـ NextLife](CITATION.cff)
 
-الاعتراف بالتأسيس منفصل عن تأليف المساهمين اللاحقين وحقوقهم؛ راجع السجلات للأدلة والحدود.
+تقدير دور المؤسس منفصل عن التأليف وحقوق المساهمين اللاحقين. راجع السجلات المرتبطة للأدلة والقيود.

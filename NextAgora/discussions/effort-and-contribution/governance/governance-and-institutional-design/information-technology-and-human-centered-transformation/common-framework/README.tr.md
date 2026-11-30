@@ -1,6 +1,8 @@
 # Ortak Kurumsal Çerçeve
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Yerelleştirme standardı:** İngilizce esas, varsayılan ve yedek dildir; Almanca, Türkçe ve Arapça zorunlu seçilebilir çevirilerdir. Mevcut ek diller korunabilir. Bkz. [HCC politikası](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 Bu klasör, **Bilişim ve İnsan Merkezli Dönüşüm** yaklaşımının Koordinatörlük, Başkanlık ve Bakanlık gibi farklı kurumsal ölçeklerde değişmeden korunması gereken ortak ilkelerini geliştirir.
 

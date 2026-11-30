@@ -1,10 +1,27 @@
 # NextData
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Localization standard:** English is the canonical, default and fallback language; German, Turkish and Arabic are required selectable translations. Existing additional languages may be retained. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+
+## Repository and module dependencies
+
+- **Independent product repository:** Not yet created
+- [Framework repository catalog](../README.md)
+
+**Related modules and repositories (design references; not proof of runtime integration):**
+
+- **NextIntegration** — Not yet created · [Framework specification](../NextIntegration/README.md)
+- **NextRole** — Not yet created · [Framework specification](../NextRole/README.md)
+- **NextAudit** — Not yet created · [Framework specification](../NextAudit/README.md)
 
 ## Purpose
 
 NextData is the NextLife application workspace for data access, structured data integration, metadata, and governance.
+
+## Design and acceptance criteria (proposed)
+
+Define data ownership, schemas, quality checks, provenance, and permission-aware exchange. Minimize sensitive data and document retention.
 
 ## Architecture
 

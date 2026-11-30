@@ -1,10 +1,28 @@
 # NextMessage
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Localization standard:** English is the canonical, default and fallback language; German, Turkish and Arabic are required selectable translations. Existing additional languages may be retained. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+
+## Repository and module dependencies
+
+- **Independent product repository:** Not yet created
+- [Framework repository catalog](../README.md)
+
+**Related modules and repositories (design references; not proof of runtime integration):**
+
+- [NextID](https://github.com/human-centered-computing/nextid) · [Framework specification](../NextID/README.md)
+- **NextRole** — Not yet created · [Framework specification](../NextRole/README.md)
+- **NextOrg** — Not yet created · [Framework specification](../NextOrg/README.md)
+- **NextNotify** — Not yet created · [Framework specification](../NextNotify/README.md)
 
 ## Purpose
 
 NextMessage is the NextLife application workspace for in-platform messaging, conversations, and communication services.
+
+## Design and acceptance criteria (proposed)
+
+Specify sender and recipient authorization, conversation access, retention, delivery status and user control over communications.
 
 ## Architecture
 

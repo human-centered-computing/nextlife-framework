@@ -1,8 +1,22 @@
 # NextProject — Institutionelle Transformation und Projektsteuerung
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Lokalisierungsstandard:** Englisch ist die maßgebliche Standard- und Ausweichsprache; Deutsch, Türkisch und Arabisch sind obligatorische auswählbare Übersetzungen. Bestehende zusätzliche Sprachen können beibehalten werden. Siehe [HCC-Richtlinie](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 **Zweck:** NextProject ist ein geplantes NextLife-Modul, das begründete strukturelle Bedürfnisse und Rückmeldungen in verantwortungsvoll gesteuerte **institutionelle Transformationsprojekte** überführt und deren Wirkung bewertet. Es verwaltet den **Projektlebenszyklus**, nicht die Sammlung von Rückmeldungen oder gewöhnliche Aufgabenlisten.
+
+## Repository und Modulabhängigkeiten
+
+- **Eigenständiges Produkt-Repository:** Noch nicht erstellt
+- [Framework-Repository-Katalog](../README.de.md)
+
+**Verbundene Module und Repositories (Entwurfsreferenzen, kein Nachweis laufender Integrationen):**
+
+- **NextVoice** — Noch nicht erstellt · [Framework-Spezifikation](../NextVoice/README.de.md)
+- **NextTask** — Noch nicht erstellt · [Framework-Spezifikation](../NextTask/README.de.md)
+- **NextApproval** — Noch nicht erstellt · [Framework-Spezifikation](../NextApproval/README.de.md)
+- **NextResult** — Noch nicht erstellt · [Framework-Spezifikation](../NextResult/README.de.md)
 
 ## Drei Wirkungsdimensionen jeder Rückmeldung
 
@@ -70,7 +84,7 @@ Die Fertigstellung von Projekten, Aufgaben oder Meilensteinen ist **kein Beweis 
 
 ## Dokumentation und aktueller Stand
 
-Diese README erklärt den Zweck von `NextProject/`. Jeder künftige Unterordner erhält eine eigene erklärende README sowie einen Link aus der übergeordneten README. Englisch ist die maßgebliche Dokumentationssprache; türkische und deutsche Fassungen werden hier gepflegt.
+Diese README erklärt den Zweck von `NextProject/`. Jeder künftige Unterordner erhält eine eigene erklärende README sowie einen Link aus der übergeordneten README. Englisch ist die maßgebliche Dokumentationssprache; deutsche, türkische und arabische Fassungen werden hier gepflegt.
 
 **Status: Nur Konzept und Dokumentation.** Es gibt in diesem Repository noch keinen NextProject-Dienst, keine Datenbank, keine API, keine Live-Integration zu NextVoice und keine automatische Erzeugung von Aufgaben oder Projekten.
 

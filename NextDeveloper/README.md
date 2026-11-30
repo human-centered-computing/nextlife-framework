@@ -1,6 +1,23 @@
 # NextDeveloper
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Localization standard:** English is the canonical and fallback language; German, Turkish and Arabic are selectable translations. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+
+## Repository and module dependencies
+
+- **Independent product repository:** [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper)
+- [Framework repository catalog](../README.md)
+
+**Related modules and repositories (design references; not proof of runtime integration):**
+
+- **NextCode** — Not yet created · [Framework specification](../NextCode/README.md)
+- **NextAI** — Not yet created · [Framework specification](../NextAI/README.md)
+- **NextProject** — Not yet created · [Framework specification](../NextProject/README.md)
+- **NextContribution** — Not yet created · [Framework specification](../NextContribution/README.md)
+- **NextAudit** — Not yet created · [Framework specification](../NextAudit/README.md)
+- **NextResult** — Not yet created · [Framework specification](../NextResult/README.md)
+- [NextRoadmap](https://github.com/human-centered-computing/nextroadmap)
 
 ## Purpose
 

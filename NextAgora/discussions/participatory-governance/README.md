@@ -1,6 +1,8 @@
 # Participatory Governance
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Localization standard:** English is the canonical, default and fallback language; German, Turkish and Arabic are required selectable translations. Existing additional languages may be retained. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 **Discussion topic:** How can individuals take part in institutional governance, influence decisions and verify that their participation leads to real improvements?
 
@@ -76,7 +78,7 @@ The completion of a NextVoice response, a NextTask assignment, a NextVote consul
 
 ## Documentation and attribution
 
-Every future subfolder must include a descriptive `README.md` and a link from this README. English is the canonical documentation language; maintain `README.tr.md` and `README.de.md` as translations. Record meaningful human contributions and AI assistance separately; see [NextContribution](../../../NextContribution/README.md). Do not include identifiable feedback, confidential ballots or other private material in this public discussion without authorization.
+Every future subfolder must include a descriptive `README.md` and a link from this README. English is the canonical documentation language; maintain `README.de.md`, `README.tr.md` and `README.ar.md` as translations. Record meaningful human contributions and AI assistance separately; see [NextContribution](../../../NextContribution/README.md). Do not include identifiable feedback, confidential ballots or other private material in this public discussion without authorization.
 
 **Maintainers / participants:** Not yet assigned.
 

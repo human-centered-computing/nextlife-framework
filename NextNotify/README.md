@@ -1,10 +1,27 @@
 # NextNotify
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Localization standard:** English is the canonical, default and fallback language; German, Turkish and Arabic are required selectable translations. Existing additional languages may be retained. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+
+## Repository and module dependencies
+
+- **Independent product repository:** Not yet created
+- [Framework repository catalog](../README.md)
+
+**Related modules and repositories (design references; not proof of runtime integration):**
+
+- **NextIntegration** — Not yet created · [Framework specification](../NextIntegration/README.md)
+- **NextMessage** — Not yet created · [Framework specification](../NextMessage/README.md)
+- [NextID](https://github.com/human-centered-computing/nextid) · [Framework specification](../NextID/README.md)
 
 ## Purpose
 
 NextNotify is the NextLife application workspace for event-triggered alerts, notices, and delivery preferences.
+
+## Design and acceptance criteria (proposed)
+
+Specify event sources, communication channels, consent, delivery preferences, retries and accessibility. Avoid unnecessary or misleading alerts.
 
 ## Architecture
 

@@ -1,6 +1,8 @@
 # Emek ve Katkı
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Yerelleştirme standardı:** İngilizce esas, varsayılan ve yedek dildir; Almanca, Türkçe ve Arapça zorunlu seçilebilir çevirilerdir. Mevcut ek diller korunabilir. Bkz. [HCC politikası](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 **Durum:** Başlangıç aşamasındaki konu tartışmasıdır; herhangi bir teknolojik sistem veya onay politikası henüz uygulanmamıştır.
 
@@ -81,6 +83,6 @@ Bu konuyla ilişkili hikâyeler, emek ve katkının görünürlüğünü, anlam�
 
 ## Belgelendirme standardı
 
-Her alt klasörün **Türkçe, İngilizce ve Almanca README** dosyaları bulunur. README; amaç, sorular, içerik türleri, sorumlular ve bağlantıları açıklar. Dosya adları İngilizce ve küçük harfli olur. Tartışma kayıtlarında kaynaklar, katkılar, karşı görüşler, karar gerekçeleri ve tarihler tutulur. Sorumlular teyit edilmeden isim atanmaz. Kişisel veriler korunur; insan emeği ve yapay zekâ desteği ayrı kaydedilir.
+Her alt klasörün **İngilizce, Almanca, Türkçe ve Arapça README** dosyaları bulunur. README; amaç, sorular, içerik türleri, sorumlular ve bağlantıları açıklar. Dosya adları İngilizce ve küçük harfli olur. Tartışma kayıtlarında kaynaklar, katkılar, karşı görüşler, karar gerekçeleri ve tarihler tutulur. Sorumlular teyit edilmeden isim atanmaz. Kişisel veriler korunur; insan emeği ve yapay zekâ desteği ayrı kaydedilir.
 
 [Tartışmalar](../README.tr.md) · [NextAgora](../../README.tr.md)

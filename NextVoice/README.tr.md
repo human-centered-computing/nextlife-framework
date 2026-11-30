@@ -1,10 +1,24 @@
 # NextVoice — Bireysel Katılım ve İnsan Merkezli Ölçüm Verileri
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Yerelleştirme standardı:** İngilizce esas, varsayılan ve yedek dildir; Almanca, Türkçe ve Arapça zorunlu seçilebilir çevirilerdir. Mevcut ek diller korunabilir. Bkz. [HCC politikası](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 **Amaç:** NextVoice, bireylerin yalnızca sorun, şikâyet, fikir, itiraz ve çözüm önerilerini değil, **kurumsal müdahalelerin insan yaşamını ne ölçüde değiştirdiğini araştırmaya yarayan verileri** de iletebileceği NextLife uygulaması olarak planlanır.
 
 **Durum:** Bu depoda henüz çalışan NextVoice yazılımı, veri tabanı, API veya NextResult entegrasyonu yoktur; bu dosya uygulama tasarımıdır.
+
+## Depo ve modül bağımlılıkları
+
+- **Bağımsız ürün deposu:** Henüz oluşturulmadı
+- [Framework depo kataloğu](../README.tr.md)
+
+**İlgili modüller ve depolar (tasarım bağlantılarıdır; çalışan entegrasyon kanıtı değildir):**
+
+- **NextForm** — Henüz oluşturulmadı · [Framework tanımı](../NextForm/README.tr.md)
+- **NextTask** — Henüz oluşturulmadı · [Framework tanımı](../NextTask/README.tr.md)
+- **NextProject** — Henüz oluşturulmadı · [Framework tanımı](../NextProject/README.tr.md)
+- **NextResult** — Henüz oluşturulmadı · [Framework tanımı](../NextResult/README.tr.md)
 
 ## NextVoice'un iki temel işlevi
 

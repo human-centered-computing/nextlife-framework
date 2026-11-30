@@ -1,9 +1,9 @@
 # الحوكمة والتصميم المؤسسي
 
-> حالة الترجمة: مسودة بمساعدة الذكاء الاصطناعي، بانتظار مراجعة لغوية بشرية.
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+> **معيار التوطين:** الإنجليزية هي اللغة المرجعية والافتراضية والاحتياطية؛ والألمانية والتركية والعربية ترجمات إلزامية قابلة للاختيار. يجوز الاحتفاظ باللغات الإضافية الموجودة. راجع [سياسة HCC](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
-مساحة نقاش للهياكل المؤسسية المتمحورة حول الإنسان والتفويض وحدود السلطة والمشاركة والمساءلة والإشراف.
+مساحة عمل لمناقشة الهياكل المؤسسية المتمحورة حول الإنسان، والولايات وحدود الصلاحيات والمشاركة والمساءلة والإشراف.
 
-موضوع فرعي: [تقنية المعلومات والتحول المتمحور حول الإنسان](information-technology-and-human-centered-transformation/README.md)
+موضوع فرعي: [تكنولوجيا المعلومات والتحول المتمحور حول الإنسان](information-technology-and-human-centered-transformation/README.md)

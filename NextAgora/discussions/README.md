@@ -1,6 +1,8 @@
 # Discussions and deliberation
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Localization standard:** English is the canonical, default and fallback language; German, Turkish and Arabic are required selectable translations. Existing additional languages may be retained. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 Record arguments, counterarguments, evidence, stakeholder positions, unresolved questions, and decisions. Link each discussion to a proposal; maintain dissent rather than rewriting history.
 
@@ -12,9 +14,9 @@ Each topic and subtopic must have a descriptive README explaining its purpose, r
 
 ### Topic directory
 
-- [Effort and Contribution](effort-and-contribution/README.md) — recognition, traceability, evidence, approval, record integrity and governance of human and AI-assisted contributions. [TR](effort-and-contribution/README.tr.md) · [DE](effort-and-contribution/README.de.md)
-- [Participatory Governance](participatory-governance/README.md) — individual participation in governance via planned NextVoice feedback and NextVote decision processes; traceability from information to tasks and institutional projects. [TR](participatory-governance/README.tr.md) · [DE](participatory-governance/README.de.md)
-- [Human-Centered Impact Assessment](human-centered-impact-assessment/README.md) — evaluate actual benefits, rights, fairness, harms and long-term outcomes of feedback, tasks, projects and votes. [TR](human-centered-impact-assessment/README.tr.md) · [DE](human-centered-impact-assessment/README.de.md)
+- [Effort and Contribution](effort-and-contribution/README.md) — recognition, traceability, evidence, approval, record integrity and governance of human and AI-assisted contributions. [TR](effort-and-contribution/README.tr.md) · [DE](effort-and-contribution/README.de.md) · [AR](effort-and-contribution/README.ar.md)
+- [Participatory Governance](participatory-governance/README.md) — individual participation in governance via planned NextVoice feedback and NextVote decision processes; traceability from information to tasks and institutional projects. [TR](participatory-governance/README.tr.md) · [DE](participatory-governance/README.de.md) · [AR](participatory-governance/README.ar.md)
+- [Human-Centered Impact Assessment](human-centered-impact-assessment/README.md) — evaluate actual benefits, rights, fairness, harms and long-term outcomes of feedback, tasks, projects and votes. [TR](human-centered-impact-assessment/README.tr.md) · [DE](human-centered-impact-assessment/README.de.md) · [AR](human-centered-impact-assessment/README.ar.md)
 
 [Back to NextAgora](../README.md)
 

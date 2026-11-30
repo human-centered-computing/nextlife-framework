@@ -1,11 +1,60 @@
 # NextContribution
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
-> Diese Zusammenfassung ist ein noch zu prüfender Übersetzungsentwurf, keine vollständige Übersetzung. Maßgeblich für Details und Abnahmekriterien ist die [englische Quelle](README.md).
+> **Lokalisierungsstandard:** Englisch ist die maßgebliche Standard- und Ausweichsprache; Deutsch, Türkisch und Arabisch sind obligatorische auswählbare Übersetzungen. Bestehende zusätzliche Sprachen können beibehalten werden. Siehe [HCC-Richtlinie](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
-Jeder Aufwand sichtbar, jeder Beitrag wertgeschätzt. NextLife-Initiative zur Erfassung, Prüfung, Zuordnung und Anerkennung von Entwicklung, Ideen, Architektur, Forschung, Publikationen, Design, Übersetzung, Redaktion, Tests und Review; Uploader ist nicht zwangsläufig Autor. Geplant: anbieterneutrales Register, GitHub/GitLab/institutionelle Quellen, PostgreSQL mit Zugriff und Audit-Historie, geprüfte Erklärungen und nachvollziehbare Korrekturen; Blockchain nur für genehmigte Hashes/Zeitstempel, keine sensiblen Daten on-chain. Beiträge gehen über Commits hinaus, Gründung/Autorenschaft/Wartung getrennt; Datenschutz, Rechenschaft und Unabhängigkeit. Roadmap: Datenmodell/Review, GitHub-Pilot, HCU-Attributionsregister, lokales GitLab, Integritätsanker bewerten. NextDeveloper liefert überprüfte menschliche und KI-unterstützte Beiträge; kein paralleles Ledger oder automatisches Ranking. NextResult misst Nutzen getrennt. Kein Dienst, Datenbank oder Blockchain umgesetzt.
+**Jede Anstrengung sichtbar. Jeder Beitrag gewürdigt.**
 
-## Verweise aus dem Original
+NextContribution ist eine NextLife-Initiative zur Erfassung, Verifizierung, Zuordnung und angemessenen Anerkennung menschlicher Beiträge über Projekte hinweg. Sie soll innerhalb von NextLife beginnen und schließlich als unabhängiger Dienst bereitstellbar sein.
 
-- [docs/attribution](../docs/attribution/README.md)
+## Repository und Modulabhängigkeiten
+
+- **Eigenständiges Produkt-Repository:** Noch nicht erstellt
+- [Framework-Repository-Katalog](../README.de.md)
+
+**Verbundene Module und Repositories (Entwurfsreferenzen, kein Nachweis laufender Integrationen):**
+
+- [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper) · [Framework-Spezifikation](../NextDeveloper/README.de.md)
+- **NextCode** — Noch nicht erstellt · [Framework-Spezifikation](../NextCode/README.de.md)
+- **NextAudit** — Noch nicht erstellt · [Framework-Spezifikation](../NextAudit/README.de.md)
+- **NextResult** — Noch nicht erstellt · [Framework-Spezifikation](../NextResult/README.de.md)
+- [NextID](https://github.com/human-centered-computing/nextid) · [Framework-Spezifikation](../NextID/README.de.md)
+
+## Umfang
+
+Beiträge können Softwareentwicklung, Ideen, Architektur, Forschung, wissenschaftliche Arbeit, Buch- und Inhaltsautorschaft, Design, Übersetzung, Redaktion, Tests und Reviews umfassen. Wer eine Datei auf GitHub oder GitLab hochlädt, ist nicht unbedingt ihr Autor.
+
+## Vorgeschlagene Architektur — noch nicht implementiert
+
+- **Beitragsdienst:** Anbieterunabhängiges Register für Projekte, Menschen, Rollen, Belege und geprüfte Beiträge.
+- **Quellen:** GitHub, selbst gehostetes GitLab und gegebenenfalls andere Projekt- oder Institutionssysteme.
+- **Führendes System:** Vorgeschlagene PostgreSQL-Datenbank mit Zugriffskontrollen und Audit-Historie.
+- **Prüfung:** Beitragserklärungen und Belege werden von befugten Prüfern geprüft. Korrekturen und Streitfälle erfordern nachvollziehbare Entscheidungen.
+- **Künftige Blockchain-Verifizierung:** Hashes freigegebener Datensätze und Verifizierungszeitstempel können auf einer Blockchain verankert werden. Vertrauliche Inhalte und personenbezogene Daten dürfen nicht direkt auf die Blockchain geschrieben werden.
+
+## Grundsätze
+
+1. **Anerkennung:** Sinnvolle Arbeit geht über Code-Commits hinaus.
+2. **Evidenzbasierte Anerkennung:** Versionshistorie kann Zuordnung stützen, begründet aber allein keine konzeptionelle Autorschaft oder rechtliches Eigentum.
+3. **Getrennte Rollen:** Initiatoren, Autoren, Maintainer und spätere Mitwirkende werden getrennt erfasst.
+4. **Datenschutz:** Beitragsdatensätze privater Projekte werden nicht automatisch veröffentlicht.
+5. **Rechenschaft:** Korrekturen hinterlassen einen verständlichen, prüfbaren Verlauf.
+6. **Unabhängigkeit:** Das Beitragssystem darf nicht von einem einzigen Code-Hosting-Anbieter abhängig sein.
+
+## Erster Fahrplan
+
+1. Beitragsdatenmodell und Erklärungs-/Prüfablauf in NextLife definieren.
+2. GitHub-Integration und Erstellung geprüfter Beitragsübersichten prototypisieren.
+3. Mit dem vorhandenen Autorenregister auf Story-Ebene im Human-Centered Universe abstimmen.
+4. Lokale GitLab-Integration hinzufügen; Blockchain-Verankerung zur Integritätssicherung später evaluieren.
+
+## Bestehende Aufzeichnungen
+
+NextLife bewahrt erste Ursprungs- und Beitragsdokumente bereits unter [docs/attribution](../docs/attribution/README.md) auf. NextContribution ergänzt diese Aufzeichnungen, statt sie stillschweigend zu überschreiben.
+
+**Status:** Nur Projektarbeitsbereich und Dokumentation. Kein Dienst, keine Datenbank, Automatisierung oder Blockchain-Integration wurde bereitgestellt.
+
+## NextDeveloper-Integration
+
+Die Software-Factory erfasst menschliche, KI-unterstützte und unabhängig verifizierte Beiträge, kein konkurrierendes separates Beitragsregister. Technische, gestalterische, Wissens-, Zusammenarbeits-, Nachhaltigkeits- und menschliche Wirkungsnachweise erfassen; Zuordnung von Upload-Identität unterscheiden. Mitwirkende können Bewertungen einsehen und anfechten. Keine automatische Rangliste oder folgenreiche Personalentscheidung allein auf Grundlage von Telemetrie. GitHub ist der erste Quelladapter; lokale Adapter werden später bewertet.

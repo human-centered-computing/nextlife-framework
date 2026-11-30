@@ -1,6 +1,52 @@
 # NextLife
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+## Framework depo kataloğu
+
+Framework modül adlarını, sorumluluklarını, arayüzlerini ve entegrasyon bağlantılarını korur. Her ürünün kaynak kodu, sürümleri ve işletimi kendi bağımsız deposunda yer alır. Aşağıdaki bağlantılar mevcut bağımsız depoları gösterir; henüz açılmamış depolar için yalnızca Framework tanımı gösterilir.
+
+### Doğrulanmış bağımsız depolar (3)
+
+- [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper) · [Framework tanımı](NextDeveloper/README.tr.md)
+- [NextID](https://github.com/human-centered-computing/nextid) · [Framework tanımı](NextID/README.tr.md)
+- [NextPerson](https://github.com/human-centered-computing/next-person) · [Framework tanımı](NextPerson/README.tr.md)
+
+### Bağımsız deposu henüz oluşturulmadı (28)
+
+- [NextAgora](NextAgora/README.tr.md) — Henüz oluşturulmadı
+- [NextCode](NextCode/README.tr.md) — Henüz oluşturulmadı
+- [NextContribution](NextContribution/README.tr.md) — Henüz oluşturulmadı
+- [NextAI](NextAI/README.tr.md) — Henüz oluşturulmadı
+- [NextApproval](NextApproval/README.tr.md) — Henüz oluşturulmadı
+- [NextArchive](NextArchive/README.tr.md) — Henüz oluşturulmadı
+- [NextAudit](NextAudit/README.tr.md) — Henüz oluşturulmadı
+- [NextData](NextData/README.tr.md) — Henüz oluşturulmadı
+- [NextDocs](NextDocs/README.tr.md) — Henüz oluşturulmadı
+- [NextFlow](NextFlow/README.tr.md) — Henüz oluşturulmadı
+- [NextForm](NextForm/README.tr.md) — Henüz oluşturulmadı
+- [NextIntegration](NextIntegration/README.tr.md) — Henüz oluşturulmadı
+- [NextKnowledge](NextKnowledge/README.tr.md) — Henüz oluşturulmadı
+- [NextLog](NextLog/README.tr.md) — Henüz oluşturulmadı
+- [NextMessage](NextMessage/README.tr.md) — Henüz oluşturulmadı
+- [NextMonitor](NextMonitor/README.tr.md) — Henüz oluşturulmadı
+- [NextNotify](NextNotify/README.tr.md) — Henüz oluşturulmadı
+- [NextOrg](NextOrg/README.tr.md) — Henüz oluşturulmadı
+- [NextProject](NextProject/README.tr.md) — Henüz oluşturulmadı
+- [NextReport](NextReport/README.tr.md) — Henüz oluşturulmadı
+- [NextResult](NextResult/README.tr.md) — Henüz oluşturulmadı
+- [NextRole](NextRole/README.tr.md) — Henüz oluşturulmadı
+- [NextSearch](NextSearch/README.tr.md) — Henüz oluşturulmadı
+- [NextStorage](NextStorage/README.tr.md) — Henüz oluşturulmadı
+- [NextTask](NextTask/README.tr.md) — Henüz oluşturulmadı
+- [NextView](NextView/README.tr.md) — Henüz oluşturulmadı
+- [NextVoice](NextVoice/README.tr.md) — Henüz oluşturulmadı
+- [NextVote](NextVote/README.tr.md) — Henüz oluşturulmadı
+
+### İlgili temel depolar
+
+- [NextConfig](https://github.com/human-centered-computing/nextconfig)
+- [NextRoadmap](https://github.com/human-centered-computing/nextroadmap)
 
 ## Vizyon
 
@@ -12,43 +58,43 @@ NextLife; insanları, kurumları, araştırmaları ve modüler dijital hizmetler
 
 ## Çalışma alanları
 
-- [NextAgora](NextAgora/README.tr.md) — fikirler, tartışmalar, makaleler ve projeler.
-- [NextCode](NextCode/README.md) — sağlayıcıdan bağımsız kod yönetimi; önce GitHub, sonra yerel çalışma ve entegrasyon. [TR](NextCode/README.tr.md)
-- [NextContribution](NextContribution/README.tr.md) — emek ve katkıların kayıt altına alınması.
-- [Core](Core/README.tr.md) — ortak çekirdek bileşenlerin kataloğu.
+- [NextAgora](NextAgora/README.tr.md) — fikirler, tartışmalar, makaleler ve projeler. · [EN](NextAgora/README.md) · [DE](NextAgora/README.de.md) · [AR](NextAgora/README.ar.md)
+- [NextCode](NextCode/README.tr.md) · [EN](NextCode/README.md) · [DE](NextCode/README.de.md) · [TR](NextCode/README.tr.md) · [AR](NextCode/README.ar.md) — sağlayıcıdan bağımsız kod yönetimi; önce GitHub, sonra yerel çalışma ve entegrasyon.
+- [NextContribution](NextContribution/README.tr.md) — emek ve katkıların kayıt altına alınması. · [EN](NextContribution/README.md) · [DE](NextContribution/README.de.md) · [AR](NextContribution/README.ar.md)
+- [Core](Core/README.tr.md) — ortak çekirdek bileşenlerin kataloğu. · [EN](Core/README.md) · [DE](Core/README.de.md) · [AR](Core/README.ar.md)
 
 ## Uygulama modülleri
 
 Aşağıdaki 28 modülün klasörleri ve açıklamaları hazırlanmıştır. Kaynak kodu ve özel yapılandırmalar kişisel NextLife deposundan henüz taşınmadı.
 
-- [NextAI](NextAI/README.md) · [Türkçe](NextAI/README.tr.md)
-- [NextApproval](NextApproval/README.md) · [Türkçe](NextApproval/README.tr.md)
-- [NextArchive](NextArchive/README.md) · [Türkçe](NextArchive/README.tr.md)
-- [NextAudit](NextAudit/README.md) · [Türkçe](NextAudit/README.tr.md)
-- [NextData](NextData/README.md) · [Türkçe](NextData/README.tr.md)
-- [NextDeveloper](NextDeveloper/README.md) · [Türkçe](NextDeveloper/README.tr.md) — planlanan bağımsız insan ve yapay zekâ ortak yazılım fabrikası.
-- [NextDocs](NextDocs/README.md) · [Türkçe](NextDocs/README.tr.md)
-- [NextFlow](NextFlow/README.md) · [Türkçe](NextFlow/README.tr.md)
-- [NextForm](NextForm/README.md) · [Türkçe](NextForm/README.tr.md)
-- [NextID](NextID/README.md) · [Türkçe](NextID/README.tr.md)
-- [NextIntegration](NextIntegration/README.md) · [Türkçe](NextIntegration/README.tr.md)
-- [NextKnowledge](NextKnowledge/README.md) · [Türkçe](NextKnowledge/README.tr.md)
-- [NextLog](NextLog/README.md) · [Türkçe](NextLog/README.tr.md)
-- [NextMessage](NextMessage/README.md) · [Türkçe](NextMessage/README.tr.md)
-- [NextMonitor](NextMonitor/README.md) · [Türkçe](NextMonitor/README.tr.md)
-- [NextNotify](NextNotify/README.md) · [Türkçe](NextNotify/README.tr.md)
-- [NextOrg](NextOrg/README.md) · [Türkçe](NextOrg/README.tr.md)
-- [NextPerson](NextPerson/README.md) · [Türkçe](NextPerson/README.tr.md)
-- [NextProject](NextProject/README.md) · [Türkçe](NextProject/README.tr.md) · [Deutsch](NextProject/README.de.md) — geri bildirimlerden kalıcı kurumsal dönüşüm projeleri.
-- [NextReport](NextReport/README.md) · [Türkçe](NextReport/README.tr.md)
-- [NextResult](NextResult/README.md) · [Türkçe](NextResult/README.tr.md) · [Deutsch](NextResult/README.de.md) — işlemlerin insanlara gerçek faydasını ve olası zararlarını kanıtla değerlendirme
-- [NextRole](NextRole/README.md) · [Türkçe](NextRole/README.tr.md)
-- [NextSearch](NextSearch/README.md) · [Türkçe](NextSearch/README.tr.md)
-- [NextStorage](NextStorage/README.md) · [Türkçe](NextStorage/README.tr.md)
-- [NextTask](NextTask/README.md) · [Türkçe](NextTask/README.tr.md)
-- [NextView](NextView/README.md) · [Türkçe](NextView/README.tr.md)
-- [NextVoice](NextVoice/README.md) · [Türkçe](NextVoice/README.tr.md) · [Deutsch](NextVoice/README.de.md) — bireylerin sorun, öneri ve insan merkezli etki ölçüm verileri.
-- [NextVote](NextVote/README.md) · [Türkçe](NextVote/README.tr.md) · [Deutsch](NextVote/README.de.md) — toplu bilgi toplama ve yetkili kişi/grup kararları.
+- [NextAI](NextAI/README.tr.md) · [EN](NextAI/README.md) · [DE](NextAI/README.de.md) · [TR](NextAI/README.tr.md) · [AR](NextAI/README.ar.md)
+- [NextApproval](NextApproval/README.tr.md) · [EN](NextApproval/README.md) · [DE](NextApproval/README.de.md) · [TR](NextApproval/README.tr.md) · [AR](NextApproval/README.ar.md)
+- [NextArchive](NextArchive/README.tr.md) · [EN](NextArchive/README.md) · [DE](NextArchive/README.de.md) · [TR](NextArchive/README.tr.md) · [AR](NextArchive/README.ar.md)
+- [NextAudit](NextAudit/README.tr.md) · [EN](NextAudit/README.md) · [DE](NextAudit/README.de.md) · [TR](NextAudit/README.tr.md) · [AR](NextAudit/README.ar.md)
+- [NextData](NextData/README.tr.md) · [EN](NextData/README.md) · [DE](NextData/README.de.md) · [TR](NextData/README.tr.md) · [AR](NextData/README.ar.md)
+- [NextDeveloper](NextDeveloper/README.tr.md) · [EN](NextDeveloper/README.md) · [DE](NextDeveloper/README.de.md) · [TR](NextDeveloper/README.tr.md) · [AR](NextDeveloper/README.ar.md) — planlanan bağımsız insan ve yapay zekâ ortak yazılım fabrikası.
+- [NextDocs](NextDocs/README.tr.md) · [EN](NextDocs/README.md) · [DE](NextDocs/README.de.md) · [TR](NextDocs/README.tr.md) · [AR](NextDocs/README.ar.md)
+- [NextFlow](NextFlow/README.tr.md) · [EN](NextFlow/README.md) · [DE](NextFlow/README.de.md) · [TR](NextFlow/README.tr.md) · [AR](NextFlow/README.ar.md)
+- [NextForm](NextForm/README.tr.md) · [EN](NextForm/README.md) · [DE](NextForm/README.de.md) · [TR](NextForm/README.tr.md) · [AR](NextForm/README.ar.md)
+- [NextID](NextID/README.tr.md) · [EN](NextID/README.md) · [DE](NextID/README.de.md) · [TR](NextID/README.tr.md) · [AR](NextID/README.ar.md)
+- [NextIntegration](NextIntegration/README.tr.md) · [EN](NextIntegration/README.md) · [DE](NextIntegration/README.de.md) · [TR](NextIntegration/README.tr.md) · [AR](NextIntegration/README.ar.md)
+- [NextKnowledge](NextKnowledge/README.tr.md) · [EN](NextKnowledge/README.md) · [DE](NextKnowledge/README.de.md) · [TR](NextKnowledge/README.tr.md) · [AR](NextKnowledge/README.ar.md)
+- [NextLog](NextLog/README.tr.md) · [EN](NextLog/README.md) · [DE](NextLog/README.de.md) · [TR](NextLog/README.tr.md) · [AR](NextLog/README.ar.md)
+- [NextMessage](NextMessage/README.tr.md) · [EN](NextMessage/README.md) · [DE](NextMessage/README.de.md) · [TR](NextMessage/README.tr.md) · [AR](NextMessage/README.ar.md)
+- [NextMonitor](NextMonitor/README.tr.md) · [EN](NextMonitor/README.md) · [DE](NextMonitor/README.de.md) · [TR](NextMonitor/README.tr.md) · [AR](NextMonitor/README.ar.md)
+- [NextNotify](NextNotify/README.tr.md) · [EN](NextNotify/README.md) · [DE](NextNotify/README.de.md) · [TR](NextNotify/README.tr.md) · [AR](NextNotify/README.ar.md)
+- [NextOrg](NextOrg/README.tr.md) · [EN](NextOrg/README.md) · [DE](NextOrg/README.de.md) · [TR](NextOrg/README.tr.md) · [AR](NextOrg/README.ar.md)
+- [NextPerson](NextPerson/README.tr.md) · [EN](NextPerson/README.md) · [DE](NextPerson/README.de.md) · [TR](NextPerson/README.tr.md) · [AR](NextPerson/README.ar.md) — bağımsız kişi bilgi yönetimi ve NextID ile kaynak servislerin yetkili entegrasyonu.
+- [NextProject](NextProject/README.md) · [Türkçe](NextProject/README.tr.md) · [Deutsch](NextProject/README.de.md) — geri bildirimlerden kalıcı kurumsal dönüşüm projeleri. · [AR](NextProject/README.ar.md)
+- [NextReport](NextReport/README.tr.md) · [EN](NextReport/README.md) · [DE](NextReport/README.de.md) · [TR](NextReport/README.tr.md) · [AR](NextReport/README.ar.md)
+- [NextResult](NextResult/README.md) · [Türkçe](NextResult/README.tr.md) · [Deutsch](NextResult/README.de.md) — işlemlerin insanlara gerçek faydasını ve olası zararlarını kanıtla değerlendirme · [AR](NextResult/README.ar.md)
+- [NextRole](NextRole/README.tr.md) · [EN](NextRole/README.md) · [DE](NextRole/README.de.md) · [TR](NextRole/README.tr.md) · [AR](NextRole/README.ar.md)
+- [NextSearch](NextSearch/README.tr.md) · [EN](NextSearch/README.md) · [DE](NextSearch/README.de.md) · [TR](NextSearch/README.tr.md) · [AR](NextSearch/README.ar.md)
+- [NextStorage](NextStorage/README.tr.md) · [EN](NextStorage/README.md) · [DE](NextStorage/README.de.md) · [TR](NextStorage/README.tr.md) · [AR](NextStorage/README.ar.md)
+- [NextTask](NextTask/README.tr.md) · [EN](NextTask/README.md) · [DE](NextTask/README.de.md) · [TR](NextTask/README.tr.md) · [AR](NextTask/README.ar.md)
+- [NextView](NextView/README.tr.md) · [EN](NextView/README.md) · [DE](NextView/README.de.md) · [TR](NextView/README.tr.md) · [AR](NextView/README.ar.md)
+- [NextVoice](NextVoice/README.md) · [Türkçe](NextVoice/README.tr.md) · [Deutsch](NextVoice/README.de.md) — bireylerin sorun, öneri ve insan merkezli etki ölçüm verileri. · [AR](NextVoice/README.ar.md)
+- [NextVote](NextVote/README.md) · [Türkçe](NextVote/README.tr.md) · [Deutsch](NextVote/README.de.md) — toplu bilgi toplama ve yetkili kişi/grup kararları. · [AR](NextVote/README.ar.md)
 
 ## Geri bildirimden üç etki
 
@@ -56,7 +102,13 @@ Her geri bildirim için üç etki değerlendirilir: **(1) yanıt ve bilgilendirm
 
 ## Belgelendirme dilleri
 
-Ana dil İngilizcedir. Türkçe ve Almanca ek belgelendirme dilleridir. Modüllerde henüz hazırlanmış olmayan dil sürümleri bağlantılandırılmaz; diğer diller daha sonra eklenebilir.
+**Çeviri durumu:** Bu çalışmada güncellenen veya eklenen README çevirileri yapay zekâ destekli belge taslaklarıdır; bağımsız insan editoryal incelemesinden geçmemiştir. Tarihsel kaynaklar ve bağlantılar korunmuştur.
+
+İngilizce ana, varsayılan ve çeviri yoksa yedek dildir. Almanca, Türkçe ve Arapça diğer seçilebilir standart dillerdir. Çeviriler İngilizce kaynağın kapsamını, proje durumunu, kanıtlarını, bağlantılarını ve sınırlamalarını korumalıdır. Mevcut ek proje dilleri korunabilir. Arapça arayüzlerde sağdan sola yerleşim desteklenmelidir. Hazırlanmayan çeviriler mevcut gibi gösterilmez.
+
+## Uygulama ve yerelleştirme sınırları
+
+NextRoadmap analiz ve planlama çalışma alanıdır; NextDeveloper yetkilendirilmiş yazılım teslimini koordine eder. Her bağımsız ürün kaynak kodu, sürümleri ve operasyonlarının sahibi olmaya devam eder. Bkz. [yazılım fabrikası mimarisi](docs/software-factory-architecture.md). Dil seçimi, dokümantasyon ve tasarım gerekliliğidir; dağıtımı yapılmış çok dilli bir uygulamanın kanıtı değildir.
 
 ## Lisans ve katkı kayıtları
 

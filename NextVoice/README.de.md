@@ -1,10 +1,24 @@
 # NextVoice — Individuelle Beteiligung und Daten zu menschenzentrierten Wirkungen
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Lokalisierungsstandard:** Englisch ist die maßgebliche Standard- und Ausweichsprache; Deutsch, Türkisch und Arabisch sind obligatorische auswählbare Übersetzungen. Bestehende zusätzliche Sprachen können beibehalten werden. Siehe [HCC-Richtlinie](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 **Zweck:** NextVoice ist als NextLife-Anwendung konzipiert, in der Menschen nicht nur Probleme, Beschwerden, Ideen, Einwände und Lösungsvorschläge mitteilen, sondern auch **individuelle Erfahrungen und Messdaten zu den tatsächlichen Auswirkungen institutioneller Maßnahmen** bereitstellen.
 
 **Status:** Konzeptdokumentation. In diesem Repository gibt es noch keine laufende NextVoice-Anwendung, Datenbank, API oder NextResult-Anbindung.
+
+## Repository und Modulabhängigkeiten
+
+- **Eigenständiges Produkt-Repository:** Noch nicht erstellt
+- [Framework-Repository-Katalog](../README.de.md)
+
+**Verbundene Module und Repositories (Entwurfsreferenzen, kein Nachweis laufender Integrationen):**
+
+- **NextForm** — Noch nicht erstellt · [Framework-Spezifikation](../NextForm/README.de.md)
+- **NextTask** — Noch nicht erstellt · [Framework-Spezifikation](../NextTask/README.de.md)
+- **NextProject** — Noch nicht erstellt · [Framework-Spezifikation](../NextProject/README.de.md)
+- **NextResult** — Noch nicht erstellt · [Framework-Spezifikation](../NextResult/README.de.md)
 
 ## Zwei Kernfunktionen
 

@@ -1,10 +1,28 @@
 # NextReport
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Yerelleştirme standardı:** İngilizce esas, varsayılan ve yedek dildir; Almanca, Türkçe ve Arapça zorunlu seçilebilir çevirilerdir. Mevcut ek diller korunabilir. Bkz. [HCC politikası](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+
+## Depo ve modül bağımlılıkları
+
+- **Bağımsız ürün deposu:** Henüz oluşturulmadı
+- [Framework depo kataloğu](../README.tr.md)
+
+**İlgili modüller ve depolar (tasarım bağlantılarıdır; çalışan entegrasyon kanıtı değildir):**
+
+- **NextView** — Henüz oluşturulmadı · [Framework tanımı](../NextView/README.tr.md)
+- **NextData** — Henüz oluşturulmadı · [Framework tanımı](../NextData/README.tr.md)
+- **NextResult** — Henüz oluşturulmadı · [Framework tanımı](../NextResult/README.tr.md)
+- **NextAudit** — Henüz oluşturulmadı · [Framework tanımı](../NextAudit/README.tr.md)
 
 ## Amaç
 
-NextReport, NextLife platformunda operasyonel raporlar, analiz çıktıları ve dışa aktarılabilir özetler. alanı için planlanan uygulama çalışma alanıdır.
+NextReport, NextLife platformunda operasyonel raporlar, analiz çıktıları ve dışa aktarılabilir özetler için planlanan uygulama çalışma alanıdır.
+
+## Tasarım ve kabul ölçütleri (önerilen)
+
+Rapor kaynaklarını, zaman aralıklarını, yetkileri ve belirsizliği tanımlayın. Operasyonel metrikler tek başına insan faydasını kanıtlamaz; etki değerlendirmesini NextResult ile ilişkilendirin.
 
 ## Mimari
 

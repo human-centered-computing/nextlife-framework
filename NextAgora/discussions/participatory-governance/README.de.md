@@ -1,6 +1,8 @@
 # Partizipative Governance
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Lokalisierungsstandard:** Englisch ist die maßgebliche Standard- und Ausweichsprache; Deutsch, Türkisch und Arabisch sind obligatorische auswählbare Übersetzungen. Bestehende zusätzliche Sprachen können beibehalten werden. Siehe [HCC-Richtlinie](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 **Diskussionsthema:** Wie können Menschen bei der Feststellung gesellschaftlicher und institutioneller Probleme, bei der Entwicklung von Lösungen, an gemeinsamen Entscheidungen und bei der Bewertung ihrer Auswirkungen **wirksam an der Verwaltung und Governance mitwirken**?
 
@@ -72,7 +74,7 @@ Eine beantwortete NextVoice-Rückmeldung, eine abgeschlossene NextTask-Aufgabe, 
 
 ## Dokumentation und Beiträge
 
-Jeder künftig angelegte Unterordner erhält eine eigene beschreibende `README.md` und wird hier verlinkt. Dateinamen sind englisch; `README.md` ist die maßgebliche Fassung, `README.tr.md` und `README.de.md` sind Übersetzungen. Menschliche Beiträge, KI-Hilfe und Quellen werden getrennt dokumentiert; siehe [NextContribution](../../../NextContribution/README.md). Ohne Berechtigung keine personenbezogenen Daten, vertraulichen Stimmabgaben oder anderen internen Informationen öffentlich teilen.
+Jeder künftig angelegte Unterordner erhält eine eigene beschreibende `README.md` und wird hier verlinkt. Dateinamen sind englisch; `README.md` ist die maßgebliche Fassung, `README.de.md`, `README.tr.md` und `README.ar.md` sind Übersetzungen. Menschliche Beiträge, KI-Hilfe und Quellen werden getrennt dokumentiert; siehe [NextContribution](../../../NextContribution/README.md). Ohne Berechtigung keine personenbezogenen Daten, vertraulichen Stimmabgaben oder anderen internen Informationen öffentlich teilen.
 
 **Verantwortliche und Beteiligte:** Noch nicht festgelegt.
 

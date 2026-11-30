@@ -1,6 +1,8 @@
 # Article — Wissenschaftliche Artikel
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Lokalisierungsstandard:** Englisch ist die maßgebliche Standard- und Ausweichsprache; Deutsch, Türkisch und Arabisch sind obligatorische auswählbare Übersetzungen. Bestehende zusätzliche Sprachen können beibehalten werden. Siehe [HCC-Richtlinie](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 Dies ist der **zentrale Arbeitsbereich für wissenschaftliche Artikel in NextAgora**. Forschungsfragen, Argumente und Diskussionen bleiben in ihren Themenordnern; Manuskripte werden hier entwickelt und mit ihren Quellen verknüpft.
 
@@ -9,7 +11,7 @@ Dies ist der **zentrale Arbeitsbereich für wissenschaftliche Artikel in NextAgo
 1. **Forschungsfrage festlegen:** Auf das Ursprungsthema, Diskussionen und gegebenenfalls Human-Centered-Universe-Szenarien verweisen.
 2. **Belege prüfen:** Fachliteratur, Methoden, alternative Positionen sowie rechtliche und ethische Fragen dokumentieren. Fiktionale Szenarien sind kein empirischer Nachweis.
 3. **Für jeden Artikel einen eigenen Ordner anlegen:** `article/<article-slug>/` mit kleingeschriebenen englischen Wörtern und Bindestrichen.
-4. **README erstellen:** Jede Artikelmappe benötigt eine `README.md` mit Zweck, Forschungsfrage, Umfang, Status, Quellen, Beiträgen und vorläufigen Autorenschaftsrollen. Übersetzungen `README.tr.md` und `README.de.md` können ergänzt werden.
+4. **README erstellen:** Jede Artikelmappe benötigt eine `README.md` mit Zweck, Forschungsfrage, Umfang, Status, Quellen, Beiträgen und vorläufigen Autorenschaftsrollen. Übersetzungen `README.de.md`, `README.tr.md` und `README.ar.md` werden ergänzt.
 5. **Manuskript erarbeiten:** `manuscript.md` oder `manuscript.tex`, mit nachvollziehbaren Zitaten und einer klaren Trennung von Hypothesen, KI-Unterstützung und bestätigten Ergebnissen.
 6. **Prüfen und einreichen:** Überarbeitungen, Ethikprüfungen, Zustimmung der Autoren, Einreichungsstatus und später DOI erfassen. Es erfolgt keine automatische Veröffentlichung.
 7. **Erkenntnisse zum Ursprungsthema zurückführen:** Artikel und Ergebnisse im README des Themenordners verlinken, ohne alte Diskussionen zu überschreiben.
@@ -30,7 +32,7 @@ Der [gemeinsame Artikel über Partizipative Governance](participatory-governance
 
 ## Artikelverzeichnis
 
-- [Informatik und menschenzentrierte Transformation: Von partizipativer Governance zur institutionellen Transformation](participatory-governance-to-institutional-transformation/README.de.md) — gemeinsame Arbeit von Murat und İbrahim zu NextVoice-Einzelmessungen, NextVote-Gruppenbefragungen und Abstimmungen sowie menschenzentrierter NextResult-Evidenzprüfung im Mensch–KI-Verfahren. [EN](participatory-governance-to-institutional-transformation/README.md) · [TR](participatory-governance-to-institutional-transformation/README.tr.md)
+- [Informatik und menschenzentrierte Transformation: Von partizipativer Governance zur institutionellen Transformation](participatory-governance-to-institutional-transformation/README.de.md) — gemeinsame Arbeit von Murat und İbrahim zu NextVoice-Einzelmessungen, NextVote-Gruppenbefragungen und Abstimmungen sowie menschenzentrierter NextResult-Evidenzprüfung im Mensch–KI-Verfahren. [EN](participatory-governance-to-institutional-transformation/README.md) · [TR](participatory-governance-to-institutional-transformation/README.tr.md) · [AR](participatory-governance-to-institutional-transformation/README.ar.md)
 
 **Status:** Erster Manuskriptordner und Gliederung angelegt; keine Ergebnisse oder Einreichung.
 

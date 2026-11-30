@@ -1,6 +1,8 @@
 # Industry 5.0 — Research and Article Workspace
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Annotated bibliography](references.md) · [Türkçe kaynakça](references.tr.md)
+
+> **Localization standard:** English is the canonical, default and fallback language; German, Turkish and Arabic are required selectable translations. Existing additional languages may be retained. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 **Status:** Initial literature and research workspace (created 27 October 2026). No manuscript, empirical study, submitted article, or validated impact claims yet.
 

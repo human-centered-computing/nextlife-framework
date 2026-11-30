@@ -1,10 +1,24 @@
 # NextVoice — Individual Feedback and Human-Centered Evidence
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Localization standard:** English is the canonical, default and fallback language; German, Turkish and Arabic are required selectable translations. Existing additional languages may be retained. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 **Purpose:** NextVoice is the proposed NextLife application for collecting **individual-level inputs**, including not only problems, complaints, ideas, objections and solution proposals, but also the **human-centered measurement data** necessary to evaluate whether institutional actions actually improve people's lives.
 
 This folder defines a proposed module; **no NextVoice service, protected data store, survey API or NextResult integration has been implemented here**.
+
+## Repository and module dependencies
+
+- **Independent product repository:** Not yet created
+- [Framework repository catalog](../README.md)
+
+**Related modules and repositories (design references; not proof of runtime integration):**
+
+- **NextForm** — Not yet created · [Framework specification](../NextForm/README.md)
+- **NextTask** — Not yet created · [Framework specification](../NextTask/README.md)
+- **NextProject** — Not yet created · [Framework specification](../NextProject/README.md)
+- **NextResult** — Not yet created · [Framework specification](../NextResult/README.md)
 
 ## Two complementary NextVoice uses
 

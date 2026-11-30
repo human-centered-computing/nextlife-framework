@@ -1,10 +1,28 @@
 # NextDocs
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Yerelleştirme standardı:** İngilizce esas, varsayılan ve yedek dildir; Almanca, Türkçe ve Arapça zorunlu seçilebilir çevirilerdir. Mevcut ek diller korunabilir. Bkz. [HCC politikası](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+
+## Depo ve modül bağımlılıkları
+
+- **Bağımsız ürün deposu:** Henüz oluşturulmadı
+- [Framework depo kataloğu](../README.tr.md)
+
+**İlgili modüller ve depolar (tasarım bağlantılarıdır; çalışan entegrasyon kanıtı değildir):**
+
+- **NextStorage** — Henüz oluşturulmadı · [Framework tanımı](../NextStorage/README.tr.md)
+- **NextSearch** — Henüz oluşturulmadı · [Framework tanımı](../NextSearch/README.tr.md)
+- **NextApproval** — Henüz oluşturulmadı · [Framework tanımı](../NextApproval/README.tr.md)
+- **NextArchive** — Henüz oluşturulmadı · [Framework tanımı](../NextArchive/README.tr.md)
 
 ## Amaç
 
-NextDocs, NextLife platformunda belge oluşturma, birlikte çalışma, sürüm yönetimi ve belge iş akışları. alanı için planlanan uygulama çalışma alanıdır.
+NextDocs, NextLife platformunda belge oluşturma, birlikte çalışma, sürüm yönetimi ve belge iş akışları için planlanan uygulama çalışma alanıdır.
+
+## Tasarım ve kabul ölçütleri (önerilen)
+
+Belge işbirliğini, sürüm geçmişini ve erişim sınırlarını destekleyin. Onay kararları ve yayımlama yetkisini açıkça belirtin.
 
 ## Mimari
 

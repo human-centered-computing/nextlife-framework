@@ -1,10 +1,27 @@
 # NextNotify
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Yerelleştirme standardı:** İngilizce esas, varsayılan ve yedek dildir; Almanca, Türkçe ve Arapça zorunlu seçilebilir çevirilerdir. Mevcut ek diller korunabilir. Bkz. [HCC politikası](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+
+## Depo ve modül bağımlılıkları
+
+- **Bağımsız ürün deposu:** Henüz oluşturulmadı
+- [Framework depo kataloğu](../README.tr.md)
+
+**İlgili modüller ve depolar (tasarım bağlantılarıdır; çalışan entegrasyon kanıtı değildir):**
+
+- **NextIntegration** — Henüz oluşturulmadı · [Framework tanımı](../NextIntegration/README.tr.md)
+- **NextMessage** — Henüz oluşturulmadı · [Framework tanımı](../NextMessage/README.tr.md)
+- [NextID](https://github.com/human-centered-computing/nextid) · [Framework tanımı](../NextID/README.tr.md)
 
 ## Amaç
 
-NextNotify, NextLife platformunda olay tetiklemeli uyarılar, bildirimler ve teslim tercihleri. alanı için planlanan uygulama çalışma alanıdır.
+NextNotify, NextLife platformunda olay tetiklemeli uyarılar, bildirimler ve teslim tercihleri için planlanan uygulama çalışma alanıdır.
+
+## Tasarım ve kabul ölçütleri (önerilen)
+
+Olay kaynaklarını, iletişim kanallarını, rızayı, teslim tercihlerini, yeniden denemeleri ve erişilebilirliği belirleyin. Gereksiz veya yanıltıcı bildirimlerden kaçının.
 
 ## Mimari
 

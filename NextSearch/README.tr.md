@@ -1,10 +1,28 @@
 # NextSearch
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Yerelleştirme standardı:** İngilizce esas, varsayılan ve yedek dildir; Almanca, Türkçe ve Arapça zorunlu seçilebilir çevirilerdir. Mevcut ek diller korunabilir. Bkz. [HCC politikası](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+
+## Depo ve modül bağımlılıkları
+
+- **Bağımsız ürün deposu:** Henüz oluşturulmadı
+- [Framework depo kataloğu](../README.tr.md)
+
+**İlgili modüller ve depolar (tasarım bağlantılarıdır; çalışan entegrasyon kanıtı değildir):**
+
+- **NextDocs** — Henüz oluşturulmadı · [Framework tanımı](../NextDocs/README.tr.md)
+- **NextStorage** — Henüz oluşturulmadı · [Framework tanımı](../NextStorage/README.tr.md)
+- **NextData** — Henüz oluşturulmadı · [Framework tanımı](../NextData/README.tr.md)
+- **NextRole** — Henüz oluşturulmadı · [Framework tanımı](../NextRole/README.tr.md)
 
 ## Amaç
 
-NextSearch, NextLife platformunda modüller arası arama, indeksleme, keşif ve yetkiye duyarlı sonuçlar. alanı için planlanan uygulama çalışma alanıdır.
+NextSearch, NextLife platformunda modüller arası arama, indeksleme, keşif ve yetkiye duyarlı sonuçlar için planlanan uygulama çalışma alanıdır.
+
+## Tasarım ve kabul ölçütleri (önerilen)
+
+İndeks kaynaklarını, güncelliği, yetki kontrollerini, dile duyarlı aramayı ve kısıtlı içeriğin yetkisiz sonuçlardan hariç tutulmasını tanımlayın.
 
 ## Mimari
 

@@ -1,6 +1,8 @@
 # Katılımcı Yönetişim
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Yerelleştirme standardı:** İngilizce esas, varsayılan ve yedek dildir; Almanca, Türkçe ve Arapça zorunlu seçilebilir çevirilerdir. Mevcut ek diller korunabilir. Bkz. [HCC politikası](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 **Tartışma konusu:** Bireylerin yönetim süreçlerine yalnızca görüş bildiren kişiler olarak değil, sorunların belirlenmesine, çözüm geliştirmeye, ortak kararlara ve sonuçların denetimine katılan **etkin paydaşlar** olarak nasıl dâhil olacağını araştırıyoruz.
 
@@ -76,7 +78,7 @@ Bir NextVoice yanıtı verilmesi, NextTask görevinin tamamlanması, NextVote oy
 
 ## Belgelendirme ve katkılar
 
-Yeni her alt klasörde açıklayıcı `README.md` bulunmalı ve bu dosyadan bağlantı verilmelidir. Dosya ve klasör adları İngilizce olur. `README.md` temel sürüm, `README.tr.md` ve `README.de.md` çevirileridir. İnsan katkıları, yapay zekâ desteği ve kaynaklar ayrı kaydedilir; [NextContribution](../../../NextContribution/README.tr.md) ilkelerine başvurulur. Yetkisiz kişisel veriler, gizli oy bilgileri veya kurumsal sırlar kamuya açık tartışmaya eklenmez.
+Yeni her alt klasörde açıklayıcı `README.md` bulunmalı ve bu dosyadan bağlantı verilmelidir. Dosya ve klasör adları İngilizce olur. `README.md` temel sürüm, `README.de.md`, `README.tr.md` ve `README.ar.md` çevirileridir. İnsan katkıları, yapay zekâ desteği ve kaynaklar ayrı kaydedilir; [NextContribution](../../../NextContribution/README.tr.md) ilkelerine başvurulur. Yetkisiz kişisel veriler, gizli oy bilgileri veya kurumsal sırlar kamuya açık tartışmaya eklenmez.
 
 **Sorumlular ve katılımcılar:** Henüz atanmadı.
 

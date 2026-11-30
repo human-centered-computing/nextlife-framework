@@ -1,10 +1,24 @@
 # NextResult — Human-Centered Results and Impact Verification
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+
+> **Localization standard:** English is the canonical, default and fallback language; German, Turkish and Arabic are required selectable translations. Existing additional languages may be retained. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 **Purpose:** NextResult is the proposed NextLife application module for evaluating, verifying, documenting and communicating the **real human outcomes** of institutional decisions, feedback responses, tasks, projects and participatory votes. It asks not merely "Was the action completed?" but **"What changed for the people affected, whose rights were protected, who benefited, and who may have been harmed?"**
 
 **Status:** Architecture and documentation only. No functioning NextResult service, database, API, scoring engine, assessment pipeline or integration is deployed in this repository.
+
+## Repository and module dependencies
+
+- **Independent product repository:** Not yet created
+- [Framework repository catalog](../README.md)
+
+**Related modules and repositories (design references; not proof of runtime integration):**
+
+- **NextVoice** — Not yet created · [Framework specification](../NextVoice/README.md)
+- **NextVote** — Not yet created · [Framework specification](../NextVote/README.md)
+- **NextProject** — Not yet created · [Framework specification](../NextProject/README.md)
+- **NextAudit** — Not yet created · [Framework specification](../NextAudit/README.md)
 
 ## Distinguish activities, outputs and human outcomes
 
