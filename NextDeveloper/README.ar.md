@@ -11,12 +11,12 @@
 
 **الوحدات والمستودعات المرتبطة (مراجع تصميمية وليست دليلًا على تكامل عامل):**
 
-- **NextCode** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextCode/README.ar.md)
-- **NextAI** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextAI/README.ar.md)
-- **NextProject** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextProject/README.ar.md)
-- **NextContribution** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextContribution/README.ar.md)
-- **NextAudit** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextAudit/README.ar.md)
-- **NextResult** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextResult/README.ar.md)
+- [NextCode](https://github.com/human-centered-computing/nextcode) · [مواصفات إطار العمل](../NextCode/README.ar.md)
+- [NextAI](https://github.com/human-centered-computing/nextai) · [مواصفات إطار العمل](../NextAI/README.ar.md)
+- [NextProject](https://github.com/human-centered-computing/nextproject) · [مواصفات إطار العمل](../NextProject/README.ar.md)
+- [NextContribution](https://github.com/human-centered-computing/nextcontribution) · [مواصفات إطار العمل](../NextContribution/README.ar.md)
+- [NextAudit](https://github.com/human-centered-computing/nextaudit) · [مواصفات إطار العمل](../NextAudit/README.ar.md)
+- [NextResult](https://github.com/human-centered-computing/nextresult) · [مواصفات إطار العمل](../NextResult/README.ar.md)
 - [NextRoadmap](https://github.com/human-centered-computing/nextroadmap)
 
 ## الغرض

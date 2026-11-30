@@ -10,15 +10,15 @@ NextContribution, NextLife içinde geliştirilen; projelerdeki insan emeğini ka
 
 ## Depo ve modül bağımlılıkları
 
-- **Bağımsız ürün deposu:** Henüz oluşturulmadı
+- **Bağımsız ürün deposu:** [NextContribution](https://github.com/human-centered-computing/nextcontribution)
 - [Framework depo kataloğu](../README.tr.md)
 
 **İlgili modüller ve depolar (tasarım bağlantılarıdır; çalışan entegrasyon kanıtı değildir):**
 
 - [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper) · [Framework tanımı](../NextDeveloper/README.tr.md)
-- **NextCode** — Henüz oluşturulmadı · [Framework tanımı](../NextCode/README.tr.md)
-- **NextAudit** — Henüz oluşturulmadı · [Framework tanımı](../NextAudit/README.tr.md)
-- **NextResult** — Henüz oluşturulmadı · [Framework tanımı](../NextResult/README.tr.md)
+- [NextCode](https://github.com/human-centered-computing/nextcode) · [Framework tanımı](../NextCode/README.tr.md)
+- [NextAudit](https://github.com/human-centered-computing/nextaudit) · [Framework tanımı](../NextAudit/README.tr.md)
+- [NextResult](https://github.com/human-centered-computing/nextresult) · [Framework tanımı](../NextResult/README.tr.md)
 - [NextID](https://github.com/human-centered-computing/nextid) · [Framework tanımı](../NextID/README.tr.md)
 
 ## Kapsam

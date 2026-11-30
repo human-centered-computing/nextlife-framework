@@ -10,14 +10,14 @@ NextAgora, NextLife bünyesindeki ortak düşünme, tartışma ve bilimsel çal�
 
 ## Depo ve modül bağımlılıkları
 
-- **Bağımsız ürün deposu:** Henüz oluşturulmadı
+- **Bağımsız ürün deposu:** [NextAgora](https://github.com/human-centered-computing/nextagora)
 - [Framework depo kataloğu](../README.tr.md)
 
 **İlgili modüller ve depolar (tasarım bağlantılarıdır; çalışan entegrasyon kanıtı değildir):**
 
 - [Human-Centered-Universe](https://github.com/human-centered-computing/human-centered-universe)
-- **NextKnowledge** — Henüz oluşturulmadı · [Framework tanımı](../NextKnowledge/README.tr.md)
-- **NextContribution** — Henüz oluşturulmadı · [Framework tanımı](../NextContribution/README.tr.md)
+- [NextKnowledge](https://github.com/human-centered-computing/nextknowledge) · [Framework tanımı](../NextKnowledge/README.tr.md)
+- [NextContribution](https://github.com/human-centered-computing/nextcontribution) · [Framework tanımı](../NextContribution/README.tr.md)
 
 ## Neden “Agora” adı?
 

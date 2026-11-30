@@ -10,15 +10,15 @@
 
 ## المستودع واعتماديات الوحدات
 
-- **مستودع المنتج المستقل:** لم يُنشأ بعد
+- **مستودع المنتج المستقل:** [NextVoice](https://github.com/human-centered-computing/nextvoice)
 - [دليل مستودعات إطار العمل](../README.ar.md)
 
 **الوحدات والمستودعات المرتبطة (مراجع تصميمية وليست دليلًا على تكامل عامل):**
 
-- **NextForm** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextForm/README.ar.md)
-- **NextTask** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextTask/README.ar.md)
-- **NextProject** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextProject/README.ar.md)
-- **NextResult** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextResult/README.ar.md)
+- [NextForm](https://github.com/human-centered-computing/nextform) · [مواصفات إطار العمل](../NextForm/README.ar.md)
+- [NextTask](https://github.com/human-centered-computing/nexttask) · [مواصفات إطار العمل](../NextTask/README.ar.md)
+- [NextProject](https://github.com/human-centered-computing/nextproject) · [مواصفات إطار العمل](../NextProject/README.ar.md)
+- [NextResult](https://github.com/human-centered-computing/nextresult) · [مواصفات إطار العمل](../NextResult/README.ar.md)
 
 ## استخدامان متكاملان لـ NextVoice
 

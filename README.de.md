@@ -4,44 +4,44 @@
 
 ## Framework-Repository-Katalog
 
-Das Framework enthält Modulnamen, Verantwortlichkeiten, Schnittstellen und Integrationsreferenzen. Implementierung, Releases und Betrieb gehören in das jeweils eigenständige Produkt-Repository. Links verweisen auf vorhandene Repositories; andernfalls wird nur die Framework-Spezifikation verlinkt.
+Das Framework enthält Modulnamen, Verantwortlichkeiten, Schnittstellen und Integrationsreferenzen. Implementierung, Releases und Betrieb gehören in das jeweils eigenständige Produkt-Repository. Alle aufgeführten eigenständigen Repositories existieren; ihre Einrichtung belegt weder Implementierung noch Abnahme oder Bereitstellung.
 
-### Verifizierte eigenständige Repositories (3)
+### Verifizierte eigenständige Repositories (34)
 
+- [NextAgora](https://github.com/human-centered-computing/nextagora) · [Framework-Spezifikation](NextAgora/README.de.md)
+- [NextAI](https://github.com/human-centered-computing/nextai) · [Framework-Spezifikation](NextAI/README.de.md)
+- [NextApproval](https://github.com/human-centered-computing/nextapproval) · [Framework-Spezifikation](NextApproval/README.de.md)
+- [NextArchive](https://github.com/human-centered-computing/nextarchive) · [Framework-Spezifikation](NextArchive/README.de.md)
+- [NextAudit](https://github.com/human-centered-computing/nextaudit) · [Framework-Spezifikation](NextAudit/README.de.md)
+- [NextCode](https://github.com/human-centered-computing/nextcode) · [Framework-Spezifikation](NextCode/README.de.md)
+- [NextContribution](https://github.com/human-centered-computing/nextcontribution) · [Framework-Spezifikation](NextContribution/README.de.md)
+- [NextData](https://github.com/human-centered-computing/nextdata) · [Framework-Spezifikation](NextData/README.de.md)
 - [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper) · [Framework-Spezifikation](NextDeveloper/README.de.md)
+- [NextDocs](https://github.com/human-centered-computing/nextdocs) · [Framework-Spezifikation](NextDocs/README.de.md)
+- [NextFlow](https://github.com/human-centered-computing/nextflow) · [Framework-Spezifikation](NextFlow/README.de.md)
+- [NextForm](https://github.com/human-centered-computing/nextform) · [Framework-Spezifikation](NextForm/README.de.md)
+- [NextHuman](https://github.com/human-centered-computing/nexthuman) · [Framework-Spezifikation](NextHuman/README.de.md)
 - [NextID](https://github.com/human-centered-computing/nextid) · [Framework-Spezifikation](NextID/README.de.md)
+- [NextIntegration](https://github.com/human-centered-computing/nextintegration) · [Framework-Spezifikation](NextIntegration/README.de.md)
+- [NextKnowledge](https://github.com/human-centered-computing/nextknowledge) · [Framework-Spezifikation](NextKnowledge/README.de.md)
+- [NextLife](https://github.com/human-centered-computing/nextlife) · [Framework-Spezifikation](NextLife/README.de.md)
+- [NextLog](https://github.com/human-centered-computing/nextlog) · [Framework-Spezifikation](NextLog/README.de.md)
+- [NextMessage](https://github.com/human-centered-computing/nextmessage) · [Framework-Spezifikation](NextMessage/README.de.md)
+- [NextMonitor](https://github.com/human-centered-computing/nextmonitor) · [Framework-Spezifikation](NextMonitor/README.de.md)
+- [NextNotify](https://github.com/human-centered-computing/nextnotify) · [Framework-Spezifikation](NextNotify/README.de.md)
+- [NextOrg](https://github.com/human-centered-computing/nextorg) · [Framework-Spezifikation](NextOrg/README.de.md)
 - [NextPerson](https://github.com/human-centered-computing/next-person) · [Framework-Spezifikation](NextPerson/README.de.md)
-
-### Eigenständiges Repository noch nicht erstellt (28)
-
-- [NextAgora](NextAgora/README.de.md) — Noch nicht erstellt
-- [NextCode](NextCode/README.de.md) — Noch nicht erstellt
-- [NextContribution](NextContribution/README.de.md) — Noch nicht erstellt
-- [NextAI](NextAI/README.de.md) — Noch nicht erstellt
-- [NextApproval](NextApproval/README.de.md) — Noch nicht erstellt
-- [NextArchive](NextArchive/README.de.md) — Noch nicht erstellt
-- [NextAudit](NextAudit/README.de.md) — Noch nicht erstellt
-- [NextData](NextData/README.de.md) — Noch nicht erstellt
-- [NextDocs](NextDocs/README.de.md) — Noch nicht erstellt
-- [NextFlow](NextFlow/README.de.md) — Noch nicht erstellt
-- [NextForm](NextForm/README.de.md) — Noch nicht erstellt
-- [NextIntegration](NextIntegration/README.de.md) — Noch nicht erstellt
-- [NextKnowledge](NextKnowledge/README.de.md) — Noch nicht erstellt
-- [NextLog](NextLog/README.de.md) — Noch nicht erstellt
-- [NextMessage](NextMessage/README.de.md) — Noch nicht erstellt
-- [NextMonitor](NextMonitor/README.de.md) — Noch nicht erstellt
-- [NextNotify](NextNotify/README.de.md) — Noch nicht erstellt
-- [NextOrg](NextOrg/README.de.md) — Noch nicht erstellt
-- [NextProject](NextProject/README.de.md) — Noch nicht erstellt
-- [NextReport](NextReport/README.de.md) — Noch nicht erstellt
-- [NextResult](NextResult/README.de.md) — Noch nicht erstellt
-- [NextRole](NextRole/README.de.md) — Noch nicht erstellt
-- [NextSearch](NextSearch/README.de.md) — Noch nicht erstellt
-- [NextStorage](NextStorage/README.de.md) — Noch nicht erstellt
-- [NextTask](NextTask/README.de.md) — Noch nicht erstellt
-- [NextView](NextView/README.de.md) — Noch nicht erstellt
-- [NextVoice](NextVoice/README.de.md) — Noch nicht erstellt
-- [NextVote](NextVote/README.de.md) — Noch nicht erstellt
+- [NextProject](https://github.com/human-centered-computing/nextproject) · [Framework-Spezifikation](NextProject/README.de.md)
+- [NextReport](https://github.com/human-centered-computing/nextreport) · [Framework-Spezifikation](NextReport/README.de.md)
+- [NextResult](https://github.com/human-centered-computing/nextresult) · [Framework-Spezifikation](NextResult/README.de.md)
+- [NextRole](https://github.com/human-centered-computing/nextrole) · [Framework-Spezifikation](NextRole/README.de.md)
+- [NextSearch](https://github.com/human-centered-computing/nextsearch) · [Framework-Spezifikation](NextSearch/README.de.md)
+- [NextStorage](https://github.com/human-centered-computing/nextstorage) · [Framework-Spezifikation](NextStorage/README.de.md)
+- [NextSupport](https://github.com/human-centered-computing/nextsupport) · [Framework-Spezifikation](NextSupport/README.de.md)
+- [NextTask](https://github.com/human-centered-computing/nexttask) · [Framework-Spezifikation](NextTask/README.de.md)
+- [NextView](https://github.com/human-centered-computing/nextview) · [Framework-Spezifikation](NextView/README.de.md)
+- [NextVoice](https://github.com/human-centered-computing/nextvoice) · [Framework-Spezifikation](NextVoice/README.de.md)
+- [NextVote](https://github.com/human-centered-computing/nextvote) · [Framework-Spezifikation](NextVote/README.de.md)
 
 ### Verbundene Grundlagen-Repositories
 

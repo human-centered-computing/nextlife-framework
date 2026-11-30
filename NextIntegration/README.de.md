@@ -6,14 +6,14 @@
 
 ## Repository und Modulabhängigkeiten
 
-- **Eigenständiges Produkt-Repository:** Noch nicht erstellt
+- **Eigenständiges Produkt-Repository:** [NextIntegration](https://github.com/human-centered-computing/nextintegration)
 - [Framework-Repository-Katalog](../README.de.md)
 
 **Verbundene Module und Repositories (Entwurfsreferenzen, kein Nachweis laufender Integrationen):**
 
 - [NextID](https://github.com/human-centered-computing/nextid) · [Framework-Spezifikation](../NextID/README.de.md)
-- **NextRole** — Noch nicht erstellt · [Framework-Spezifikation](../NextRole/README.de.md)
-- **NextLog** — Noch nicht erstellt · [Framework-Spezifikation](../NextLog/README.de.md)
+- [NextRole](https://github.com/human-centered-computing/nextrole) · [Framework-Spezifikation](../NextRole/README.de.md)
+- [NextLog](https://github.com/human-centered-computing/nextlog) · [Framework-Spezifikation](../NextLog/README.de.md)
 - [NextPerson](https://github.com/human-centered-computing/next-person) · [Framework-Spezifikation](../NextPerson/README.de.md)
 - [NextConfig](https://github.com/human-centered-computing/nextconfig)
 

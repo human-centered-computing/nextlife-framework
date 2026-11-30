@@ -11,12 +11,12 @@
 
 **Related modules and repositories (design references; not proof of runtime integration):**
 
-- **NextCode** — Not yet created · [Framework specification](../NextCode/README.md)
-- **NextAI** — Not yet created · [Framework specification](../NextAI/README.md)
-- **NextProject** — Not yet created · [Framework specification](../NextProject/README.md)
-- **NextContribution** — Not yet created · [Framework specification](../NextContribution/README.md)
-- **NextAudit** — Not yet created · [Framework specification](../NextAudit/README.md)
-- **NextResult** — Not yet created · [Framework specification](../NextResult/README.md)
+- [NextCode](https://github.com/human-centered-computing/nextcode) · [Framework specification](../NextCode/README.md)
+- [NextAI](https://github.com/human-centered-computing/nextai) · [Framework specification](../NextAI/README.md)
+- [NextProject](https://github.com/human-centered-computing/nextproject) · [Framework specification](../NextProject/README.md)
+- [NextContribution](https://github.com/human-centered-computing/nextcontribution) · [Framework specification](../NextContribution/README.md)
+- [NextAudit](https://github.com/human-centered-computing/nextaudit) · [Framework specification](../NextAudit/README.md)
+- [NextResult](https://github.com/human-centered-computing/nextresult) · [Framework specification](../NextResult/README.md)
 - [NextRoadmap](https://github.com/human-centered-computing/nextroadmap)
 
 ## Purpose

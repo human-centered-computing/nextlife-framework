@@ -10,15 +10,15 @@ This folder defines a proposed module; **no NextVoice service, protected data st
 
 ## Repository and module dependencies
 
-- **Independent product repository:** Not yet created
+- **Independent product repository:** [NextVoice](https://github.com/human-centered-computing/nextvoice)
 - [Framework repository catalog](../README.md)
 
 **Related modules and repositories (design references; not proof of runtime integration):**
 
-- **NextForm** — Not yet created · [Framework specification](../NextForm/README.md)
-- **NextTask** — Not yet created · [Framework specification](../NextTask/README.md)
-- **NextProject** — Not yet created · [Framework specification](../NextProject/README.md)
-- **NextResult** — Not yet created · [Framework specification](../NextResult/README.md)
+- [NextForm](https://github.com/human-centered-computing/nextform) · [Framework specification](../NextForm/README.md)
+- [NextTask](https://github.com/human-centered-computing/nexttask) · [Framework specification](../NextTask/README.md)
+- [NextProject](https://github.com/human-centered-computing/nextproject) · [Framework specification](../NextProject/README.md)
+- [NextResult](https://github.com/human-centered-computing/nextresult) · [Framework specification](../NextResult/README.md)
 
 ## Two complementary NextVoice uses
 

@@ -6,16 +6,16 @@
 
 ## المستودع واعتماديات الوحدات
 
-- **مستودع المنتج المستقل:** لم يُنشأ بعد
+- **مستودع المنتج المستقل:** [NextAudit](https://github.com/human-centered-computing/nextaudit)
 - [دليل مستودعات إطار العمل](../README.ar.md)
 
 **الوحدات والمستودعات المرتبطة (مراجع تصميمية وليست دليلًا على تكامل عامل):**
 
-- **NextContribution** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextContribution/README.ar.md)
-- **NextResult** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextResult/README.ar.md)
-- **NextLog** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextLog/README.ar.md)
+- [NextContribution](https://github.com/human-centered-computing/nextcontribution) · [مواصفات إطار العمل](../NextContribution/README.ar.md)
+- [NextResult](https://github.com/human-centered-computing/nextresult) · [مواصفات إطار العمل](../NextResult/README.ar.md)
+- [NextLog](https://github.com/human-centered-computing/nextlog) · [مواصفات إطار العمل](../NextLog/README.ar.md)
 - [NextID](https://github.com/human-centered-computing/nextid) · [مواصفات إطار العمل](../NextID/README.ar.md)
-- **NextRole** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextRole/README.ar.md)
+- [NextRole](https://github.com/human-centered-computing/nextrole) · [مواصفات إطار العمل](../NextRole/README.ar.md)
 
 ## الغرض
 

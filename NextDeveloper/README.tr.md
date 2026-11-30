@@ -11,12 +11,12 @@
 
 **İlgili modüller ve depolar (tasarım bağlantılarıdır; çalışan entegrasyon kanıtı değildir):**
 
-- **NextCode** — Henüz oluşturulmadı · [Framework tanımı](../NextCode/README.tr.md)
-- **NextAI** — Henüz oluşturulmadı · [Framework tanımı](../NextAI/README.tr.md)
-- **NextProject** — Henüz oluşturulmadı · [Framework tanımı](../NextProject/README.tr.md)
-- **NextContribution** — Henüz oluşturulmadı · [Framework tanımı](../NextContribution/README.tr.md)
-- **NextAudit** — Henüz oluşturulmadı · [Framework tanımı](../NextAudit/README.tr.md)
-- **NextResult** — Henüz oluşturulmadı · [Framework tanımı](../NextResult/README.tr.md)
+- [NextCode](https://github.com/human-centered-computing/nextcode) · [Framework tanımı](../NextCode/README.tr.md)
+- [NextAI](https://github.com/human-centered-computing/nextai) · [Framework tanımı](../NextAI/README.tr.md)
+- [NextProject](https://github.com/human-centered-computing/nextproject) · [Framework tanımı](../NextProject/README.tr.md)
+- [NextContribution](https://github.com/human-centered-computing/nextcontribution) · [Framework tanımı](../NextContribution/README.tr.md)
+- [NextAudit](https://github.com/human-centered-computing/nextaudit) · [Framework tanımı](../NextAudit/README.tr.md)
+- [NextResult](https://github.com/human-centered-computing/nextresult) · [Framework tanımı](../NextResult/README.tr.md)
 - [NextRoadmap](https://github.com/human-centered-computing/nextroadmap)
 
 ## Amaç

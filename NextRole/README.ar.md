@@ -6,14 +6,14 @@
 
 ## المستودع واعتماديات الوحدات
 
-- **مستودع المنتج المستقل:** لم يُنشأ بعد
+- **مستودع المنتج المستقل:** [NextRole](https://github.com/human-centered-computing/nextrole)
 - [دليل مستودعات إطار العمل](../README.ar.md)
 
 **الوحدات والمستودعات المرتبطة (مراجع تصميمية وليست دليلًا على تكامل عامل):**
 
 - [NextID](https://github.com/human-centered-computing/nextid) · [مواصفات إطار العمل](../NextID/README.ar.md)
-- **NextApproval** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextApproval/README.ar.md)
-- **NextAudit** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextAudit/README.ar.md)
+- [NextApproval](https://github.com/human-centered-computing/nextapproval) · [مواصفات إطار العمل](../NextApproval/README.ar.md)
+- [NextAudit](https://github.com/human-centered-computing/nextaudit) · [مواصفات إطار العمل](../NextAudit/README.ar.md)
 - [NextPerson](https://github.com/human-centered-computing/next-person) · [مواصفات إطار العمل](../NextPerson/README.ar.md)
 
 ## الغرض
@@ -36,4 +36,4 @@ NextRole هو مساحة عمل تطبيق ضمن NextLife مخصصة لـتعر
 
 رُحّل كود خدمة NextRole من نسخة عمل NextLife الخاصة بالمستخدم إلى `service/`.
 
-تُحفظ إعدادات حران حصريًا في [NextConfig](https://github.com/human-centered-computing/nextconfig/tree/main/harran.edu.tr). استخدم المشغّل `scripts/module.sh`. راجع [مصدر الترحيل](../migration-provenance.json). أُبلغ عن نجاح فحوص SSO/API المحلية في 30 نوفمبر 2026؛ ولا يُدّعى تحويل نظام الإنتاج. لم يُنشأ مستودع المنتج المستقل بعد.
+تُحفظ إعدادات حران حصريًا في [NextConfig](https://github.com/human-centered-computing/nextconfig/tree/main/harran.edu.tr). استخدم المشغّل `scripts/module.sh`. راجع [مصدر الترحيل](../migration-provenance.json). أُبلغ عن نجاح فحوص SSO/API المحلية في 30 نوفمبر 2026؛ ولا يُدّعى تحويل نظام الإنتاج. يبقى التنفيذ ومشروع Compose المحلي حاليًا في إطار العمل؛ ويُعد نقل المصدر والتحقق منه عملاً منفصلاً. لا يدّعي هذا المستودع وجود نشر عامل.

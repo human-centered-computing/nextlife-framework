@@ -6,14 +6,14 @@
 
 ## المستودع واعتماديات الوحدات
 
-- **مستودع المنتج المستقل:** لم يُنشأ بعد
+- **مستودع المنتج المستقل:** [NextIntegration](https://github.com/human-centered-computing/nextintegration)
 - [دليل مستودعات إطار العمل](../README.ar.md)
 
 **الوحدات والمستودعات المرتبطة (مراجع تصميمية وليست دليلًا على تكامل عامل):**
 
 - [NextID](https://github.com/human-centered-computing/nextid) · [مواصفات إطار العمل](../NextID/README.ar.md)
-- **NextRole** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextRole/README.ar.md)
-- **NextLog** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextLog/README.ar.md)
+- [NextRole](https://github.com/human-centered-computing/nextrole) · [مواصفات إطار العمل](../NextRole/README.ar.md)
+- [NextLog](https://github.com/human-centered-computing/nextlog) · [مواصفات إطار العمل](../NextLog/README.ar.md)
 - [NextPerson](https://github.com/human-centered-computing/next-person) · [مواصفات إطار العمل](../NextPerson/README.ar.md)
 - [NextConfig](https://github.com/human-centered-computing/nextconfig)
 

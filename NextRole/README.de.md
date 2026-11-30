@@ -6,14 +6,14 @@
 
 ## Repository und Modulabhängigkeiten
 
-- **Eigenständiges Produkt-Repository:** Noch nicht erstellt
+- **Eigenständiges Produkt-Repository:** [NextRole](https://github.com/human-centered-computing/nextrole)
 - [Framework-Repository-Katalog](../README.de.md)
 
 **Verbundene Module und Repositories (Entwurfsreferenzen, kein Nachweis laufender Integrationen):**
 
 - [NextID](https://github.com/human-centered-computing/nextid) · [Framework-Spezifikation](../NextID/README.de.md)
-- **NextApproval** — Noch nicht erstellt · [Framework-Spezifikation](../NextApproval/README.de.md)
-- **NextAudit** — Noch nicht erstellt · [Framework-Spezifikation](../NextAudit/README.de.md)
+- [NextApproval](https://github.com/human-centered-computing/nextapproval) · [Framework-Spezifikation](../NextApproval/README.de.md)
+- [NextAudit](https://github.com/human-centered-computing/nextaudit) · [Framework-Spezifikation](../NextAudit/README.de.md)
 - [NextPerson](https://github.com/human-centered-computing/next-person) · [Framework-Spezifikation](../NextPerson/README.de.md)
 
 ## Zweck
@@ -36,4 +36,4 @@ Dieser Arbeitsbereich enthält nun ein eigenständiges Compose-Projekt. Die Ober
 
 Der NextRole-Dienstcode wurde aus der NextLife-Arbeitskopie des Nutzers nach `service/` migriert.
 
-Die Harran-Konfiguration wird ausschließlich in [NextConfig](https://github.com/human-centered-computing/nextconfig/tree/main/harran.edu.tr) verwaltet. Verwenden Sie dessen `scripts/module.sh`. Siehe [Migrationsherkunft](../migration-provenance.json). Die lokalen SSO/API-Prüfungen vom 30. November 2026 wurden als erfolgreich gemeldet; keine Produktionsumstellung wird behauptet. Das eigenständige Produkt-Repository wurde noch nicht erstellt.
+Die Harran-Konfiguration wird ausschließlich in [NextConfig](https://github.com/human-centered-computing/nextconfig/tree/main/harran.edu.tr) verwaltet. Verwenden Sie dessen `scripts/module.sh`. Siehe [Migrationsherkunft](../migration-provenance.json). Die lokalen SSO/API-Prüfungen vom 30. November 2026 wurden als erfolgreich gemeldet; keine Produktionsumstellung wird behauptet. Implementierung und lokales Compose-Projekt verbleiben derzeit im Framework; Quellcodeübertragung und Validierung sind gesonderte Arbeiten. Dieses Repository belegt keine lauffähige Bereitstellung.

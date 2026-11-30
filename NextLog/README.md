@@ -6,15 +6,15 @@
 
 ## Repository and module dependencies
 
-- **Independent product repository:** Not yet created
+- **Independent product repository:** [NextLog](https://github.com/human-centered-computing/nextlog)
 - [Framework repository catalog](../README.md)
 
 **Related modules and repositories (design references; not proof of runtime integration):**
 
 - [NextID](https://github.com/human-centered-computing/nextid) · [Framework specification](../NextID/README.md)
-- **NextRole** — Not yet created · [Framework specification](../NextRole/README.md)
-- **NextMonitor** — Not yet created · [Framework specification](../NextMonitor/README.md)
-- **NextAudit** — Not yet created · [Framework specification](../NextAudit/README.md)
+- [NextRole](https://github.com/human-centered-computing/nextrole) · [Framework specification](../NextRole/README.md)
+- [NextMonitor](https://github.com/human-centered-computing/nextmonitor) · [Framework specification](../NextMonitor/README.md)
+- [NextAudit](https://github.com/human-centered-computing/nextaudit) · [Framework specification](../NextAudit/README.md)
 
 ## Purpose
 
@@ -36,4 +36,4 @@ This workspace now includes an independent Compose project. The interface is bui
 
 NextLog builds the user-owned private logging product in `backend/`, migrated from source revision f8b19a813c419a636af01ccd95b5c187473301f2 with source ownership and provenance retained. It is not a third-party open-source Core.
 
-Harran configuration is maintained only in [NextConfig](https://github.com/human-centered-computing/nextconfig/tree/main/harran.edu.tr). Use its `scripts/module.sh` launcher. See [migration provenance](../migration-provenance.json). Local SSO/API checks were reported successful on 30 November 2026; no production cutover is claimed. The independent product repository has not yet been created.
+Harran configuration is maintained only in [NextConfig](https://github.com/human-centered-computing/nextconfig/tree/main/harran.edu.tr). Use its `scripts/module.sh` launcher. See [migration provenance](../migration-provenance.json). Local SSO/API checks were reported successful on 30 November 2026; no production cutover is claimed. The implementation and local Compose project currently remain in the Framework; standalone source transfer and validation are separate work. This repository does not claim a working deployment.

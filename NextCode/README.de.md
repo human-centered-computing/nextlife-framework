@@ -8,14 +8,14 @@ NextCode ist die vorgeschlagene anbieterunabhängige Komponente von NextLife zur
 
 ## Repository und Modulabhängigkeiten
 
-- **Eigenständiges Produkt-Repository:** Noch nicht erstellt
+- **Eigenständiges Produkt-Repository:** [NextCode](https://github.com/human-centered-computing/nextcode)
 - [Framework-Repository-Katalog](../README.de.md)
 
 **Verbundene Module und Repositories (Entwurfsreferenzen, kein Nachweis laufender Integrationen):**
 
 - [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper) · [Framework-Spezifikation](../NextDeveloper/README.de.md)
 - [NextID](https://github.com/human-centered-computing/nextid) · [Framework-Spezifikation](../NextID/README.de.md)
-- **NextRole** — Noch nicht erstellt · [Framework-Spezifikation](../NextRole/README.de.md)
+- [NextRole](https://github.com/human-centered-computing/nextrole) · [Framework-Spezifikation](../NextRole/README.de.md)
 
 ## Umfang
 

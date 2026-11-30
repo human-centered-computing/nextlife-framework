@@ -4,44 +4,44 @@
 
 ## Framework depo kataloğu
 
-Framework modül adlarını, sorumluluklarını, arayüzlerini ve entegrasyon bağlantılarını korur. Her ürünün kaynak kodu, sürümleri ve işletimi kendi bağımsız deposunda yer alır. Aşağıdaki bağlantılar mevcut bağımsız depoları gösterir; henüz açılmamış depolar için yalnızca Framework tanımı gösterilir.
+Framework modül adlarını, sorumluluklarını, arayüzlerini ve entegrasyon bağlantılarını korur. Her ürünün kaynak kodu, sürümleri ve işletimi kendi bağımsız deposunda yer alır. Listelenen tüm bağımsız depolar mevcuttur; depo oluşturulması uygulama, kabul veya canlıya geçiş kanıtı değildir.
 
-### Doğrulanmış bağımsız depolar (3)
+### Doğrulanmış bağımsız depolar (34)
 
+- [NextAgora](https://github.com/human-centered-computing/nextagora) · [Framework tanımı](NextAgora/README.tr.md)
+- [NextAI](https://github.com/human-centered-computing/nextai) · [Framework tanımı](NextAI/README.tr.md)
+- [NextApproval](https://github.com/human-centered-computing/nextapproval) · [Framework tanımı](NextApproval/README.tr.md)
+- [NextArchive](https://github.com/human-centered-computing/nextarchive) · [Framework tanımı](NextArchive/README.tr.md)
+- [NextAudit](https://github.com/human-centered-computing/nextaudit) · [Framework tanımı](NextAudit/README.tr.md)
+- [NextCode](https://github.com/human-centered-computing/nextcode) · [Framework tanımı](NextCode/README.tr.md)
+- [NextContribution](https://github.com/human-centered-computing/nextcontribution) · [Framework tanımı](NextContribution/README.tr.md)
+- [NextData](https://github.com/human-centered-computing/nextdata) · [Framework tanımı](NextData/README.tr.md)
 - [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper) · [Framework tanımı](NextDeveloper/README.tr.md)
+- [NextDocs](https://github.com/human-centered-computing/nextdocs) · [Framework tanımı](NextDocs/README.tr.md)
+- [NextFlow](https://github.com/human-centered-computing/nextflow) · [Framework tanımı](NextFlow/README.tr.md)
+- [NextForm](https://github.com/human-centered-computing/nextform) · [Framework tanımı](NextForm/README.tr.md)
+- [NextHuman](https://github.com/human-centered-computing/nexthuman) · [Framework tanımı](NextHuman/README.tr.md)
 - [NextID](https://github.com/human-centered-computing/nextid) · [Framework tanımı](NextID/README.tr.md)
+- [NextIntegration](https://github.com/human-centered-computing/nextintegration) · [Framework tanımı](NextIntegration/README.tr.md)
+- [NextKnowledge](https://github.com/human-centered-computing/nextknowledge) · [Framework tanımı](NextKnowledge/README.tr.md)
+- [NextLife](https://github.com/human-centered-computing/nextlife) · [Framework tanımı](NextLife/README.tr.md)
+- [NextLog](https://github.com/human-centered-computing/nextlog) · [Framework tanımı](NextLog/README.tr.md)
+- [NextMessage](https://github.com/human-centered-computing/nextmessage) · [Framework tanımı](NextMessage/README.tr.md)
+- [NextMonitor](https://github.com/human-centered-computing/nextmonitor) · [Framework tanımı](NextMonitor/README.tr.md)
+- [NextNotify](https://github.com/human-centered-computing/nextnotify) · [Framework tanımı](NextNotify/README.tr.md)
+- [NextOrg](https://github.com/human-centered-computing/nextorg) · [Framework tanımı](NextOrg/README.tr.md)
 - [NextPerson](https://github.com/human-centered-computing/next-person) · [Framework tanımı](NextPerson/README.tr.md)
-
-### Bağımsız deposu henüz oluşturulmadı (28)
-
-- [NextAgora](NextAgora/README.tr.md) — Henüz oluşturulmadı
-- [NextCode](NextCode/README.tr.md) — Henüz oluşturulmadı
-- [NextContribution](NextContribution/README.tr.md) — Henüz oluşturulmadı
-- [NextAI](NextAI/README.tr.md) — Henüz oluşturulmadı
-- [NextApproval](NextApproval/README.tr.md) — Henüz oluşturulmadı
-- [NextArchive](NextArchive/README.tr.md) — Henüz oluşturulmadı
-- [NextAudit](NextAudit/README.tr.md) — Henüz oluşturulmadı
-- [NextData](NextData/README.tr.md) — Henüz oluşturulmadı
-- [NextDocs](NextDocs/README.tr.md) — Henüz oluşturulmadı
-- [NextFlow](NextFlow/README.tr.md) — Henüz oluşturulmadı
-- [NextForm](NextForm/README.tr.md) — Henüz oluşturulmadı
-- [NextIntegration](NextIntegration/README.tr.md) — Henüz oluşturulmadı
-- [NextKnowledge](NextKnowledge/README.tr.md) — Henüz oluşturulmadı
-- [NextLog](NextLog/README.tr.md) — Henüz oluşturulmadı
-- [NextMessage](NextMessage/README.tr.md) — Henüz oluşturulmadı
-- [NextMonitor](NextMonitor/README.tr.md) — Henüz oluşturulmadı
-- [NextNotify](NextNotify/README.tr.md) — Henüz oluşturulmadı
-- [NextOrg](NextOrg/README.tr.md) — Henüz oluşturulmadı
-- [NextProject](NextProject/README.tr.md) — Henüz oluşturulmadı
-- [NextReport](NextReport/README.tr.md) — Henüz oluşturulmadı
-- [NextResult](NextResult/README.tr.md) — Henüz oluşturulmadı
-- [NextRole](NextRole/README.tr.md) — Henüz oluşturulmadı
-- [NextSearch](NextSearch/README.tr.md) — Henüz oluşturulmadı
-- [NextStorage](NextStorage/README.tr.md) — Henüz oluşturulmadı
-- [NextTask](NextTask/README.tr.md) — Henüz oluşturulmadı
-- [NextView](NextView/README.tr.md) — Henüz oluşturulmadı
-- [NextVoice](NextVoice/README.tr.md) — Henüz oluşturulmadı
-- [NextVote](NextVote/README.tr.md) — Henüz oluşturulmadı
+- [NextProject](https://github.com/human-centered-computing/nextproject) · [Framework tanımı](NextProject/README.tr.md)
+- [NextReport](https://github.com/human-centered-computing/nextreport) · [Framework tanımı](NextReport/README.tr.md)
+- [NextResult](https://github.com/human-centered-computing/nextresult) · [Framework tanımı](NextResult/README.tr.md)
+- [NextRole](https://github.com/human-centered-computing/nextrole) · [Framework tanımı](NextRole/README.tr.md)
+- [NextSearch](https://github.com/human-centered-computing/nextsearch) · [Framework tanımı](NextSearch/README.tr.md)
+- [NextStorage](https://github.com/human-centered-computing/nextstorage) · [Framework tanımı](NextStorage/README.tr.md)
+- [NextSupport](https://github.com/human-centered-computing/nextsupport) · [Framework tanımı](NextSupport/README.tr.md)
+- [NextTask](https://github.com/human-centered-computing/nexttask) · [Framework tanımı](NextTask/README.tr.md)
+- [NextView](https://github.com/human-centered-computing/nextview) · [Framework tanımı](NextView/README.tr.md)
+- [NextVoice](https://github.com/human-centered-computing/nextvoice) · [Framework tanımı](NextVoice/README.tr.md)
+- [NextVote](https://github.com/human-centered-computing/nextvote) · [Framework tanımı](NextVote/README.tr.md)
 
 ### İlgili temel depolar
 

@@ -6,14 +6,14 @@
 
 ## Repository and module dependencies
 
-- **Independent product repository:** Not yet created
+- **Independent product repository:** [NextRole](https://github.com/human-centered-computing/nextrole)
 - [Framework repository catalog](../README.md)
 
 **Related modules and repositories (design references; not proof of runtime integration):**
 
 - [NextID](https://github.com/human-centered-computing/nextid) · [Framework specification](../NextID/README.md)
-- **NextApproval** — Not yet created · [Framework specification](../NextApproval/README.md)
-- **NextAudit** — Not yet created · [Framework specification](../NextAudit/README.md)
+- [NextApproval](https://github.com/human-centered-computing/nextapproval) · [Framework specification](../NextApproval/README.md)
+- [NextAudit](https://github.com/human-centered-computing/nextaudit) · [Framework specification](../NextAudit/README.md)
 - [NextPerson](https://github.com/human-centered-computing/next-person) · [Framework specification](../NextPerson/README.md)
 
 ## Purpose
@@ -36,4 +36,4 @@ This workspace now includes an independent Compose project. The interface is bui
 
 NextRole service code was migrated from the user-owned NextLife working copy to `service/`.
 
-Harran configuration is maintained only in [NextConfig](https://github.com/human-centered-computing/nextconfig/tree/main/harran.edu.tr). Use its `scripts/module.sh` launcher. See [migration provenance](../migration-provenance.json). Local SSO/API checks were reported successful on 30 November 2026; no production cutover is claimed. The independent product repository has not yet been created.
+Harran configuration is maintained only in [NextConfig](https://github.com/human-centered-computing/nextconfig/tree/main/harran.edu.tr). Use its `scripts/module.sh` launcher. See [migration provenance](../migration-provenance.json). Local SSO/API checks were reported successful on 30 November 2026; no production cutover is claimed. The implementation and local Compose project currently remain in the Framework; standalone source transfer and validation are separate work. This repository does not claim a working deployment.

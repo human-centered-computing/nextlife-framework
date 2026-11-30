@@ -6,15 +6,15 @@
 
 ## Repository und Modulabhängigkeiten
 
-- **Eigenständiges Produkt-Repository:** Noch nicht erstellt
+- **Eigenständiges Produkt-Repository:** [NextForm](https://github.com/human-centered-computing/nextform)
 - [Framework-Repository-Katalog](../README.de.md)
 
 **Verbundene Module und Repositories (Entwurfsreferenzen, kein Nachweis laufender Integrationen):**
 
 - [NextID](https://github.com/human-centered-computing/nextid) · [Framework-Spezifikation](../NextID/README.de.md)
-- **NextData** — Noch nicht erstellt · [Framework-Spezifikation](../NextData/README.de.md)
-- **NextVoice** — Noch nicht erstellt · [Framework-Spezifikation](../NextVoice/README.de.md)
-- **NextVote** — Noch nicht erstellt · [Framework-Spezifikation](../NextVote/README.de.md)
+- [NextData](https://github.com/human-centered-computing/nextdata) · [Framework-Spezifikation](../NextData/README.de.md)
+- [NextVoice](https://github.com/human-centered-computing/nextvoice) · [Framework-Spezifikation](../NextVoice/README.de.md)
+- [NextVote](https://github.com/human-centered-computing/nextvote) · [Framework-Spezifikation](../NextVote/README.de.md)
 
 ## Zweck
 

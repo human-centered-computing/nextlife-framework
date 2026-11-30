@@ -6,14 +6,14 @@
 
 ## Repository und Modulabhängigkeiten
 
-- **Eigenständiges Produkt-Repository:** Noch nicht erstellt
+- **Eigenständiges Produkt-Repository:** [NextKnowledge](https://github.com/human-centered-computing/nextknowledge)
 - [Framework-Repository-Katalog](../README.de.md)
 
 **Verbundene Module und Repositories (Entwurfsreferenzen, kein Nachweis laufender Integrationen):**
 
-- **NextSearch** — Noch nicht erstellt · [Framework-Spezifikation](../NextSearch/README.de.md)
-- **NextDocs** — Noch nicht erstellt · [Framework-Spezifikation](../NextDocs/README.de.md)
-- **NextAI** — Noch nicht erstellt · [Framework-Spezifikation](../NextAI/README.de.md)
+- [NextSearch](https://github.com/human-centered-computing/nextsearch) · [Framework-Spezifikation](../NextSearch/README.de.md)
+- [NextDocs](https://github.com/human-centered-computing/nextdocs) · [Framework-Spezifikation](../NextDocs/README.de.md)
+- [NextAI](https://github.com/human-centered-computing/nextai) · [Framework-Spezifikation](../NextAI/README.de.md)
 
 ## Zweck
 

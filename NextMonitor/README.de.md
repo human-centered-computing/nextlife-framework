@@ -6,13 +6,13 @@
 
 ## Repository und Modulabhängigkeiten
 
-- **Eigenständiges Produkt-Repository:** Noch nicht erstellt
+- **Eigenständiges Produkt-Repository:** [NextMonitor](https://github.com/human-centered-computing/nextmonitor)
 - [Framework-Repository-Katalog](../README.de.md)
 
 **Verbundene Module und Repositories (Entwurfsreferenzen, kein Nachweis laufender Integrationen):**
 
-- **NextLog** — Noch nicht erstellt · [Framework-Spezifikation](../NextLog/README.de.md)
-- **NextIntegration** — Noch nicht erstellt · [Framework-Spezifikation](../NextIntegration/README.de.md)
+- [NextLog](https://github.com/human-centered-computing/nextlog) · [Framework-Spezifikation](../NextLog/README.de.md)
+- [NextIntegration](https://github.com/human-centered-computing/nextintegration) · [Framework-Spezifikation](../NextIntegration/README.de.md)
 
 ## Zweck
 

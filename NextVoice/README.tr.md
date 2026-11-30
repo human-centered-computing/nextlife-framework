@@ -10,15 +10,15 @@
 
 ## Depo ve modül bağımlılıkları
 
-- **Bağımsız ürün deposu:** Henüz oluşturulmadı
+- **Bağımsız ürün deposu:** [NextVoice](https://github.com/human-centered-computing/nextvoice)
 - [Framework depo kataloğu](../README.tr.md)
 
 **İlgili modüller ve depolar (tasarım bağlantılarıdır; çalışan entegrasyon kanıtı değildir):**
 
-- **NextForm** — Henüz oluşturulmadı · [Framework tanımı](../NextForm/README.tr.md)
-- **NextTask** — Henüz oluşturulmadı · [Framework tanımı](../NextTask/README.tr.md)
-- **NextProject** — Henüz oluşturulmadı · [Framework tanımı](../NextProject/README.tr.md)
-- **NextResult** — Henüz oluşturulmadı · [Framework tanımı](../NextResult/README.tr.md)
+- [NextForm](https://github.com/human-centered-computing/nextform) · [Framework tanımı](../NextForm/README.tr.md)
+- [NextTask](https://github.com/human-centered-computing/nexttask) · [Framework tanımı](../NextTask/README.tr.md)
+- [NextProject](https://github.com/human-centered-computing/nextproject) · [Framework tanımı](../NextProject/README.tr.md)
+- [NextResult](https://github.com/human-centered-computing/nextresult) · [Framework tanımı](../NextResult/README.tr.md)
 
 ## NextVoice'un iki temel işlevi
 

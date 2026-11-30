@@ -10,14 +10,14 @@ NextAgora is the collaborative thinking and research workspace of NextLife. It b
 
 ## Repository and module dependencies
 
-- **Independent product repository:** Not yet created
+- **Independent product repository:** [NextAgora](https://github.com/human-centered-computing/nextagora)
 - [Framework repository catalog](../README.md)
 
 **Related modules and repositories (design references; not proof of runtime integration):**
 
 - [Human-Centered-Universe](https://github.com/human-centered-computing/human-centered-universe)
-- **NextKnowledge** — Not yet created · [Framework specification](../NextKnowledge/README.md)
-- **NextContribution** — Not yet created · [Framework specification](../NextContribution/README.md)
+- [NextKnowledge](https://github.com/human-centered-computing/nextknowledge) · [Framework specification](../NextKnowledge/README.md)
+- [NextContribution](https://github.com/human-centered-computing/nextcontribution) · [Framework specification](../NextContribution/README.md)
 
 ## Why the name “Agora”?
 
