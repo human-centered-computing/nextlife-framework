@@ -15,7 +15,7 @@ NextLedger is the independent, shared record-integrity and permissioned blockcha
 - Create versioned record commitments, signed evidence envelopes, append-only receipts and cryptographically verifiable proofs.
 - Preserve authorized corrections as a new linked revision, withdrawal or supersession; do not silently overwrite prior evidence.
 - Keep actual documents and structured records off-chain in their authorized source module, NextData or NextStorage; use policy-approved encrypted storage/retention. Never place raw personal data, credentials, votes, or linkable person identifiers on the chain. Even hashes and metadata may disclose or link data; use randomized commitments and approved minimal metadata.
-- Use independent verification and multi-organization governance; a network controlled by one administrator is not independently tamper-resistant. Hyperledger Fabric is the preferred permissioned blockchain candidate for a synthetic pilot, pending version, license, threat and operational review.
+- Use independent verification and multi-organization governance; a network controlled by one administrator is not independently tamper-resistant. CometBFT v0.40.0 is the selected synthetic pilot candidate; four independently operated equal-weight validators, three votes for finality, automatic proposer rotation; with two online, finality pauses and durable pending submission remains planned. Fabric is a historical alternative.
 - Distinguish pending evidence, committed valid receipt, invalid/conflict and unavailable verification. A successful proof establishes recorded integrity, not the truth, legality, human approval or human benefit of the original record.
 
 ## Module Boundaries
@@ -28,8 +28,10 @@ NextLedger owns evidence commitments, receipts, verification proofs and append-o
 - [Framework catalog](../README.md)
 - [NextRoadmap analysis](https://github.com/human-centered-computing/nextroadmap/tree/main/NextLedger)
 - [Security & Governance](https://github.com/human-centered-computing/nextlife/tree/main/Security-and-Governance)
-- [Hyperledger Fabric documentation](https://hyperledger-fabric.readthedocs.io/en/latest/)
+- [CometBFT Core](https://github.com/human-centered-computing/nextopensource/tree/main/Core/NextLedger-Core)
+- [Implementation roadmap](https://github.com/human-centered-computing/nextroadmap/blob/main/NextLedger/COMETBFT-ROADMAP.md)
+- [Historical Fabric alternative](https://hyperledger-fabric.readthedocs.io/en/latest/)
 - [NIST IR 8202](https://csrc.nist.gov/pubs/ir/8202/final)
 - [RFC 9162](https://datatracker.ietf.org/doc/html/rfc9162)
 
-**Status:** Private documentation and architecture foundation. No deployed blockchain network, key material, real data, smart contract, independently administered node or production proof is claimed.
+**Status:** Product synthetic four-node setup is proposed for review. No confirmed network operation, product evidence API or institutional deployment.
