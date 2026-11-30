@@ -6,7 +6,7 @@
 
 Das Framework enthält Modulnamen, Verantwortlichkeiten, Schnittstellen und Integrationsreferenzen. Implementierung, Releases und Betrieb gehören in das jeweils eigenständige Produkt-Repository. Alle aufgeführten eigenständigen Repositories existieren; ihre Einrichtung belegt weder Implementierung noch Abnahme oder Bereitstellung.
 
-### Verifizierte eigenständige Repositories (34)
+### Verifizierte eigenständige Repositories (35)
 
 - [NextAgora](https://github.com/human-centered-computing/nextagora) · [Framework-Spezifikation](NextAgora/README.de.md)
 - [NextAI](https://github.com/human-centered-computing/nextai) · [Framework-Spezifikation](NextAI/README.de.md)
@@ -14,6 +14,7 @@ Das Framework enthält Modulnamen, Verantwortlichkeiten, Schnittstellen und Inte
 - [NextArchive](https://github.com/human-centered-computing/nextarchive) · [Framework-Spezifikation](NextArchive/README.de.md)
 - [NextAudit](https://github.com/human-centered-computing/nextaudit) · [Framework-Spezifikation](NextAudit/README.de.md)
 - [NextCode](https://github.com/human-centered-computing/nextcode) · [Framework-Spezifikation](NextCode/README.de.md)
+- [NextCollect](https://github.com/human-centered-computing/nextcollect) · [Framework-Spezifikation](NextCollect/README.de.md)
 - [NextContribution](https://github.com/human-centered-computing/nextcontribution) · [Framework-Spezifikation](NextContribution/README.de.md)
 - [NextData](https://github.com/human-centered-computing/nextdata) · [Framework-Spezifikation](NextData/README.de.md)
 - [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper) · [Framework-Spezifikation](NextDeveloper/README.de.md)
@@ -71,6 +72,7 @@ Die meisten Anwendungsverzeichnisse bleiben Dokumentationsgerüste. Die bisherig
 - [NextApproval](NextApproval/README.de.md) · [EN](NextApproval/README.md) · [DE](NextApproval/README.de.md) · [TR](NextApproval/README.tr.md) · [AR](NextApproval/README.ar.md)
 - [NextArchive](NextArchive/README.de.md) · [EN](NextArchive/README.md) · [DE](NextArchive/README.de.md) · [TR](NextArchive/README.tr.md) · [AR](NextArchive/README.ar.md)
 - [NextAudit](NextAudit/README.de.md) · [EN](NextAudit/README.md) · [DE](NextAudit/README.de.md) · [TR](NextAudit/README.tr.md) · [AR](NextAudit/README.ar.md)
+- [NextCollect](NextCollect/README.de.md) · [EN](NextCollect/README.md) · [DE](NextCollect/README.de.md) · [TR](NextCollect/README.tr.md) · [AR](NextCollect/README.ar.md) — Zeitgesteuerter Abruf und Speicherung von Daten aus autorisierten Quellen.
 - [NextData](NextData/README.de.md) · [EN](NextData/README.md) · [DE](NextData/README.de.md) · [TR](NextData/README.tr.md) · [AR](NextData/README.ar.md)
 - [NextDeveloper](NextDeveloper/README.de.md) · [EN](NextDeveloper/README.md) · [DE](NextDeveloper/README.de.md) · [TR](NextDeveloper/README.tr.md) · [AR](NextDeveloper/README.ar.md) — geplante eigenständige Softwarefabrik für Mensch und KI.
 - [NextDocs](NextDocs/README.de.md) · [EN](NextDocs/README.md) · [DE](NextDocs/README.de.md) · [TR](NextDocs/README.tr.md) · [AR](NextDocs/README.ar.md)

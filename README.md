@@ -6,7 +6,7 @@
 
 The Framework retains module names, responsibilities, interfaces and integration references. Each product's implementation, releases and operational configuration belong in its independently owned repository. All listed independent repositories exist; repository creation is not proof of implementation, acceptance or deployment.
 
-### Verified independent repositories (34)
+### Verified independent repositories (35)
 
 - [NextAgora](https://github.com/human-centered-computing/nextagora) · [Framework specification](NextAgora/README.md)
 - [NextAI](https://github.com/human-centered-computing/nextai) · [Framework specification](NextAI/README.md)
@@ -14,6 +14,7 @@ The Framework retains module names, responsibilities, interfaces and integration
 - [NextArchive](https://github.com/human-centered-computing/nextarchive) · [Framework specification](NextArchive/README.md)
 - [NextAudit](https://github.com/human-centered-computing/nextaudit) · [Framework specification](NextAudit/README.md)
 - [NextCode](https://github.com/human-centered-computing/nextcode) · [Framework specification](NextCode/README.md)
+- [NextCollect](https://github.com/human-centered-computing/nextcollect) · [Framework specification](NextCollect/README.md)
 - [NextContribution](https://github.com/human-centered-computing/nextcontribution) · [Framework specification](NextContribution/README.md)
 - [NextData](https://github.com/human-centered-computing/nextdata) · [Framework specification](NextData/README.md)
 - [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper) · [Framework specification](NextDeveloper/README.md)
@@ -84,6 +85,7 @@ Most application folders remain documentation scaffolds. The previous Angular sh
 - [NextApproval](NextApproval/README.md) · [EN](NextApproval/README.md) · [DE](NextApproval/README.de.md) · [TR](NextApproval/README.tr.md) · [AR](NextApproval/README.ar.md)
 - [NextArchive](NextArchive/README.md) · [EN](NextArchive/README.md) · [DE](NextArchive/README.de.md) · [TR](NextArchive/README.tr.md) · [AR](NextArchive/README.ar.md)
 - [NextAudit](NextAudit/README.md) · [EN](NextAudit/README.md) · [DE](NextAudit/README.de.md) · [TR](NextAudit/README.tr.md) · [AR](NextAudit/README.ar.md)
+- [NextCollect](NextCollect/README.md) · [EN](NextCollect/README.md) · [DE](NextCollect/README.de.md) · [TR](NextCollect/README.tr.md) · [AR](NextCollect/README.ar.md) — Scheduled retrieval and recording of data from authorized sources.
 - [NextData](NextData/README.md) · [EN](NextData/README.md) · [DE](NextData/README.de.md) · [TR](NextData/README.tr.md) · [AR](NextData/README.ar.md)
 - [NextDeveloper](NextDeveloper/README.md) · [EN](NextDeveloper/README.md) · [DE](NextDeveloper/README.de.md) · [TR](NextDeveloper/README.tr.md) · [AR](NextDeveloper/README.ar.md) — planned independent human–AI software factory.
 - [NextDocs](NextDocs/README.md) · [EN](NextDocs/README.md) · [DE](NextDocs/README.de.md) · [TR](NextDocs/README.tr.md) · [AR](NextDocs/README.ar.md)
