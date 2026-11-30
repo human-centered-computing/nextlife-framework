@@ -1,13 +1,12 @@
-# NextLife application shell
+# NextLife — specification
 
-[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+Executable source and Docker packaging are maintained in [the independent product repository](https://github.com/human-centered-computing/nextlife). This Framework directory is the specification and historical migration reference; it no longer duplicates runtime source.
 
-- **Independent product repository:** [NextLife](https://github.com/human-centered-computing/nextlife)
+Harran Docker configuration is in [NextConfig](https://github.com/human-centered-computing/nextconfig/tree/main/harran.edu.tr/NextLife).
 
-The implementation and local Compose project currently remain in the Framework; standalone source transfer and validation are separate work. This repository does not claim a working deployment.
+```bash
+cd nextconfig/harran.edu.tr/NextLife
+./run.sh up -d --build
+```
 
-The previous Angular application was migrated here without overwriting the original working copy. The shell can be deployed separately or built into independently tagged NextRole, NextLog and NextSupport interfaces. A module interface opens its own page and filters its navigation after loading runtime configuration.
-
-The image fetches `/assets/runtime-config.json` before configuring routes and authentication. NextConfig supplies that JSON and institution-owned branding through read-only mounts. No passwords belong in frontend configuration. API upstreams are URL-configured and resolved at request time, so absent peers do not prevent the UI from starting.
-
-Run and validate through the private NextConfig scripts. Existing prototype and placeholder pages remain prototypes; independent backend migration is recorded in the institution module catalog. Shared source reuse does not couple running module lifecycles. Local validation is not production acceptance.
+The launcher fetches pinned HCC sources, builds the institution image and preserves the module database. See the product and institution runbooks for local DNS/TLS setup.
