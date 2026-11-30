@@ -8,6 +8,10 @@
 
 NextID ist der NextLife-Anwendungsarbeitsbereich für zentrale Identität, Authentifizierung, Single Sign-on und Kontolebenszyklus.
 
+## NextPerson-Integration (vorgeschlagen)
+
+[NextPerson](../NextPerson/README.de.md) bleibt ein eigenständiges Modul für Personeninformationen. NextID authentifiziert Konten, verwaltet Anmeldedaten und Sitzungen und stellt verifizierte Identitätszuordnungen bereit; es wird nicht zum maßgeblichen Speicher sämtlicher Personen-, Studierenden- oder Personaldaten. NextPerson integriert autorisierte Quellsystemdatensätze und kann Personen ohne Konto abbilden. Autorisierungsrichtlinien verbleiben bei NextRole, organisatorische Beziehungen bei NextOrg. Dies ist eine Entwurfsgrenze, keine bereitgestellte Integration.
+
 ## Entwurfs- und Abnahmekriterien (vorgeschlagen)
 
 Authentifizierung, Identitätslebenszyklus und Föderation sind getrennt von rollenbasierter Autorisierung zu spezifizieren. Bestehende Identitätsanbieter sind vor Auswahl oder Migration zu bewerten.

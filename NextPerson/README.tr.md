@@ -6,7 +6,14 @@
 
 ## Amaç
 
-NextPerson, NextLife platformunda kişi profilleri, profil ilişkileri ve gizlilik odaklı kişi kayıtları için planlanan uygulama çalışma alanıdır.
+NextPerson, kişi profillerini, kişiler arasındaki ilişkileri ve gizliliği gözeten kişi kayıtlarını yöneten bağımsız bir NextLife uygulama modülüdür. Öğrenci bilgi sistemi ve personel sistemi gibi yetkili iç ve dış servislerdeki bilgileri birleştirerek kişinin erişim yetkilerine uygun bütünleşik görünümünü sağlar.
+
+## Kimlik ve servis entegrasyonu (önerilen)
+
+- **NextID:** hesapların kimliğini doğrular, kimlik doğrulama bilgilerini ve oturumları yönetir. NextPerson kişi kayıtlarını hesap yaşam döngüsünden bağımsız yönetir; NextID hesabı olmayan kişiler de temsil edilebilir. Kayıtları ad veya e-posta benzerliğine göre tahmin ederek değil, doğrulanmış NextID kimlik tanımlayıcılarıyla açık eşleme üzerinden ilişkilendirir.
+- **NextIntegration:** kaynak sistemlere yetkili, sürümlenmiş bağlantıları destekler. NextPerson yalnızca tanımlı amaç için gerekli verileri birleştirir; kaynak, son güncelleme ve doğrulama durumunu kaydeder.
+- **NextRole / NextOrg:** sırasıyla yetkilendirme politikası ve kurumsal üyelik/organizasyon yapısından sorumlu kalır. Bütünleşik kişi görünümü tek başına erişim veya rol ataması sağlamaz.
+- **Veri sahipliği:** mümkün olduğunda esas kayıt kaynak sistemde kalır. Yetki denetimli erişim tercih edilir; yalnızca gerekçelendirilmiş alanlar, hukuki dayanak, güncellik, saklama ve düzeltme kuralları belgelenerek kopyalanır veya önbelleğe alınır. Belirsiz kişi kayıtları sessizce birleştirilmez. Görünürlük amaç ve rolle sınırlandırılır, erişim ve düzeltmeler denetlenir, yetkili kişilerin yanlış bilgilere itirazı desteklenir.
 
 ## Tasarım ve kabul ölçütleri (önerilen)
 

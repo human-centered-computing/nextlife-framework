@@ -38,7 +38,7 @@ Aşağıdaki 28 modülün klasörleri ve açıklamaları hazırlanmıştır. Kay
 - [NextMonitor](NextMonitor/README.tr.md) · [EN](NextMonitor/README.md) · [DE](NextMonitor/README.de.md) · [TR](NextMonitor/README.tr.md) · [AR](NextMonitor/README.ar.md)
 - [NextNotify](NextNotify/README.tr.md) · [EN](NextNotify/README.md) · [DE](NextNotify/README.de.md) · [TR](NextNotify/README.tr.md) · [AR](NextNotify/README.ar.md)
 - [NextOrg](NextOrg/README.tr.md) · [EN](NextOrg/README.md) · [DE](NextOrg/README.de.md) · [TR](NextOrg/README.tr.md) · [AR](NextOrg/README.ar.md)
-- [NextPerson](NextPerson/README.tr.md) · [EN](NextPerson/README.md) · [DE](NextPerson/README.de.md) · [TR](NextPerson/README.tr.md) · [AR](NextPerson/README.ar.md)
+- [NextPerson](NextPerson/README.tr.md) · [EN](NextPerson/README.md) · [DE](NextPerson/README.de.md) · [TR](NextPerson/README.tr.md) · [AR](NextPerson/README.ar.md) — bağımsız kişi bilgi yönetimi ve NextID ile kaynak servislerin yetkili entegrasyonu.
 - [NextProject](NextProject/README.md) · [Türkçe](NextProject/README.tr.md) · [Deutsch](NextProject/README.de.md) — geri bildirimlerden kalıcı kurumsal dönüşüm projeleri. · [AR](NextProject/README.ar.md)
 - [NextReport](NextReport/README.tr.md) · [EN](NextReport/README.md) · [DE](NextReport/README.de.md) · [TR](NextReport/README.tr.md) · [AR](NextReport/README.ar.md)
 - [NextResult](NextResult/README.md) · [Türkçe](NextResult/README.tr.md) · [Deutsch](NextResult/README.de.md) — işlemlerin insanlara gerçek faydasını ve olası zararlarını kanıtla değerlendirme · [AR](NextResult/README.ar.md)

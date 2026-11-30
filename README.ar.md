@@ -51,7 +51,7 @@ NextRoadmap مساحة عمل التحليل والتخطيط، بينما ين�
 - [NextMonitor](NextMonitor/README.ar.md) · [EN](NextMonitor/README.md) · [DE](NextMonitor/README.de.md) · [TR](NextMonitor/README.tr.md)
 - [NextNotify](NextNotify/README.ar.md) · [EN](NextNotify/README.md) · [DE](NextNotify/README.de.md) · [TR](NextNotify/README.tr.md)
 - [NextOrg](NextOrg/README.ar.md) · [EN](NextOrg/README.md) · [DE](NextOrg/README.de.md) · [TR](NextOrg/README.tr.md)
-- [NextPerson](NextPerson/README.ar.md) · [EN](NextPerson/README.md) · [DE](NextPerson/README.de.md) · [TR](NextPerson/README.tr.md)
+- [NextPerson](NextPerson/README.ar.md) · [EN](NextPerson/README.md) · [DE](NextPerson/README.de.md) · [TR](NextPerson/README.tr.md) — إدارة مستقلة لمعلومات الأشخاص وتكامل مصرح به مع NextID والخدمات المصدرية.
 - [NextProject](NextProject/README.md) — مشاريع التحول المؤسسي الناشئة عن الملاحظات المقيّمة. · [DE](NextProject/README.de.md) · [TR](NextProject/README.tr.md) · [AR](NextProject/README.ar.md)
 - [NextReport](NextReport/README.ar.md) · [EN](NextReport/README.md) · [DE](NextReport/README.de.md) · [TR](NextReport/README.tr.md)
 - [NextResult](NextResult/README.md) — التحقق من النتائج والأثر المتمحور حول الإنسان استنادًا إلى الأدلة. · [DE](NextResult/README.de.md) · [TR](NextResult/README.tr.md) · [AR](NextResult/README.ar.md)
