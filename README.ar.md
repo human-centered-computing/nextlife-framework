@@ -2,6 +2,52 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
+## دليل مستودعات إطار العمل
+
+يحتفظ إطار العمل بأسماء الوحدات ومسؤولياتها وواجهاتها ومراجع التكامل. يُحفظ التنفيذ والإصدارات والتشغيل في المستودع المستقل لكل منتج. تشير الروابط إلى المستودعات الموجودة؛ وفي حال عدم إنشاء المستودع بعد يُربط بمواصفات إطار العمل فقط.
+
+### المستودعات المستقلة المتحقق منها (3)
+
+- [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper) · [مواصفات إطار العمل](NextDeveloper/README.ar.md)
+- [NextID](https://github.com/human-centered-computing/nextid) · [مواصفات إطار العمل](NextID/README.ar.md)
+- [NextPerson](https://github.com/human-centered-computing/next-person) · [مواصفات إطار العمل](NextPerson/README.ar.md)
+
+### لم يُنشأ المستودع المستقل بعد (28)
+
+- [NextAgora](NextAgora/README.ar.md) — لم يُنشأ بعد
+- [NextCode](NextCode/README.ar.md) — لم يُنشأ بعد
+- [NextContribution](NextContribution/README.ar.md) — لم يُنشأ بعد
+- [NextAI](NextAI/README.ar.md) — لم يُنشأ بعد
+- [NextApproval](NextApproval/README.ar.md) — لم يُنشأ بعد
+- [NextArchive](NextArchive/README.ar.md) — لم يُنشأ بعد
+- [NextAudit](NextAudit/README.ar.md) — لم يُنشأ بعد
+- [NextData](NextData/README.ar.md) — لم يُنشأ بعد
+- [NextDocs](NextDocs/README.ar.md) — لم يُنشأ بعد
+- [NextFlow](NextFlow/README.ar.md) — لم يُنشأ بعد
+- [NextForm](NextForm/README.ar.md) — لم يُنشأ بعد
+- [NextIntegration](NextIntegration/README.ar.md) — لم يُنشأ بعد
+- [NextKnowledge](NextKnowledge/README.ar.md) — لم يُنشأ بعد
+- [NextLog](NextLog/README.ar.md) — لم يُنشأ بعد
+- [NextMessage](NextMessage/README.ar.md) — لم يُنشأ بعد
+- [NextMonitor](NextMonitor/README.ar.md) — لم يُنشأ بعد
+- [NextNotify](NextNotify/README.ar.md) — لم يُنشأ بعد
+- [NextOrg](NextOrg/README.ar.md) — لم يُنشأ بعد
+- [NextProject](NextProject/README.ar.md) — لم يُنشأ بعد
+- [NextReport](NextReport/README.ar.md) — لم يُنشأ بعد
+- [NextResult](NextResult/README.ar.md) — لم يُنشأ بعد
+- [NextRole](NextRole/README.ar.md) — لم يُنشأ بعد
+- [NextSearch](NextSearch/README.ar.md) — لم يُنشأ بعد
+- [NextStorage](NextStorage/README.ar.md) — لم يُنشأ بعد
+- [NextTask](NextTask/README.ar.md) — لم يُنشأ بعد
+- [NextView](NextView/README.ar.md) — لم يُنشأ بعد
+- [NextVoice](NextVoice/README.ar.md) — لم يُنشأ بعد
+- [NextVote](NextVote/README.ar.md) — لم يُنشأ بعد
+
+### مستودعات الأساس المرتبطة
+
+- [NextConfig](https://github.com/human-centered-computing/nextconfig)
+- [NextRoadmap](https://github.com/human-centered-computing/nextroadmap)
+
 ## الرؤية
 
 يهدف NextLife إلى دعم التحول الرقمي المتمحور حول الإنسان من خلال الربط بين الأشخاص والمنظمات والبحث والخدمات الرقمية المعيارية. وتُعطي المنصة الأولوية للمشاركة والمساءلة وحقوق الإنسان وشفافية المساهمات والمكونات مفتوحة المصدر القابلة للتشغيل البيني والتجريب المسؤول.

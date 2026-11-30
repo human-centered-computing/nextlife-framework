@@ -4,6 +4,17 @@
 
 > **Localization standard:** English is the canonical, default and fallback language; German, Turkish and Arabic are required selectable translations. Existing additional languages may be retained. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
+## Repository and module dependencies
+
+- **Independent product repository:** Not yet created
+- [Framework repository catalog](../README.md)
+
+**Related modules and repositories (design references; not proof of runtime integration):**
+
+- **NextSearch** — Not yet created · [Framework specification](../NextSearch/README.md)
+- **NextDocs** — Not yet created · [Framework specification](../NextDocs/README.md)
+- **NextAI** — Not yet created · [Framework specification](../NextAI/README.md)
+
 ## Purpose
 
 NextKnowledge is the NextLife application workspace for knowledge bases, institutional information discovery, and reusable guidance.

@@ -6,6 +6,17 @@
 
 NextCode, NextLife'ın sağlayıcıdan bağımsız kaynak kod ve sürüm yönetimi bileşeni olarak planlanmaktadır. GitHub ilk çalışma altyapısıdır; yerel altyapı yalnızca yayın hedefi değil, iş sürekliliği ve gelecekteki entegrasyon seçeneğidir.
 
+## Depo ve modül bağımlılıkları
+
+- **Bağımsız ürün deposu:** Henüz oluşturulmadı
+- [Framework depo kataloğu](../README.tr.md)
+
+**İlgili modüller ve depolar (tasarım bağlantılarıdır; çalışan entegrasyon kanıtı değildir):**
+
+- [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper) · [Framework tanımı](../NextDeveloper/README.tr.md)
+- [NextID](https://github.com/human-centered-computing/nextid) · [Framework tanımı](../NextID/README.tr.md)
+- **NextRole** — Henüz oluşturulmadı · [Framework tanımı](../NextRole/README.tr.md)
+
 ## Kapsam
 
 - Bağımsız ürün depoları, Git geçmişi, dallar, etiketler, pull request, inceleme kanıtları ve sürüm kayıtları.

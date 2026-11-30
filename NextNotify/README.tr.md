@@ -4,6 +4,17 @@
 
 > **Yerelleştirme standardı:** İngilizce esas, varsayılan ve yedek dildir; Almanca, Türkçe ve Arapça zorunlu seçilebilir çevirilerdir. Mevcut ek diller korunabilir. Bkz. [HCC politikası](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
+## Depo ve modül bağımlılıkları
+
+- **Bağımsız ürün deposu:** Henüz oluşturulmadı
+- [Framework depo kataloğu](../README.tr.md)
+
+**İlgili modüller ve depolar (tasarım bağlantılarıdır; çalışan entegrasyon kanıtı değildir):**
+
+- **NextIntegration** — Henüz oluşturulmadı · [Framework tanımı](../NextIntegration/README.tr.md)
+- **NextMessage** — Henüz oluşturulmadı · [Framework tanımı](../NextMessage/README.tr.md)
+- [NextID](https://github.com/human-centered-computing/nextid) · [Framework tanımı](../NextID/README.tr.md)
+
 ## Amaç
 
 NextNotify, NextLife platformunda olay tetiklemeli uyarılar, bildirimler ve teslim tercihleri için planlanan uygulama çalışma alanıdır.

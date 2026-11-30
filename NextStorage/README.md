@@ -4,6 +4,17 @@
 
 > **Localization standard:** English is the canonical, default and fallback language; German, Turkish and Arabic are required selectable translations. Existing additional languages may be retained. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
+## Repository and module dependencies
+
+- **Independent product repository:** Not yet created
+- [Framework repository catalog](../README.md)
+
+**Related modules and repositories (design references; not proof of runtime integration):**
+
+- [NextID](https://github.com/human-centered-computing/nextid) · [Framework specification](../NextID/README.md)
+- **NextRole** — Not yet created · [Framework specification](../NextRole/README.md)
+- **NextArchive** — Not yet created · [Framework specification](../NextArchive/README.md)
+
 ## Purpose
 
 NextStorage is the NextLife application workspace for file and object storage, storage permissions, and secure content delivery.

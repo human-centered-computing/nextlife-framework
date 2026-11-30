@@ -2,6 +2,52 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
+## Framework repository catalog
+
+The Framework retains module names, responsibilities, interfaces and integration references. Each product's implementation, releases and operational configuration belong in its independently owned repository. The following links identify existing independent repositories; a pending entry links only to its Framework specification until the corresponding repository exists.
+
+### Verified independent repositories (3)
+
+- [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper) · [Framework specification](NextDeveloper/README.md)
+- [NextID](https://github.com/human-centered-computing/nextid) · [Framework specification](NextID/README.md)
+- [NextPerson](https://github.com/human-centered-computing/next-person) · [Framework specification](NextPerson/README.md)
+
+### Independent repository not yet created (28)
+
+- [NextAgora](NextAgora/README.md) — Not yet created
+- [NextCode](NextCode/README.md) — Not yet created
+- [NextContribution](NextContribution/README.md) — Not yet created
+- [NextAI](NextAI/README.md) — Not yet created
+- [NextApproval](NextApproval/README.md) — Not yet created
+- [NextArchive](NextArchive/README.md) — Not yet created
+- [NextAudit](NextAudit/README.md) — Not yet created
+- [NextData](NextData/README.md) — Not yet created
+- [NextDocs](NextDocs/README.md) — Not yet created
+- [NextFlow](NextFlow/README.md) — Not yet created
+- [NextForm](NextForm/README.md) — Not yet created
+- [NextIntegration](NextIntegration/README.md) — Not yet created
+- [NextKnowledge](NextKnowledge/README.md) — Not yet created
+- [NextLog](NextLog/README.md) — Not yet created
+- [NextMessage](NextMessage/README.md) — Not yet created
+- [NextMonitor](NextMonitor/README.md) — Not yet created
+- [NextNotify](NextNotify/README.md) — Not yet created
+- [NextOrg](NextOrg/README.md) — Not yet created
+- [NextProject](NextProject/README.md) — Not yet created
+- [NextReport](NextReport/README.md) — Not yet created
+- [NextResult](NextResult/README.md) — Not yet created
+- [NextRole](NextRole/README.md) — Not yet created
+- [NextSearch](NextSearch/README.md) — Not yet created
+- [NextStorage](NextStorage/README.md) — Not yet created
+- [NextTask](NextTask/README.md) — Not yet created
+- [NextView](NextView/README.md) — Not yet created
+- [NextVoice](NextVoice/README.md) — Not yet created
+- [NextVote](NextVote/README.md) — Not yet created
+
+### Related foundation repositories
+
+- [NextConfig](https://github.com/human-centered-computing/nextconfig)
+- [NextRoadmap](https://github.com/human-centered-computing/nextroadmap)
+
 ## Vision
 
 NextLife aims to support human-centered digital transformation by connecting people, organizations, research, and modular digital services. The platform prioritizes participation, accountability, human rights, transparent contributions, interoperable open-source components, and responsible experimentation.

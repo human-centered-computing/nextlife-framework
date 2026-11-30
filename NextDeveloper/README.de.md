@@ -4,6 +4,21 @@
 
 > **Lokalisierungsstandard:** Englisch ist die maßgebliche Standard- und Ausweichsprache; Deutsch, Türkisch und Arabisch sind obligatorische auswählbare Übersetzungen. Bestehende zusätzliche Sprachen können beibehalten werden. Siehe [HCC-Richtlinie](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
+## Repository und Modulabhängigkeiten
+
+- **Eigenständiges Produkt-Repository:** [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper)
+- [Framework-Repository-Katalog](../README.de.md)
+
+**Verbundene Module und Repositories (Entwurfsreferenzen, kein Nachweis laufender Integrationen):**
+
+- **NextCode** — Noch nicht erstellt · [Framework-Spezifikation](../NextCode/README.de.md)
+- **NextAI** — Noch nicht erstellt · [Framework-Spezifikation](../NextAI/README.de.md)
+- **NextProject** — Noch nicht erstellt · [Framework-Spezifikation](../NextProject/README.de.md)
+- **NextContribution** — Noch nicht erstellt · [Framework-Spezifikation](../NextContribution/README.de.md)
+- **NextAudit** — Noch nicht erstellt · [Framework-Spezifikation](../NextAudit/README.de.md)
+- **NextResult** — Noch nicht erstellt · [Framework-Spezifikation](../NextResult/README.de.md)
+- [NextRoadmap](https://github.com/human-centered-computing/nextroadmap)
+
 ## Zweck
 
 NextDeveloper ist die geplante unabhängige, quelloffene, menschenzentrierte Softwarefabrik von Human-Centered Computing. Sie koordiniert menschliche, KI-gestützte und hybride Entwicklung, statt die Quell-Repositories der erstellten Produkte zu besitzen. Dieser NextLife-Arbeitsbereich definiert die Beziehung zum übergeordneten Framework.
@@ -27,5 +42,3 @@ Die eigene Implementierung der Fabrik soll im separaten Organisations-Repository
 Das persönliche NextLife-Repository enthält einen [bestehenden NextDeveloper-Anwendungsarbeitsbereich](https://github.com/muratdelen/NextLife/tree/main/apps/NextDeveloper). Er dient als Referenz für spätere Bewertung und Migration; **sein Quellcode und seine Konfiguration wurden noch nicht hierher kopiert**. Prüfen Sie Abhängigkeiten, Lizenzen, Datenschutz und Geheimnisse vor jeder Migration.
 
 **Status:** Nur Dokumentationsgerüst; dieses Repository enthält noch keine migrierte Anwendungsimplementierung.
-
-

@@ -4,6 +4,16 @@
 
 > **Localization standard:** English is the canonical, default and fallback language; German, Turkish and Arabic are required selectable translations. Existing additional languages may be retained. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
+## Repository and module dependencies
+
+- **Independent product repository:** Not yet created
+- [Framework repository catalog](../README.md)
+
+**Related modules and repositories (design references; not proof of runtime integration):**
+
+- **NextLog** — Not yet created · [Framework specification](../NextLog/README.md)
+- **NextIntegration** — Not yet created · [Framework specification](../NextIntegration/README.md)
+
 ## Purpose
 
 NextMonitor is the NextLife application workspace for service health, observability, metrics, and operational monitoring.

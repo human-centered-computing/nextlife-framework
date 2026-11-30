@@ -4,6 +4,19 @@
 
 > **Localization standard:** English is the canonical and fallback language; German, Turkish and Arabic are selectable translations. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
+## Repository and module dependencies
+
+- **Independent product repository:** Not yet created
+- [Framework repository catalog](../README.md)
+
+**Related modules and repositories (design references; not proof of runtime integration):**
+
+- **NextContribution** — Not yet created · [Framework specification](../NextContribution/README.md)
+- **NextResult** — Not yet created · [Framework specification](../NextResult/README.md)
+- **NextLog** — Not yet created · [Framework specification](../NextLog/README.md)
+- [NextID](https://github.com/human-centered-computing/nextid) · [Framework specification](../NextID/README.md)
+- **NextRole** — Not yet created · [Framework specification](../NextRole/README.md)
+
 ## Purpose
 
 NextAudit is the NextLife application workspace for tamper-evident activity auditing, accountability, and review trails.

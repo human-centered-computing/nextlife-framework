@@ -6,6 +6,18 @@
 
 **Amaç:** NextProject, paydaş geri bildirimlerinden ve doğrulanan yapısal ihtiyaçlardan **kalıcı kurumsal dönüşüm projeleri** oluşturmak, yürütmek ve etkilerini ölçmek üzere planlanan NextLife uygulama modülüdür. Geri bildirim toplama veya günlük görev listesi değil, **proje yaşam döngüsü** burada yönetilir.
 
+## Depo ve modül bağımlılıkları
+
+- **Bağımsız ürün deposu:** Henüz oluşturulmadı
+- [Framework depo kataloğu](../README.tr.md)
+
+**İlgili modüller ve depolar (tasarım bağlantılarıdır; çalışan entegrasyon kanıtı değildir):**
+
+- **NextVoice** — Henüz oluşturulmadı · [Framework tanımı](../NextVoice/README.tr.md)
+- **NextTask** — Henüz oluşturulmadı · [Framework tanımı](../NextTask/README.tr.md)
+- **NextApproval** — Henüz oluşturulmadı · [Framework tanımı](../NextApproval/README.tr.md)
+- **NextResult** — Henüz oluşturulmadı · [Framework tanımı](../NextResult/README.tr.md)
+
 ## Her geri bildirimin üç etkisi
 
 **Her geri bildirim üç ayrı etki bakımından incelenecek ve her birinin değerlendirme sonucu kaydedilecektir.**

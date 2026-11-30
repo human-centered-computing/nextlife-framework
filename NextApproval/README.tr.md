@@ -4,6 +4,18 @@
 
 > **Yerelleştirme standardı:** İngilizce esas, varsayılan ve yedek dildir; Almanca, Türkçe ve Arapça zorunlu seçilebilir çevirilerdir. Mevcut ek diller korunabilir. Bkz. [HCC politikası](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
+## Depo ve modül bağımlılıkları
+
+- **Bağımsız ürün deposu:** Henüz oluşturulmadı
+- [Framework depo kataloğu](../README.tr.md)
+
+**İlgili modüller ve depolar (tasarım bağlantılarıdır; çalışan entegrasyon kanıtı değildir):**
+
+- [NextID](https://github.com/human-centered-computing/nextid) · [Framework tanımı](../NextID/README.tr.md)
+- **NextRole** — Henüz oluşturulmadı · [Framework tanımı](../NextRole/README.tr.md)
+- **NextFlow** — Henüz oluşturulmadı · [Framework tanımı](../NextFlow/README.tr.md)
+- **NextLog** — Henüz oluşturulmadı · [Framework tanımı](../NextLog/README.tr.md)
+
 ## Amaç
 
 NextApproval, NextLife platformunda onay talepleri, karar adımları, yetkilendirme ve onay geçmişi için planlanan uygulama çalışma alanıdır.

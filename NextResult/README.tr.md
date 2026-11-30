@@ -8,6 +8,18 @@
 
 **Mevcut durum:** Yalnızca mimari ve belgelendirme hazırdır. Bu depoda çalışan NextResult servisi, API, veritabanı, otomatik değerlendirme veya kurumsal entegrasyon henüz yoktur.
 
+## Depo ve modül bağımlılıkları
+
+- **Bağımsız ürün deposu:** Henüz oluşturulmadı
+- [Framework depo kataloğu](../README.tr.md)
+
+**İlgili modüller ve depolar (tasarım bağlantılarıdır; çalışan entegrasyon kanıtı değildir):**
+
+- **NextVoice** — Henüz oluşturulmadı · [Framework tanımı](../NextVoice/README.tr.md)
+- **NextVote** — Henüz oluşturulmadı · [Framework tanımı](../NextVote/README.tr.md)
+- **NextProject** — Henüz oluşturulmadı · [Framework tanımı](../NextProject/README.tr.md)
+- **NextAudit** — Henüz oluşturulmadı · [Framework tanımı](../NextAudit/README.tr.md)
+
 ## Faaliyet, çıktı ve insani sonuç arasındaki fark
 
 - **Faaliyet:** Kurumun yanıt vermesi, oylama yapması, görev ataması veya proje başlatması.

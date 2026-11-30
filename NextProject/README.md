@@ -6,6 +6,18 @@
 
 **Purpose:** NextProject is the proposed NextLife application for turning validated, structural needs and stakeholder feedback into accountable institutional transformation projects. It owns the **project lifecycle**, not the intake or routine task queues.
 
+## Repository and module dependencies
+
+- **Independent product repository:** Not yet created
+- [Framework repository catalog](../README.md)
+
+**Related modules and repositories (design references; not proof of runtime integration):**
+
+- **NextVoice** — Not yet created · [Framework specification](../NextVoice/README.md)
+- **NextTask** — Not yet created · [Framework specification](../NextTask/README.md)
+- **NextApproval** — Not yet created · [Framework specification](../NextApproval/README.md)
+- **NextResult** — Not yet created · [Framework specification](../NextResult/README.md)
+
 ## Three impacts of every feedback
 
 Every feedback record must expose **three evaluated impact tracks**. Each track has its own status, evidence, rationale, assigned responsibility, and an outcome visible to the authorized requester:

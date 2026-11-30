@@ -4,6 +4,18 @@
 
 > **Localization standard:** English is the canonical and fallback language; German, Turkish and Arabic are selectable translations. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
+## Repository and module dependencies
+
+- **Independent product repository:** Not yet created
+- [Framework repository catalog](../README.md)
+
+**Related modules and repositories (design references; not proof of runtime integration):**
+
+- [NextID](https://github.com/human-centered-computing/nextid) · [Framework specification](../NextID/README.md)
+- **NextRole** — Not yet created · [Framework specification](../NextRole/README.md)
+- **NextVoice** — Not yet created · [Framework specification](../NextVoice/README.md)
+- **NextProject** — Not yet created · [Framework specification](../NextProject/README.md)
+
 ## Purpose
 
 NextTask is the NextLife application workspace for task assignment, status tracking, deadlines, and team coordination.

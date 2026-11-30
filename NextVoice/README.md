@@ -8,6 +8,18 @@
 
 This folder defines a proposed module; **no NextVoice service, protected data store, survey API or NextResult integration has been implemented here**.
 
+## Repository and module dependencies
+
+- **Independent product repository:** Not yet created
+- [Framework repository catalog](../README.md)
+
+**Related modules and repositories (design references; not proof of runtime integration):**
+
+- **NextForm** — Not yet created · [Framework specification](../NextForm/README.md)
+- **NextTask** — Not yet created · [Framework specification](../NextTask/README.md)
+- **NextProject** — Not yet created · [Framework specification](../NextProject/README.md)
+- **NextResult** — Not yet created · [Framework specification](../NextResult/README.md)
+
 ## Two complementary NextVoice uses
 
 1. **Participation and feedback:** Let a person describe a problem, make a suggestion, propose a solution, request information, report an unmet need or challenge an institutional response.

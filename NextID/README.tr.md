@@ -4,6 +4,19 @@
 
 > **Yerelleştirme standardı:** İngilizce esas, varsayılan ve yedek dildir; Almanca, Türkçe ve Arapça zorunlu seçilebilir çevirilerdir. Mevcut ek diller korunabilir. Bkz. [HCC politikası](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
+## Depo ve modül bağımlılıkları
+
+- **Bağımsız ürün deposu:** [NextID](https://github.com/human-centered-computing/nextid)
+- [Framework depo kataloğu](../README.tr.md)
+
+**İlgili modüller ve depolar (tasarım bağlantılarıdır; çalışan entegrasyon kanıtı değildir):**
+
+- **NextRole** — Henüz oluşturulmadı · [Framework tanımı](../NextRole/README.tr.md)
+- **NextOrg** — Henüz oluşturulmadı · [Framework tanımı](../NextOrg/README.tr.md)
+- **NextLog** — Henüz oluşturulmadı · [Framework tanımı](../NextLog/README.tr.md)
+- [NextPerson](https://github.com/human-centered-computing/next-person) · [Framework tanımı](../NextPerson/README.tr.md)
+- [NextConfig](https://github.com/human-centered-computing/nextconfig)
+
 ## Amaç
 
 NextID, NextLife platformunda merkezî kimlik, kimlik doğrulama, tek oturum açma ve hesap yaşam döngüsü için planlanan uygulama çalışma alanıdır.

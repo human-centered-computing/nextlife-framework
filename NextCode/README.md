@@ -6,6 +6,17 @@
 
 NextCode is the proposed provider-independent source-code and version-management component of NextLife. GitHub is the first operational backend; local infrastructure is a continuity and future integration option, not an optional publication-only destination.
 
+## Repository and module dependencies
+
+- **Independent product repository:** Not yet created
+- [Framework repository catalog](../README.md)
+
+**Related modules and repositories (design references; not proof of runtime integration):**
+
+- [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper) · [Framework specification](../NextDeveloper/README.md)
+- [NextID](https://github.com/human-centered-computing/nextid) · [Framework specification](../NextID/README.md)
+- **NextRole** — Not yet created · [Framework specification](../NextRole/README.md)
+
 ## Scope
 
 - Independent product repositories, Git history, branches, tags, pull requests, review evidence and release metadata.

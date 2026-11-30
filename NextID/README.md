@@ -4,6 +4,19 @@
 
 > **Localization standard:** English is the canonical, default and fallback language; German, Turkish and Arabic are required selectable translations. Existing additional languages may be retained. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
+## Repository and module dependencies
+
+- **Independent product repository:** [NextID](https://github.com/human-centered-computing/nextid)
+- [Framework repository catalog](../README.md)
+
+**Related modules and repositories (design references; not proof of runtime integration):**
+
+- **NextRole** — Not yet created · [Framework specification](../NextRole/README.md)
+- **NextOrg** — Not yet created · [Framework specification](../NextOrg/README.md)
+- **NextLog** — Not yet created · [Framework specification](../NextLog/README.md)
+- [NextPerson](https://github.com/human-centered-computing/next-person) · [Framework specification](../NextPerson/README.md)
+- [NextConfig](https://github.com/human-centered-computing/nextconfig)
+
 ## Purpose
 
 NextID is the NextLife application workspace for central identity, authentication, single sign-on, and account lifecycle.
