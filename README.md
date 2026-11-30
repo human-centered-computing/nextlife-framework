@@ -80,7 +80,7 @@ NextRoadmap is the analysis and planning workspace, while NextDeveloper coordina
 
 ## Application Modules
 
-Most application folders remain documentation scaffolds. The previous Angular shell is now in [NextLife/frontend](NextLife/README.md); NextRole and [NextSupport](NextSupport/README.md) service code has been migrated, and NextLog builds its migrated original private backend (not a third-party Core). NextID remains a separate product repository. See [migration provenance](migration-provenance.json) and each module README for precise status. Harran configuration is maintained exclusively in private NextConfig. Local checks were reported successful on 30 November 2026; no production cutover is claimed.
+Most application folders remain documentation scaffolds. The previous Angular shell is now in [independent NextLife product](https://github.com/human-centered-computing/nextlife); NextRole and [NextSupport](NextSupport/README.md) service code has been migrated, and NextLog builds its migrated original private backend (not a third-party Core). NextID remains a separate product repository. See [migration provenance](migration-provenance.json) and each module README for precise status. Harran configuration is maintained exclusively in private NextConfig. Local checks were reported successful on 30 November 2026; no production cutover is claimed.
 
 - [NextAI](NextAI/README.md) · [EN](NextAI/README.md) · [DE](NextAI/README.de.md) · [TR](NextAI/README.tr.md) · [AR](NextAI/README.ar.md)
 - [NextApproval](NextApproval/README.md) · [EN](NextApproval/README.md) · [DE](NextApproval/README.de.md) · [TR](NextApproval/README.tr.md) · [AR](NextApproval/README.ar.md)
@@ -131,3 +131,7 @@ Contributions are accepted under the same license.
 - [Cite NextLife](CITATION.cff)
 
 Founding recognition is separate from the authorship and rights of subsequent contributors. See the linked records for evidence and limitations.
+
+## Independent product source and local Docker
+
+NextLife, NextID, NextRole, NextLog and NextSupport executable source is now owned by their independent HCC repositories. Framework no longer duplicates those implementation trees. Use `nextconfig/harran.edu.tr/run.sh up -d --build` for the prepared institution deployment, or the per-module launchers. Other entries remain at the actual implementation status stated in their product repositories; documentation is not a runnable application.

@@ -18,5 +18,12 @@
   },
   "openSourceCoreRepository": "https://github.com/human-centered-computing/nextopensource/tree/main/Core",
   "nextLogClassification": "Original private product code migrated to NextLog/backend; not a third-party open-source baseline",
-  "originalNextLogSourceCommit": "f8b19a813c419a636af01ccd95b5c187473301f2"
+  "originalNextLogSourceCommit": "f8b19a813c419a636af01ccd95b5c187473301f2",
+  "currentProductRepositories": {
+    "NextLife": "https://github.com/human-centered-computing/nextlife",
+    "NextRole": "https://github.com/human-centered-computing/nextrole",
+    "NextLog": "https://github.com/human-centered-computing/nextlog",
+    "NextSupport": "https://github.com/human-centered-computing/nextsupport"
+  },
+  "frameworkRuntimeSourceRetired": true
 }

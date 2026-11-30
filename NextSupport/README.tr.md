@@ -1,9 +1,10 @@
-# NextSupport
+# NextSupport — tanım
 
-[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+Çalışan kaynaklar ve Dockerfile artık [bağımsız ürün deposundadır](https://github.com/human-centered-computing/nextsupport). Framework aynı kaynak kodunu ikinci kez tutmaz; tanım ve geçmiş başvurusudur.
 
-- **Bağımsız ürün deposu:** [NextSupport](https://github.com/human-centered-computing/nextsupport)
+```bash
+cd nextconfig/harran.edu.tr/NextSupport
+./run.sh up -d --build
+```
 
-Uygulama kodu ve yerel Compose projesi şu anda Framework içinde kalmaktadır; bağımsız kod aktarımı ve doğrulaması ayrı çalışmadır. Bu depo çalışan bir kurulum iddiasında bulunmaz.
-
-Bu modül ayrı kurulur ve ortak NextID girişini kullanır. Harran ayarları ve marka dosyaları yalnızca özel NextConfig deposunun harran.edu.tr dizininden okunur. 30 Kasım 2026 tarihinde yerel giriş ve servis kontrolleri yapıldı. Gerçek kullanıcılar ve canlı veriler taşınmadı; canlı sisteme geçiş yapılmadı. Ayrıntılar ve kaynak geçmişi için İngilizce README ile migration-provenance.json dosyasına bakın.
+Kurum ayarları NextConfig altında tutulur, kaynaklar sabitlenmiş HCC sürümlerinden çekilir. Yerel DNS ve TLS kurulumu kurum kılavuzunda açıklanır.

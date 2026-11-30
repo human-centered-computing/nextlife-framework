@@ -6,7 +6,7 @@
 
 يستخدم NextID مصدر Core/NextID-Core/source المثبت والمتحقق منه بواسطة core.lock. النواة المسجلة حالياً هي NextID-Core فقط؛ يجب تسجيل أي مكونات أخرى مع مصادرها وتراخيصها قبل استخدامها.
 
-NextLog شفرة منتج خاصة أصلية تحت NextLog/backend وليست نواة معلنة مفتوحة المصدر. توجد شفرة NextRole في NextRole/service. تاريخ المصدر موثق في migration-provenance.json.
+NextLog شفرة منتج خاصة أصلية تحت human-centered-computing/nextlog وليست نواة معلنة مفتوحة المصدر. توجد شفرة NextRole في human-centered-computing/nextrole. تاريخ المصدر موثق في migration-provenance.json.
 
 ## السجل التاريخي والضمانات
 
