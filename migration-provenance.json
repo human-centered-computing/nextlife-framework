@@ -6,14 +6,17 @@
   "migrated": [
     "frontend (excluding build output, dependencies and secrets)",
     "services/nextrole-core",
-    "services/nextsupport-core"
+    "services/nextsupport-core",
+    "NextLog-Core/backend at f8b19a813c419a636af01ccd95b5c187473301f2 (original user-owned private product)"
   ],
-  "coreNextLogCommit": "f8b19a813c419a636af01ccd95b5c187473301f2",
   "institutionConfig": "https://github.com/human-centered-computing/nextconfig/tree/main/harran.edu.tr",
   "licenseNote": "Preserve upstream and original author rights. The parent repository license does not automatically relicense the independent Core. This preparation does not publish a release.",
   "sourceFileHashes": {
     "services/nextrole-core/server.py": "42bfa1b37cd852c24323f33204f2d12b10cca3c8c0ca8299d0b5d91f87efbc50",
     "services/nextsupport-core/server.py": "60a5181b0572897449600b3e44463ee4c175456f49da07d0e23f206e91f58444",
     "frontend/package-lock.json": "77adb95e16d997fbeac255c00984659a90cb042fb7dcd5bb5ffd1c7903294996"
-  }
+  },
+  "openSourceCoreRepository": "https://github.com/human-centered-computing/nextopensource/tree/main/Core",
+  "nextLogClassification": "Original private product code migrated to NextLog/backend; not a third-party open-source baseline",
+  "originalNextLogSourceCommit": "f8b19a813c419a636af01ccd95b5c187473301f2"
 }

@@ -24,7 +24,7 @@
     },
     "api": {
       "build": {
-        "context": "../Core/NextLog-Core/backend"
+        "context": "./backend"
       },
       "image": "hcc/nextlog:local",
       "depends_on": {

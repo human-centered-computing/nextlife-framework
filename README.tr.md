@@ -1,6 +1,6 @@
 # NextLife
 
-> Güncel yerel durum (30 Kasım 2026): NextLife arayüzü, NextRole ve NextSupport kodları taşındı; NextLog sabitlenmiş Core kaynağıyla ayrı paketlendi. Modüller bağımsız kuruluyor ve ortak NextID girişini kullanıyor. Harran ayarları yalnızca NextConfig/harran.edu.tr altında. Diğer modüllerin taşıma durumu kurum kataloğunda; canlı sisteme geçiş yapılmadı.
+> Güncel yerel durum (30 Kasım 2026): NextLife arayüzü, NextRole ve NextSupport kodları taşındı; NextLog özel ürün servis koduyla ayrı paketlendi. Modüller bağımsız kuruluyor ve ortak NextID girişini kullanıyor. Harran ayarları yalnızca NextConfig/harran.edu.tr altında. Diğer modüllerin taşıma durumu kurum kataloğunda; canlı sisteme geçiş yapılmadı.
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 

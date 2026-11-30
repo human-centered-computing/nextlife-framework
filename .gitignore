@@ -7,3 +7,8 @@ node_modules/
 dist/
 .angular/
 __pycache__/
+
+/Core/NextID-Core/
+/Core/NextRole-Core/
+/Core/NextLog-Core/
+**/target/
