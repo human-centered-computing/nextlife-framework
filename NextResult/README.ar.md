@@ -10,15 +10,15 @@
 
 ## المستودع واعتماديات الوحدات
 
-- **مستودع المنتج المستقل:** لم يُنشأ بعد
+- **مستودع المنتج المستقل:** [NextResult](https://github.com/human-centered-computing/nextresult)
 - [دليل مستودعات إطار العمل](../README.ar.md)
 
 **الوحدات والمستودعات المرتبطة (مراجع تصميمية وليست دليلًا على تكامل عامل):**
 
-- **NextVoice** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextVoice/README.ar.md)
-- **NextVote** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextVote/README.ar.md)
-- **NextProject** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextProject/README.ar.md)
-- **NextAudit** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextAudit/README.ar.md)
+- [NextVoice](https://github.com/human-centered-computing/nextvoice) · [مواصفات إطار العمل](../NextVoice/README.ar.md)
+- [NextVote](https://github.com/human-centered-computing/nextvote) · [مواصفات إطار العمل](../NextVote/README.ar.md)
+- [NextProject](https://github.com/human-centered-computing/nextproject) · [مواصفات إطار العمل](../NextProject/README.ar.md)
+- [NextAudit](https://github.com/human-centered-computing/nextaudit) · [مواصفات إطار العمل](../NextAudit/README.ar.md)
 
 ## التمييز بين الأنشطة والمخرجات والنتائج الإنسانية
 

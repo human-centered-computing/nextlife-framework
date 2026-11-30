@@ -6,15 +6,15 @@
 
 ## Depo ve modül bağımlılıkları
 
-- **Bağımsız ürün deposu:** Henüz oluşturulmadı
+- **Bağımsız ürün deposu:** [NextForm](https://github.com/human-centered-computing/nextform)
 - [Framework depo kataloğu](../README.tr.md)
 
 **İlgili modüller ve depolar (tasarım bağlantılarıdır; çalışan entegrasyon kanıtı değildir):**
 
 - [NextID](https://github.com/human-centered-computing/nextid) · [Framework tanımı](../NextID/README.tr.md)
-- **NextData** — Henüz oluşturulmadı · [Framework tanımı](../NextData/README.tr.md)
-- **NextVoice** — Henüz oluşturulmadı · [Framework tanımı](../NextVoice/README.tr.md)
-- **NextVote** — Henüz oluşturulmadı · [Framework tanımı](../NextVote/README.tr.md)
+- [NextData](https://github.com/human-centered-computing/nextdata) · [Framework tanımı](../NextData/README.tr.md)
+- [NextVoice](https://github.com/human-centered-computing/nextvoice) · [Framework tanımı](../NextVoice/README.tr.md)
+- [NextVote](https://github.com/human-centered-computing/nextvote) · [Framework tanımı](../NextVote/README.tr.md)
 
 ## Amaç
 

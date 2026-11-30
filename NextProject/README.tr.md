@@ -8,15 +8,15 @@
 
 ## Depo ve modül bağımlılıkları
 
-- **Bağımsız ürün deposu:** Henüz oluşturulmadı
+- **Bağımsız ürün deposu:** [NextProject](https://github.com/human-centered-computing/nextproject)
 - [Framework depo kataloğu](../README.tr.md)
 
 **İlgili modüller ve depolar (tasarım bağlantılarıdır; çalışan entegrasyon kanıtı değildir):**
 
-- **NextVoice** — Henüz oluşturulmadı · [Framework tanımı](../NextVoice/README.tr.md)
-- **NextTask** — Henüz oluşturulmadı · [Framework tanımı](../NextTask/README.tr.md)
-- **NextApproval** — Henüz oluşturulmadı · [Framework tanımı](../NextApproval/README.tr.md)
-- **NextResult** — Henüz oluşturulmadı · [Framework tanımı](../NextResult/README.tr.md)
+- [NextVoice](https://github.com/human-centered-computing/nextvoice) · [Framework tanımı](../NextVoice/README.tr.md)
+- [NextTask](https://github.com/human-centered-computing/nexttask) · [Framework tanımı](../NextTask/README.tr.md)
+- [NextApproval](https://github.com/human-centered-computing/nextapproval) · [Framework tanımı](../NextApproval/README.tr.md)
+- [NextResult](https://github.com/human-centered-computing/nextresult) · [Framework tanımı](../NextResult/README.tr.md)
 
 ## Her geri bildirimin üç etkisi
 

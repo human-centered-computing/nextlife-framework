@@ -8,14 +8,14 @@ NextCode is the proposed provider-independent source-code and version-management
 
 ## Repository and module dependencies
 
-- **Independent product repository:** Not yet created
+- **Independent product repository:** [NextCode](https://github.com/human-centered-computing/nextcode)
 - [Framework repository catalog](../README.md)
 
 **Related modules and repositories (design references; not proof of runtime integration):**
 
 - [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper) · [Framework specification](../NextDeveloper/README.md)
 - [NextID](https://github.com/human-centered-computing/nextid) · [Framework specification](../NextID/README.md)
-- **NextRole** — Not yet created · [Framework specification](../NextRole/README.md)
+- [NextRole](https://github.com/human-centered-computing/nextrole) · [Framework specification](../NextRole/README.md)
 
 ## Scope
 

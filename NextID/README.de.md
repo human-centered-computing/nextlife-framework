@@ -11,9 +11,9 @@
 
 **Verbundene Module und Repositories (Entwurfsreferenzen, kein Nachweis laufender Integrationen):**
 
-- **NextRole** — Noch nicht erstellt · [Framework-Spezifikation](../NextRole/README.de.md)
-- **NextOrg** — Noch nicht erstellt · [Framework-Spezifikation](../NextOrg/README.de.md)
-- **NextLog** — Noch nicht erstellt · [Framework-Spezifikation](../NextLog/README.de.md)
+- [NextRole](https://github.com/human-centered-computing/nextrole) · [Framework-Spezifikation](../NextRole/README.de.md)
+- [NextOrg](https://github.com/human-centered-computing/nextorg) · [Framework-Spezifikation](../NextOrg/README.de.md)
+- [NextLog](https://github.com/human-centered-computing/nextlog) · [Framework-Spezifikation](../NextLog/README.de.md)
 - [NextPerson](https://github.com/human-centered-computing/next-person) · [Framework-Spezifikation](../NextPerson/README.de.md)
 - [NextConfig](https://github.com/human-centered-computing/nextconfig)
 

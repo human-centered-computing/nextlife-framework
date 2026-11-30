@@ -10,15 +10,15 @@
 
 ## Depo ve modül bağımlılıkları
 
-- **Bağımsız ürün deposu:** Henüz oluşturulmadı
+- **Bağımsız ürün deposu:** [NextResult](https://github.com/human-centered-computing/nextresult)
 - [Framework depo kataloğu](../README.tr.md)
 
 **İlgili modüller ve depolar (tasarım bağlantılarıdır; çalışan entegrasyon kanıtı değildir):**
 
-- **NextVoice** — Henüz oluşturulmadı · [Framework tanımı](../NextVoice/README.tr.md)
-- **NextVote** — Henüz oluşturulmadı · [Framework tanımı](../NextVote/README.tr.md)
-- **NextProject** — Henüz oluşturulmadı · [Framework tanımı](../NextProject/README.tr.md)
-- **NextAudit** — Henüz oluşturulmadı · [Framework tanımı](../NextAudit/README.tr.md)
+- [NextVoice](https://github.com/human-centered-computing/nextvoice) · [Framework tanımı](../NextVoice/README.tr.md)
+- [NextVote](https://github.com/human-centered-computing/nextvote) · [Framework tanımı](../NextVote/README.tr.md)
+- [NextProject](https://github.com/human-centered-computing/nextproject) · [Framework tanımı](../NextProject/README.tr.md)
+- [NextAudit](https://github.com/human-centered-computing/nextaudit) · [Framework tanımı](../NextAudit/README.tr.md)
 
 ## Faaliyet, çıktı ve insani sonuç arasındaki fark
 

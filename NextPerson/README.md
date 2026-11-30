@@ -12,10 +12,10 @@
 **Related modules and repositories (design references; not proof of runtime integration):**
 
 - [NextID](https://github.com/human-centered-computing/nextid) · [Framework specification](../NextID/README.md)
-- **NextRole** — Not yet created · [Framework specification](../NextRole/README.md)
-- **NextIntegration** — Not yet created · [Framework specification](../NextIntegration/README.md)
-- **NextOrg** — Not yet created · [Framework specification](../NextOrg/README.md)
-- **NextLog** — Not yet created · [Framework specification](../NextLog/README.md)
+- [NextRole](https://github.com/human-centered-computing/nextrole) · [Framework specification](../NextRole/README.md)
+- [NextIntegration](https://github.com/human-centered-computing/nextintegration) · [Framework specification](../NextIntegration/README.md)
+- [NextOrg](https://github.com/human-centered-computing/nextorg) · [Framework specification](../NextOrg/README.md)
+- [NextLog](https://github.com/human-centered-computing/nextlog) · [Framework specification](../NextLog/README.md)
 - [NextConfig](https://github.com/human-centered-computing/nextconfig)
 
 ## Purpose

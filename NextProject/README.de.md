@@ -8,15 +8,15 @@
 
 ## Repository und Modulabhängigkeiten
 
-- **Eigenständiges Produkt-Repository:** Noch nicht erstellt
+- **Eigenständiges Produkt-Repository:** [NextProject](https://github.com/human-centered-computing/nextproject)
 - [Framework-Repository-Katalog](../README.de.md)
 
 **Verbundene Module und Repositories (Entwurfsreferenzen, kein Nachweis laufender Integrationen):**
 
-- **NextVoice** — Noch nicht erstellt · [Framework-Spezifikation](../NextVoice/README.de.md)
-- **NextTask** — Noch nicht erstellt · [Framework-Spezifikation](../NextTask/README.de.md)
-- **NextApproval** — Noch nicht erstellt · [Framework-Spezifikation](../NextApproval/README.de.md)
-- **NextResult** — Noch nicht erstellt · [Framework-Spezifikation](../NextResult/README.de.md)
+- [NextVoice](https://github.com/human-centered-computing/nextvoice) · [Framework-Spezifikation](../NextVoice/README.de.md)
+- [NextTask](https://github.com/human-centered-computing/nexttask) · [Framework-Spezifikation](../NextTask/README.de.md)
+- [NextApproval](https://github.com/human-centered-computing/nextapproval) · [Framework-Spezifikation](../NextApproval/README.de.md)
+- [NextResult](https://github.com/human-centered-computing/nextresult) · [Framework-Spezifikation](../NextResult/README.de.md)
 
 ## Drei Wirkungsdimensionen jeder Rückmeldung
 

@@ -12,10 +12,10 @@
 **İlgili modüller ve depolar (tasarım bağlantılarıdır; çalışan entegrasyon kanıtı değildir):**
 
 - [NextID](https://github.com/human-centered-computing/nextid) · [Framework tanımı](../NextID/README.tr.md)
-- **NextRole** — Henüz oluşturulmadı · [Framework tanımı](../NextRole/README.tr.md)
-- **NextIntegration** — Henüz oluşturulmadı · [Framework tanımı](../NextIntegration/README.tr.md)
-- **NextOrg** — Henüz oluşturulmadı · [Framework tanımı](../NextOrg/README.tr.md)
-- **NextLog** — Henüz oluşturulmadı · [Framework tanımı](../NextLog/README.tr.md)
+- [NextRole](https://github.com/human-centered-computing/nextrole) · [Framework tanımı](../NextRole/README.tr.md)
+- [NextIntegration](https://github.com/human-centered-computing/nextintegration) · [Framework tanımı](../NextIntegration/README.tr.md)
+- [NextOrg](https://github.com/human-centered-computing/nextorg) · [Framework tanımı](../NextOrg/README.tr.md)
+- [NextLog](https://github.com/human-centered-computing/nextlog) · [Framework tanımı](../NextLog/README.tr.md)
 - [NextConfig](https://github.com/human-centered-computing/nextconfig)
 
 ## Amaç

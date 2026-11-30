@@ -6,13 +6,13 @@
 
 ## Repository und Modulabhängigkeiten
 
-- **Eigenständiges Produkt-Repository:** Noch nicht erstellt
+- **Eigenständiges Produkt-Repository:** [NextNotify](https://github.com/human-centered-computing/nextnotify)
 - [Framework-Repository-Katalog](../README.de.md)
 
 **Verbundene Module und Repositories (Entwurfsreferenzen, kein Nachweis laufender Integrationen):**
 
-- **NextIntegration** — Noch nicht erstellt · [Framework-Spezifikation](../NextIntegration/README.de.md)
-- **NextMessage** — Noch nicht erstellt · [Framework-Spezifikation](../NextMessage/README.de.md)
+- [NextIntegration](https://github.com/human-centered-computing/nextintegration) · [Framework-Spezifikation](../NextIntegration/README.de.md)
+- [NextMessage](https://github.com/human-centered-computing/nextmessage) · [Framework-Spezifikation](../NextMessage/README.de.md)
 - [NextID](https://github.com/human-centered-computing/nextid) · [Framework-Spezifikation](../NextID/README.de.md)
 
 ## Zweck

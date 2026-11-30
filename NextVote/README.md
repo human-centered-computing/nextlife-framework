@@ -6,15 +6,15 @@
 
 ## Repository and module dependencies
 
-- **Independent product repository:** Not yet created
+- **Independent product repository:** [NextVote](https://github.com/human-centered-computing/nextvote)
 - [Framework repository catalog](../README.md)
 
 **Related modules and repositories (design references; not proof of runtime integration):**
 
 - [NextID](https://github.com/human-centered-computing/nextid) · [Framework specification](../NextID/README.md)
-- **NextRole** — Not yet created · [Framework specification](../NextRole/README.md)
-- **NextResult** — Not yet created · [Framework specification](../NextResult/README.md)
-- **NextForm** — Not yet created · [Framework specification](../NextForm/README.md)
+- [NextRole](https://github.com/human-centered-computing/nextrole) · [Framework specification](../NextRole/README.md)
+- [NextResult](https://github.com/human-centered-computing/nextresult) · [Framework specification](../NextResult/README.md)
+- [NextForm](https://github.com/human-centered-computing/nextform) · [Framework specification](../NextForm/README.md)
 
 ## Purpose
 

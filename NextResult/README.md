@@ -10,15 +10,15 @@
 
 ## Repository and module dependencies
 
-- **Independent product repository:** Not yet created
+- **Independent product repository:** [NextResult](https://github.com/human-centered-computing/nextresult)
 - [Framework repository catalog](../README.md)
 
 **Related modules and repositories (design references; not proof of runtime integration):**
 
-- **NextVoice** — Not yet created · [Framework specification](../NextVoice/README.md)
-- **NextVote** — Not yet created · [Framework specification](../NextVote/README.md)
-- **NextProject** — Not yet created · [Framework specification](../NextProject/README.md)
-- **NextAudit** — Not yet created · [Framework specification](../NextAudit/README.md)
+- [NextVoice](https://github.com/human-centered-computing/nextvoice) · [Framework specification](../NextVoice/README.md)
+- [NextVote](https://github.com/human-centered-computing/nextvote) · [Framework specification](../NextVote/README.md)
+- [NextProject](https://github.com/human-centered-computing/nextproject) · [Framework specification](../NextProject/README.md)
+- [NextAudit](https://github.com/human-centered-computing/nextaudit) · [Framework specification](../NextAudit/README.md)
 
 ## Distinguish activities, outputs and human outcomes
 

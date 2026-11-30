@@ -10,14 +10,14 @@ NextAgora ist der gemeinsame Denk-, Diskussions- und Forschungsraum innerhalb vo
 
 ## Repository und Modulabhängigkeiten
 
-- **Eigenständiges Produkt-Repository:** Noch nicht erstellt
+- **Eigenständiges Produkt-Repository:** [NextAgora](https://github.com/human-centered-computing/nextagora)
 - [Framework-Repository-Katalog](../README.de.md)
 
 **Verbundene Module und Repositories (Entwurfsreferenzen, kein Nachweis laufender Integrationen):**
 
 - [Human-Centered-Universe](https://github.com/human-centered-computing/human-centered-universe)
-- **NextKnowledge** — Noch nicht erstellt · [Framework-Spezifikation](../NextKnowledge/README.de.md)
-- **NextContribution** — Noch nicht erstellt · [Framework-Spezifikation](../NextContribution/README.de.md)
+- [NextKnowledge](https://github.com/human-centered-computing/nextknowledge) · [Framework-Spezifikation](../NextKnowledge/README.de.md)
+- [NextContribution](https://github.com/human-centered-computing/nextcontribution) · [Framework-Spezifikation](../NextContribution/README.de.md)
 
 ## Warum der Name „Agora“?
 

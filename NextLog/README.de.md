@@ -6,15 +6,15 @@
 
 ## Repository und Modulabhängigkeiten
 
-- **Eigenständiges Produkt-Repository:** Noch nicht erstellt
+- **Eigenständiges Produkt-Repository:** [NextLog](https://github.com/human-centered-computing/nextlog)
 - [Framework-Repository-Katalog](../README.de.md)
 
 **Verbundene Module und Repositories (Entwurfsreferenzen, kein Nachweis laufender Integrationen):**
 
 - [NextID](https://github.com/human-centered-computing/nextid) · [Framework-Spezifikation](../NextID/README.de.md)
-- **NextRole** — Noch nicht erstellt · [Framework-Spezifikation](../NextRole/README.de.md)
-- **NextMonitor** — Noch nicht erstellt · [Framework-Spezifikation](../NextMonitor/README.de.md)
-- **NextAudit** — Noch nicht erstellt · [Framework-Spezifikation](../NextAudit/README.de.md)
+- [NextRole](https://github.com/human-centered-computing/nextrole) · [Framework-Spezifikation](../NextRole/README.de.md)
+- [NextMonitor](https://github.com/human-centered-computing/nextmonitor) · [Framework-Spezifikation](../NextMonitor/README.de.md)
+- [NextAudit](https://github.com/human-centered-computing/nextaudit) · [Framework-Spezifikation](../NextAudit/README.de.md)
 
 ## Zweck
 
@@ -36,4 +36,4 @@ Dieser Arbeitsbereich enthält nun ein eigenständiges Compose-Projekt. Die Ober
 
 NextLog baut das private Protokollierungsprodukt des Nutzers in `backend/`, migriert aus der Revision f8b19a813c419a636af01ccd95b5c187473301f2 unter Erhalt von Eigentum und Herkunft. Es ist kein Open-Source-Core eines Dritten.
 
-Die Harran-Konfiguration wird ausschließlich in [NextConfig](https://github.com/human-centered-computing/nextconfig/tree/main/harran.edu.tr) verwaltet. Verwenden Sie dessen `scripts/module.sh`. Siehe [Migrationsherkunft](../migration-provenance.json). Die lokalen SSO/API-Prüfungen vom 30. November 2026 wurden als erfolgreich gemeldet; keine Produktionsumstellung wird behauptet. Das eigenständige Produkt-Repository wurde noch nicht erstellt.
+Die Harran-Konfiguration wird ausschließlich in [NextConfig](https://github.com/human-centered-computing/nextconfig/tree/main/harran.edu.tr) verwaltet. Verwenden Sie dessen `scripts/module.sh`. Siehe [Migrationsherkunft](../migration-provenance.json). Die lokalen SSO/API-Prüfungen vom 30. November 2026 wurden als erfolgreich gemeldet; keine Produktionsumstellung wird behauptet. Implementierung und lokales Compose-Projekt verbleiben derzeit im Framework; Quellcodeübertragung und Validierung sind gesonderte Arbeiten. Dieses Repository belegt keine lauffähige Bereitstellung.

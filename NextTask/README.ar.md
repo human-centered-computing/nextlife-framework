@@ -6,15 +6,15 @@
 
 ## المستودع واعتماديات الوحدات
 
-- **مستودع المنتج المستقل:** لم يُنشأ بعد
+- **مستودع المنتج المستقل:** [NextTask](https://github.com/human-centered-computing/nexttask)
 - [دليل مستودعات إطار العمل](../README.ar.md)
 
 **الوحدات والمستودعات المرتبطة (مراجع تصميمية وليست دليلًا على تكامل عامل):**
 
 - [NextID](https://github.com/human-centered-computing/nextid) · [مواصفات إطار العمل](../NextID/README.ar.md)
-- **NextRole** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextRole/README.ar.md)
-- **NextVoice** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextVoice/README.ar.md)
-- **NextProject** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextProject/README.ar.md)
+- [NextRole](https://github.com/human-centered-computing/nextrole) · [مواصفات إطار العمل](../NextRole/README.ar.md)
+- [NextVoice](https://github.com/human-centered-computing/nextvoice) · [مواصفات إطار العمل](../NextVoice/README.ar.md)
+- [NextProject](https://github.com/human-centered-computing/nextproject) · [مواصفات إطار العمل](../NextProject/README.ar.md)
 
 ## الغرض
 

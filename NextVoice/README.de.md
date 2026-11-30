@@ -10,15 +10,15 @@
 
 ## Repository und Modulabhängigkeiten
 
-- **Eigenständiges Produkt-Repository:** Noch nicht erstellt
+- **Eigenständiges Produkt-Repository:** [NextVoice](https://github.com/human-centered-computing/nextvoice)
 - [Framework-Repository-Katalog](../README.de.md)
 
 **Verbundene Module und Repositories (Entwurfsreferenzen, kein Nachweis laufender Integrationen):**
 
-- **NextForm** — Noch nicht erstellt · [Framework-Spezifikation](../NextForm/README.de.md)
-- **NextTask** — Noch nicht erstellt · [Framework-Spezifikation](../NextTask/README.de.md)
-- **NextProject** — Noch nicht erstellt · [Framework-Spezifikation](../NextProject/README.de.md)
-- **NextResult** — Noch nicht erstellt · [Framework-Spezifikation](../NextResult/README.de.md)
+- [NextForm](https://github.com/human-centered-computing/nextform) · [Framework-Spezifikation](../NextForm/README.de.md)
+- [NextTask](https://github.com/human-centered-computing/nexttask) · [Framework-Spezifikation](../NextTask/README.de.md)
+- [NextProject](https://github.com/human-centered-computing/nextproject) · [Framework-Spezifikation](../NextProject/README.de.md)
+- [NextResult](https://github.com/human-centered-computing/nextresult) · [Framework-Spezifikation](../NextResult/README.de.md)
 
 ## Zwei Kernfunktionen
 

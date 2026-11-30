@@ -11,12 +11,12 @@
 
 **Verbundene Module und Repositories (Entwurfsreferenzen, kein Nachweis laufender Integrationen):**
 
-- **NextCode** — Noch nicht erstellt · [Framework-Spezifikation](../NextCode/README.de.md)
-- **NextAI** — Noch nicht erstellt · [Framework-Spezifikation](../NextAI/README.de.md)
-- **NextProject** — Noch nicht erstellt · [Framework-Spezifikation](../NextProject/README.de.md)
-- **NextContribution** — Noch nicht erstellt · [Framework-Spezifikation](../NextContribution/README.de.md)
-- **NextAudit** — Noch nicht erstellt · [Framework-Spezifikation](../NextAudit/README.de.md)
-- **NextResult** — Noch nicht erstellt · [Framework-Spezifikation](../NextResult/README.de.md)
+- [NextCode](https://github.com/human-centered-computing/nextcode) · [Framework-Spezifikation](../NextCode/README.de.md)
+- [NextAI](https://github.com/human-centered-computing/nextai) · [Framework-Spezifikation](../NextAI/README.de.md)
+- [NextProject](https://github.com/human-centered-computing/nextproject) · [Framework-Spezifikation](../NextProject/README.de.md)
+- [NextContribution](https://github.com/human-centered-computing/nextcontribution) · [Framework-Spezifikation](../NextContribution/README.de.md)
+- [NextAudit](https://github.com/human-centered-computing/nextaudit) · [Framework-Spezifikation](../NextAudit/README.de.md)
+- [NextResult](https://github.com/human-centered-computing/nextresult) · [Framework-Spezifikation](../NextResult/README.de.md)
 - [NextRoadmap](https://github.com/human-centered-computing/nextroadmap)
 
 ## Zweck

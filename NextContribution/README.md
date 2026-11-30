@@ -10,15 +10,15 @@ NextContribution is a NextLife initiative for recording, verifying, attributing,
 
 ## Repository and module dependencies
 
-- **Independent product repository:** Not yet created
+- **Independent product repository:** [NextContribution](https://github.com/human-centered-computing/nextcontribution)
 - [Framework repository catalog](../README.md)
 
 **Related modules and repositories (design references; not proof of runtime integration):**
 
 - [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper) · [Framework specification](../NextDeveloper/README.md)
-- **NextCode** — Not yet created · [Framework specification](../NextCode/README.md)
-- **NextAudit** — Not yet created · [Framework specification](../NextAudit/README.md)
-- **NextResult** — Not yet created · [Framework specification](../NextResult/README.md)
+- [NextCode](https://github.com/human-centered-computing/nextcode) · [Framework specification](../NextCode/README.md)
+- [NextAudit](https://github.com/human-centered-computing/nextaudit) · [Framework specification](../NextAudit/README.md)
+- [NextResult](https://github.com/human-centered-computing/nextresult) · [Framework specification](../NextResult/README.md)
 - [NextID](https://github.com/human-centered-computing/nextid) · [Framework specification](../NextID/README.md)
 
 ## Scope

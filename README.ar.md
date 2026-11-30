@@ -4,44 +4,44 @@
 
 ## دليل مستودعات إطار العمل
 
-يحتفظ إطار العمل بأسماء الوحدات ومسؤولياتها وواجهاتها ومراجع التكامل. يُحفظ التنفيذ والإصدارات والتشغيل في المستودع المستقل لكل منتج. تشير الروابط إلى المستودعات الموجودة؛ وفي حال عدم إنشاء المستودع بعد يُربط بمواصفات إطار العمل فقط.
+يحتفظ إطار العمل بأسماء الوحدات ومسؤولياتها وواجهاتها ومراجع التكامل. يُحفظ التنفيذ والإصدارات والتشغيل في المستودع المستقل لكل منتج. جميع المستودعات المستقلة المدرجة موجودة؛ ولا يُعد إنشاء المستودع دليلاً على التنفيذ أو القبول أو النشر.
 
-### المستودعات المستقلة المتحقق منها (3)
+### المستودعات المستقلة المتحقق منها (34)
 
+- [NextAgora](https://github.com/human-centered-computing/nextagora) · [مواصفات إطار العمل](NextAgora/README.ar.md)
+- [NextAI](https://github.com/human-centered-computing/nextai) · [مواصفات إطار العمل](NextAI/README.ar.md)
+- [NextApproval](https://github.com/human-centered-computing/nextapproval) · [مواصفات إطار العمل](NextApproval/README.ar.md)
+- [NextArchive](https://github.com/human-centered-computing/nextarchive) · [مواصفات إطار العمل](NextArchive/README.ar.md)
+- [NextAudit](https://github.com/human-centered-computing/nextaudit) · [مواصفات إطار العمل](NextAudit/README.ar.md)
+- [NextCode](https://github.com/human-centered-computing/nextcode) · [مواصفات إطار العمل](NextCode/README.ar.md)
+- [NextContribution](https://github.com/human-centered-computing/nextcontribution) · [مواصفات إطار العمل](NextContribution/README.ar.md)
+- [NextData](https://github.com/human-centered-computing/nextdata) · [مواصفات إطار العمل](NextData/README.ar.md)
 - [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper) · [مواصفات إطار العمل](NextDeveloper/README.ar.md)
+- [NextDocs](https://github.com/human-centered-computing/nextdocs) · [مواصفات إطار العمل](NextDocs/README.ar.md)
+- [NextFlow](https://github.com/human-centered-computing/nextflow) · [مواصفات إطار العمل](NextFlow/README.ar.md)
+- [NextForm](https://github.com/human-centered-computing/nextform) · [مواصفات إطار العمل](NextForm/README.ar.md)
+- [NextHuman](https://github.com/human-centered-computing/nexthuman) · [مواصفات إطار العمل](NextHuman/README.ar.md)
 - [NextID](https://github.com/human-centered-computing/nextid) · [مواصفات إطار العمل](NextID/README.ar.md)
+- [NextIntegration](https://github.com/human-centered-computing/nextintegration) · [مواصفات إطار العمل](NextIntegration/README.ar.md)
+- [NextKnowledge](https://github.com/human-centered-computing/nextknowledge) · [مواصفات إطار العمل](NextKnowledge/README.ar.md)
+- [NextLife](https://github.com/human-centered-computing/nextlife) · [مواصفات إطار العمل](NextLife/README.ar.md)
+- [NextLog](https://github.com/human-centered-computing/nextlog) · [مواصفات إطار العمل](NextLog/README.ar.md)
+- [NextMessage](https://github.com/human-centered-computing/nextmessage) · [مواصفات إطار العمل](NextMessage/README.ar.md)
+- [NextMonitor](https://github.com/human-centered-computing/nextmonitor) · [مواصفات إطار العمل](NextMonitor/README.ar.md)
+- [NextNotify](https://github.com/human-centered-computing/nextnotify) · [مواصفات إطار العمل](NextNotify/README.ar.md)
+- [NextOrg](https://github.com/human-centered-computing/nextorg) · [مواصفات إطار العمل](NextOrg/README.ar.md)
 - [NextPerson](https://github.com/human-centered-computing/next-person) · [مواصفات إطار العمل](NextPerson/README.ar.md)
-
-### لم يُنشأ المستودع المستقل بعد (28)
-
-- [NextAgora](NextAgora/README.ar.md) — لم يُنشأ بعد
-- [NextCode](NextCode/README.ar.md) — لم يُنشأ بعد
-- [NextContribution](NextContribution/README.ar.md) — لم يُنشأ بعد
-- [NextAI](NextAI/README.ar.md) — لم يُنشأ بعد
-- [NextApproval](NextApproval/README.ar.md) — لم يُنشأ بعد
-- [NextArchive](NextArchive/README.ar.md) — لم يُنشأ بعد
-- [NextAudit](NextAudit/README.ar.md) — لم يُنشأ بعد
-- [NextData](NextData/README.ar.md) — لم يُنشأ بعد
-- [NextDocs](NextDocs/README.ar.md) — لم يُنشأ بعد
-- [NextFlow](NextFlow/README.ar.md) — لم يُنشأ بعد
-- [NextForm](NextForm/README.ar.md) — لم يُنشأ بعد
-- [NextIntegration](NextIntegration/README.ar.md) — لم يُنشأ بعد
-- [NextKnowledge](NextKnowledge/README.ar.md) — لم يُنشأ بعد
-- [NextLog](NextLog/README.ar.md) — لم يُنشأ بعد
-- [NextMessage](NextMessage/README.ar.md) — لم يُنشأ بعد
-- [NextMonitor](NextMonitor/README.ar.md) — لم يُنشأ بعد
-- [NextNotify](NextNotify/README.ar.md) — لم يُنشأ بعد
-- [NextOrg](NextOrg/README.ar.md) — لم يُنشأ بعد
-- [NextProject](NextProject/README.ar.md) — لم يُنشأ بعد
-- [NextReport](NextReport/README.ar.md) — لم يُنشأ بعد
-- [NextResult](NextResult/README.ar.md) — لم يُنشأ بعد
-- [NextRole](NextRole/README.ar.md) — لم يُنشأ بعد
-- [NextSearch](NextSearch/README.ar.md) — لم يُنشأ بعد
-- [NextStorage](NextStorage/README.ar.md) — لم يُنشأ بعد
-- [NextTask](NextTask/README.ar.md) — لم يُنشأ بعد
-- [NextView](NextView/README.ar.md) — لم يُنشأ بعد
-- [NextVoice](NextVoice/README.ar.md) — لم يُنشأ بعد
-- [NextVote](NextVote/README.ar.md) — لم يُنشأ بعد
+- [NextProject](https://github.com/human-centered-computing/nextproject) · [مواصفات إطار العمل](NextProject/README.ar.md)
+- [NextReport](https://github.com/human-centered-computing/nextreport) · [مواصفات إطار العمل](NextReport/README.ar.md)
+- [NextResult](https://github.com/human-centered-computing/nextresult) · [مواصفات إطار العمل](NextResult/README.ar.md)
+- [NextRole](https://github.com/human-centered-computing/nextrole) · [مواصفات إطار العمل](NextRole/README.ar.md)
+- [NextSearch](https://github.com/human-centered-computing/nextsearch) · [مواصفات إطار العمل](NextSearch/README.ar.md)
+- [NextStorage](https://github.com/human-centered-computing/nextstorage) · [مواصفات إطار العمل](NextStorage/README.ar.md)
+- [NextSupport](https://github.com/human-centered-computing/nextsupport) · [مواصفات إطار العمل](NextSupport/README.ar.md)
+- [NextTask](https://github.com/human-centered-computing/nexttask) · [مواصفات إطار العمل](NextTask/README.ar.md)
+- [NextView](https://github.com/human-centered-computing/nextview) · [مواصفات إطار العمل](NextView/README.ar.md)
+- [NextVoice](https://github.com/human-centered-computing/nextvoice) · [مواصفات إطار العمل](NextVoice/README.ar.md)
+- [NextVote](https://github.com/human-centered-computing/nextvote) · [مواصفات إطار العمل](NextVote/README.ar.md)
 
 ### مستودعات الأساس المرتبطة
 

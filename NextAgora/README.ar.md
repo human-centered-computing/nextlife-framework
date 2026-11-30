@@ -10,14 +10,14 @@ NextAgora هو مساحة التفكير والبحث التعاوني في Next
 
 ## المستودع واعتماديات الوحدات
 
-- **مستودع المنتج المستقل:** لم يُنشأ بعد
+- **مستودع المنتج المستقل:** [NextAgora](https://github.com/human-centered-computing/nextagora)
 - [دليل مستودعات إطار العمل](../README.ar.md)
 
 **الوحدات والمستودعات المرتبطة (مراجع تصميمية وليست دليلًا على تكامل عامل):**
 
 - [Human-Centered-Universe](https://github.com/human-centered-computing/human-centered-universe)
-- **NextKnowledge** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextKnowledge/README.ar.md)
-- **NextContribution** — لم يُنشأ بعد · [مواصفات إطار العمل](../NextContribution/README.ar.md)
+- [NextKnowledge](https://github.com/human-centered-computing/nextknowledge) · [مواصفات إطار العمل](../NextKnowledge/README.ar.md)
+- [NextContribution](https://github.com/human-centered-computing/nextcontribution) · [مواصفات إطار العمل](../NextContribution/README.ar.md)
 
 ## لماذا اسم Agora؟
 

@@ -8,15 +8,15 @@
 
 ## Repository and module dependencies
 
-- **Independent product repository:** Not yet created
+- **Independent product repository:** [NextProject](https://github.com/human-centered-computing/nextproject)
 - [Framework repository catalog](../README.md)
 
 **Related modules and repositories (design references; not proof of runtime integration):**
 
-- **NextVoice** — Not yet created · [Framework specification](../NextVoice/README.md)
-- **NextTask** — Not yet created · [Framework specification](../NextTask/README.md)
-- **NextApproval** — Not yet created · [Framework specification](../NextApproval/README.md)
-- **NextResult** — Not yet created · [Framework specification](../NextResult/README.md)
+- [NextVoice](https://github.com/human-centered-computing/nextvoice) · [Framework specification](../NextVoice/README.md)
+- [NextTask](https://github.com/human-centered-computing/nexttask) · [Framework specification](../NextTask/README.md)
+- [NextApproval](https://github.com/human-centered-computing/nextapproval) · [Framework specification](../NextApproval/README.md)
+- [NextResult](https://github.com/human-centered-computing/nextresult) · [Framework specification](../NextResult/README.md)
 
 ## Three impacts of every feedback
 
