@@ -6,7 +6,14 @@
 
 ## Zweck
 
-NextPerson ist der NextLife-Anwendungsarbeitsbereich für Personenprofile, Profilbeziehungen und datenschutzgerechte Personendatensätze.
+NextPerson ist ein eigenständiges NextLife-Anwendungsmodul für Personenprofile, Beziehungen zwischen Personen und datenschutzgerechte Personendatensätze. Es bietet eine integrierte, berechtigungsabhängige Sicht auf eine Person, indem es Informationen aus autorisierten internen und externen Diensten wie Studierenden- und Personalinformationssystemen verbindet.
+
+## Identitäts- und Dienstintegration (vorgeschlagen)
+
+- **NextID:** authentifiziert Konten und verwaltet Anmeldedaten und Sitzungen. NextPerson verwaltet Personendatensätze unabhängig vom Kontolebenszyklus; eine Person kann auch ohne NextID-Konto existieren. Datensätze werden über eine explizite Zuordnung mit verifizierten NextID-Subjektkennungen verknüpft, nicht anhand vermuteter Namens- oder E-Mail-Übereinstimmungen.
+- **NextIntegration:** unterstützt autorisierte, versionierte Verbindungen zu Quellsystemen. NextPerson führt nur die für einen definierten Zweck notwendigen Daten zusammen und dokumentiert Quelle, Aktualität und Verifizierungsstatus.
+- **NextRole / NextOrg:** bleiben für Autorisierungsrichtlinien bzw. institutionelle Mitgliedschaften und Organisationsstrukturen zuständig. Die integrierte Personensicht selbst gewährt weder Zugriff noch Rollen.
+- **Datenverantwortung:** maßgebliche Datensätze verbleiben möglichst im Quellsystem. Berechtigungsgeprüfter Abruf ist vorzuziehen; nur begründete Attribute dürfen mit dokumentierter Rechtsgrundlage, Aktualitäts-, Aufbewahrungs- und Berichtigungsregeln kopiert oder zwischengespeichert werden. Mehrdeutige Personendatensätze nicht stillschweigend zusammenführen. Sichtbarkeit zweck- und rollenbezogen beschränken, Zugriffe und Berichtigungen protokollieren und berechtigten Personen die Anfechtung unrichtiger Angaben ermöglichen.
 
 ## Entwurfs- und Abnahmekriterien (vorgeschlagen)
 
