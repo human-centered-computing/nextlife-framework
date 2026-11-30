@@ -8,6 +8,10 @@
 
 NextID, NextLife platformunda merkezî kimlik, kimlik doğrulama, tek oturum açma ve hesap yaşam döngüsü için planlanan uygulama çalışma alanıdır.
 
+## NextPerson entegrasyonu (önerilen)
+
+[NextPerson](../NextPerson/README.tr.md) bağımsız kişi bilgi yönetimi modülü olarak kalır. NextID hesapların kimliğini doğrular, kimlik doğrulama bilgilerini ve oturumları yönetir, doğrulanmış kimlik eşlemelerini sağlar; tüm kişisel, öğrenci veya personel bilgilerinin esas kayıt deposuna dönüşmez. NextPerson yetkili kaynak sistem kayıtlarını bütünleştirir ve hesabı olmayan kişileri de temsil edebilir. Yetkilendirme politikası NextRole'da, kurumsal ilişkiler NextOrg'da kalır. Bu bir tasarım sınırıdır; çalışan entegrasyon değildir.
+
 ## Tasarım ve kabul ölçütleri (önerilen)
 
 Kimlik doğrulama, kimlik yaşam döngüsü ve federasyonu rol yetkilendirmesinden ayrı tanımlayın. Seçim veya geçişten önce mevcut kimlik sağlayıcılarını değerlendirin.
