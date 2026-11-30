@@ -15,7 +15,7 @@ NextLedger ist das eigenständige gemeinsame Modul für Datenintegrität und Nac
 - Versionierte kryptografische Verpflichtungen, signierte Nachweishüllen, nur anhängbare Belege und überprüfbare Nachweise erstellen.
 - Autorisierte Korrekturen als neue verknüpfte Revision, Rücknahme oder Ablösung erfassen; frühere Nachweise nicht unbemerkt überschreiben.
 - Dokumente und strukturierte Daten außerhalb der Blockchain im autorisierten Quellsystem, NextData oder NextStorage halten; verschlüsselte Speicherung und Aufbewahrung nach Richtlinie. Keine personenbezogenen Rohdaten, Zugangsdaten, Stimmzettel oder verknüpfbaren Personenkennungen auf der Blockchain. Auch Hashes und Metadaten können Daten offenlegen; randomisierte Verpflichtungen und minimale genehmigte Metadaten verwenden.
-- Unabhängige Überprüfung und organisationsübergreifende Governance; ein einzelner Administrator bedeutet keine unabhängige Manipulationsresistenz. Hyperledger Fabric ist der bevorzugte Kandidat für einen synthetischen Pilotversuch; Version, Lizenz, Bedrohungen und Betrieb werden zuvor geprüft.
+- Unabhängige Überprüfung und organisationsübergreifende Governance; ein einzelner Administrator bedeutet keine unabhängige Manipulationsresistenz. CometBFT v0.40.0 ist der ausgewählte synthetische Pilotkandidat; vier gleich gewichtete Validatoren, drei Stimmen, automatischer Proposer-Wechsel. Bei zwei aktiven Knoten pausiert die Finalisierung. Fabric bleibt historische Alternative.
 - Ausstehende, gültig bestätigte, ungültige und nicht überprüfbare Belege unterscheiden. Ein Nachweis bestätigt Integrität, nicht Wahrheit, Rechtmäßigkeit, menschliche Genehmigung oder Nutzen.
 
 ## Module Boundaries
@@ -28,8 +28,10 @@ NextLedger verantwortet kryptografische Nachweise, Belege und anhängbare Revisi
 - [Framework catalog](../README.de.md)
 - [NextRoadmap-Analyse](https://github.com/human-centered-computing/nextroadmap/tree/main/NextLedger)
 - [Security & Governance](https://github.com/human-centered-computing/nextlife/tree/main/Security-and-Governance)
-- [Hyperledger Fabric documentation](https://hyperledger-fabric.readthedocs.io/en/latest/)
+- [CometBFT Core](https://github.com/human-centered-computing/nextopensource/tree/main/Core/NextLedger-Core)
+- [Implementation roadmap](https://github.com/human-centered-computing/nextroadmap/blob/main/NextLedger/COMETBFT-ROADMAP.md)
+- [Historical Fabric alternative](https://hyperledger-fabric.readthedocs.io/en/latest/)
 - [NIST IR 8202](https://csrc.nist.gov/pubs/ir/8202/final)
 - [RFC 9162](https://datatracker.ietf.org/doc/html/rfc9162)
 
-**Status:** Private Dokumentations- und Architekturgrundlage. Kein bereitgestelltes Blockchain-Netzwerk, Schlüsselmaterial, reale Daten, Smart Contract, unabhängig verwalteter Knoten oder produktiver Nachweis.
+**Status:** Synthetische Testkonfiguration zur Prüfung; kein bestätigter Betrieb, produktive API oder institutionelle Bereitstellung.
