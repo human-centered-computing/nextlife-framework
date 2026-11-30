@@ -65,7 +65,7 @@ NextLife; insanları, kurumları, araştırmaları ve modüler dijital hizmetler
 
 ## Uygulama modülleri
 
-Aşağıdaki 28 modülün klasörleri ve açıklamaları hazırlanmıştır. Kaynak kodu ve özel yapılandırmalar kişisel NextLife deposundan henüz taşınmadı.
+Uygulama klasörlerinin çoğu başlangıç dokümantasyonu olarak kalmaktadır. Eski Angular arayüzü [NextLife/frontend](NextLife/README.tr.md) içindedir; NextRole ve [NextSupport](NextSupport/README.tr.md) servis kodları taşındı, NextLog ise taşınan özgün özel backend kodunu derler (üçüncü taraf Core değildir). NextID ayrı ürün deposunda kalır. Ayrıntılı durum için [taşıma kaynak bilgisi](migration-provenance.json) ve modül README'lerine bakın. Harran ayarları yalnızca özel NextConfig'te tutulur. 30 Kasım 2026 yerel kontrollerinin başarılı olduğu raporlandı; canlı geçiş yapılmış olduğu iddia edilmez.
 
 - [NextAI](NextAI/README.tr.md) · [EN](NextAI/README.md) · [DE](NextAI/README.de.md) · [TR](NextAI/README.tr.md) · [AR](NextAI/README.ar.md)
 - [NextApproval](NextApproval/README.tr.md) · [EN](NextApproval/README.md) · [DE](NextApproval/README.de.md) · [TR](NextApproval/README.tr.md) · [AR](NextApproval/README.ar.md)

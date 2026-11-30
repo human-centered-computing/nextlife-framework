@@ -28,8 +28,12 @@ Define structured events, sensitive-data redaction, retention and least-privileg
 
 Application-specific configuration, interfaces, and integrations belong here. Shared open-source Core components should remain independently versioned and be referenced through the central [Core catalog](../Core/README.md), rather than copied into this module.
 
-## Existing work
+## Existing work and local implementation
 
-The personal NextLife repository contains an [existing NextLog app workspace](https://github.com/muratdelen/NextLife/tree/main/apps/NextLog). It is a reference for later assessment and migration; **its source code and configuration have not been copied here**. Review dependencies, licenses, privacy, and secrets before any migration.
+The [personal NextLife app workspace](https://github.com/muratdelen/NextLife/tree/main/apps/NextLog) remains a historical reference. Review dependencies, licenses, privacy and secrets before further migration.
 
-**Status:** Documentation scaffold only; this repository does not yet contain the migrated application implementation.
+This workspace now includes an independent Compose project. The interface is built from `../NextLife/frontend` with a module-specific runtime configuration supplied by private NextConfig. Each deployment has its own network and lifecycle. NextID is reached by URL rather than a cross-module Compose dependency.
+
+NextLog builds the user-owned private logging product in `backend/`, migrated from source revision f8b19a813c419a636af01ccd95b5c187473301f2 with source ownership and provenance retained. It is not a third-party open-source Core.
+
+Harran configuration is maintained only in [NextConfig](https://github.com/human-centered-computing/nextconfig/tree/main/harran.edu.tr). Use its `scripts/module.sh` launcher. See [migration provenance](../migration-provenance.json). Local SSO/API checks were reported successful on 30 November 2026; no production cutover is claimed. The independent product repository has not yet been created.

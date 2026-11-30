@@ -65,7 +65,7 @@ In [**NextAgora**](NextAgora/README.de.md) werden Ideen diskutiert, weiterentwic
 
 ## Anwendungsmodule
 
-Für die folgenden 28 Module sind Verzeichnisse und Beschreibungen vorbereitet. Der Quellcode und projektspezifische Konfigurationen wurden noch nicht migriert.
+Die meisten Anwendungsverzeichnisse bleiben Dokumentationsgerüste. Die bisherige Angular-Oberfläche liegt in [NextLife/frontend](NextLife/README.de.md); NextRole- und [NextSupport](NextSupport/README.de.md)-Dienstcode wurden migriert, und NextLog baut sein migriertes ursprüngliches privates Backend (kein Core eines Dritten). NextID bleibt ein eigenständiges Produkt-Repository. Einzelheiten: [Migrationsherkunft](migration-provenance.json) und die Modul-READMEs. Die Harran-Konfiguration liegt ausschließlich im privaten NextConfig. Die lokalen Prüfungen vom 30. November 2026 wurden als erfolgreich gemeldet; keine Produktionsumstellung wird behauptet.
 
 - [NextAI](NextAI/README.de.md) · [EN](NextAI/README.md) · [DE](NextAI/README.de.md) · [TR](NextAI/README.tr.md) · [AR](NextAI/README.ar.md)
 - [NextApproval](NextApproval/README.de.md) · [EN](NextApproval/README.md) · [DE](NextApproval/README.de.md) · [TR](NextApproval/README.tr.md) · [AR](NextApproval/README.ar.md)

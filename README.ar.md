@@ -78,7 +78,7 @@ NextRoadmap مساحة عمل التحليل والتخطيط، بينما ين�
 
 ## وحدات التطبيق
 
-المجلدات الثمانية والعشرون التالية هياكل توثيقية لوحدات تطبيق NextLife. لم يُرحّل كود التطبيق أو إعداداته من مستودع NextLife الشخصي بعد.
+تبقى معظم مجلدات التطبيقات هياكل توثيقية. توجد واجهة Angular السابقة في [NextLife/frontend](NextLife/README.ar.md)؛ ورُحّل كود خدمتي NextRole و[NextSupport](NextSupport/README.ar.md)، ويُبنى NextLog من كود الواجهة الخلفية الخاص الأصلي الذي رُحّل (وليس Core لطرف ثالث). يبقى NextID في مستودع منتج مستقل. راجع [مصدر الترحيل](migration-provenance.json) ووثائق الوحدات لمعرفة الحالة. تُحفظ إعدادات حران حصريًا في NextConfig الخاص. أُبلغ عن نجاح الفحوص المحلية في 30 نوفمبر 2026؛ ولا يُدّعى تحويل نظام الإنتاج.
 
 - [NextAI](NextAI/README.ar.md) · [EN](NextAI/README.md) · [DE](NextAI/README.de.md) · [TR](NextAI/README.tr.md)
 - [NextApproval](NextApproval/README.ar.md) · [EN](NextApproval/README.md) · [DE](NextApproval/README.de.md) · [TR](NextApproval/README.tr.md)
