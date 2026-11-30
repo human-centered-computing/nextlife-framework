@@ -6,7 +6,7 @@
 
 Framework modül adlarını, sorumluluklarını, arayüzlerini ve entegrasyon bağlantılarını korur. Her ürünün kaynak kodu, sürümleri ve işletimi kendi bağımsız deposunda yer alır. Listelenen tüm bağımsız depolar mevcuttur; depo oluşturulması uygulama, kabul veya canlıya geçiş kanıtı değildir.
 
-### Doğrulanmış bağımsız depolar (34)
+### Doğrulanmış bağımsız depolar (35)
 
 - [NextAgora](https://github.com/human-centered-computing/nextagora) · [Framework tanımı](NextAgora/README.tr.md)
 - [NextAI](https://github.com/human-centered-computing/nextai) · [Framework tanımı](NextAI/README.tr.md)
@@ -14,6 +14,7 @@ Framework modül adlarını, sorumluluklarını, arayüzlerini ve entegrasyon ba
 - [NextArchive](https://github.com/human-centered-computing/nextarchive) · [Framework tanımı](NextArchive/README.tr.md)
 - [NextAudit](https://github.com/human-centered-computing/nextaudit) · [Framework tanımı](NextAudit/README.tr.md)
 - [NextCode](https://github.com/human-centered-computing/nextcode) · [Framework tanımı](NextCode/README.tr.md)
+- [NextCollect](https://github.com/human-centered-computing/nextcollect) · [Framework tanımı](NextCollect/README.tr.md)
 - [NextContribution](https://github.com/human-centered-computing/nextcontribution) · [Framework tanımı](NextContribution/README.tr.md)
 - [NextData](https://github.com/human-centered-computing/nextdata) · [Framework tanımı](NextData/README.tr.md)
 - [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper) · [Framework tanımı](NextDeveloper/README.tr.md)
@@ -71,6 +72,7 @@ Uygulama klasörlerinin çoğu başlangıç dokümantasyonu olarak kalmaktadır.
 - [NextApproval](NextApproval/README.tr.md) · [EN](NextApproval/README.md) · [DE](NextApproval/README.de.md) · [TR](NextApproval/README.tr.md) · [AR](NextApproval/README.ar.md)
 - [NextArchive](NextArchive/README.tr.md) · [EN](NextArchive/README.md) · [DE](NextArchive/README.de.md) · [TR](NextArchive/README.tr.md) · [AR](NextArchive/README.ar.md)
 - [NextAudit](NextAudit/README.tr.md) · [EN](NextAudit/README.md) · [DE](NextAudit/README.de.md) · [TR](NextAudit/README.tr.md) · [AR](NextAudit/README.ar.md)
+- [NextCollect](NextCollect/README.tr.md) · [EN](NextCollect/README.md) · [DE](NextCollect/README.de.md) · [TR](NextCollect/README.tr.md) · [AR](NextCollect/README.ar.md) — Yetkilendirilmiş kaynaklardan belirli periyotlarda veri alımı ve kayıt.
 - [NextData](NextData/README.tr.md) · [EN](NextData/README.md) · [DE](NextData/README.de.md) · [TR](NextData/README.tr.md) · [AR](NextData/README.ar.md)
 - [NextDeveloper](NextDeveloper/README.tr.md) · [EN](NextDeveloper/README.md) · [DE](NextDeveloper/README.de.md) · [TR](NextDeveloper/README.tr.md) · [AR](NextDeveloper/README.ar.md) — planlanan bağımsız insan ve yapay zekâ ortak yazılım fabrikası.
 - [NextDocs](NextDocs/README.tr.md) · [EN](NextDocs/README.md) · [DE](NextDocs/README.de.md) · [TR](NextDocs/README.tr.md) · [AR](NextDocs/README.ar.md)

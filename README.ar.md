@@ -6,7 +6,7 @@
 
 يحتفظ إطار العمل بأسماء الوحدات ومسؤولياتها وواجهاتها ومراجع التكامل. يُحفظ التنفيذ والإصدارات والتشغيل في المستودع المستقل لكل منتج. جميع المستودعات المستقلة المدرجة موجودة؛ ولا يُعد إنشاء المستودع دليلاً على التنفيذ أو القبول أو النشر.
 
-### المستودعات المستقلة المتحقق منها (34)
+### المستودعات المستقلة المتحقق منها (35)
 
 - [NextAgora](https://github.com/human-centered-computing/nextagora) · [مواصفات إطار العمل](NextAgora/README.ar.md)
 - [NextAI](https://github.com/human-centered-computing/nextai) · [مواصفات إطار العمل](NextAI/README.ar.md)
@@ -14,6 +14,7 @@
 - [NextArchive](https://github.com/human-centered-computing/nextarchive) · [مواصفات إطار العمل](NextArchive/README.ar.md)
 - [NextAudit](https://github.com/human-centered-computing/nextaudit) · [مواصفات إطار العمل](NextAudit/README.ar.md)
 - [NextCode](https://github.com/human-centered-computing/nextcode) · [مواصفات إطار العمل](NextCode/README.ar.md)
+- [NextCollect](https://github.com/human-centered-computing/nextcollect) · [مواصفات إطار العمل](NextCollect/README.ar.md)
 - [NextContribution](https://github.com/human-centered-computing/nextcontribution) · [مواصفات إطار العمل](NextContribution/README.ar.md)
 - [NextData](https://github.com/human-centered-computing/nextdata) · [مواصفات إطار العمل](NextData/README.ar.md)
 - [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper) · [مواصفات إطار العمل](NextDeveloper/README.ar.md)
@@ -84,6 +85,7 @@ NextRoadmap مساحة عمل التحليل والتخطيط، بينما ين�
 - [NextApproval](NextApproval/README.ar.md) · [EN](NextApproval/README.md) · [DE](NextApproval/README.de.md) · [TR](NextApproval/README.tr.md)
 - [NextArchive](NextArchive/README.ar.md) · [EN](NextArchive/README.md) · [DE](NextArchive/README.de.md) · [TR](NextArchive/README.tr.md)
 - [NextAudit](NextAudit/README.ar.md) · [EN](NextAudit/README.md) · [DE](NextAudit/README.de.md) · [TR](NextAudit/README.tr.md)
+- [NextCollect](NextCollect/README.ar.md) · [EN](NextCollect/README.md) · [DE](NextCollect/README.de.md) · [TR](NextCollect/README.tr.md) · [AR](NextCollect/README.ar.md) — جلب البيانات من مصادر مصرح بها وتسجيلها وفق فترات زمنية محددة.
 - [NextData](NextData/README.ar.md) · [EN](NextData/README.md) · [DE](NextData/README.de.md) · [TR](NextData/README.tr.md)
 - [NextDeveloper](NextDeveloper/README.ar.md) · [EN](NextDeveloper/README.md) · [DE](NextDeveloper/README.de.md) · [TR](NextDeveloper/README.tr.md) — مصنع برمجيات مستقل مخطط له يجمع الإنسان والذكاء الاصطناعي.
 - [NextDocs](NextDocs/README.ar.md) · [EN](NextDocs/README.md) · [DE](NextDocs/README.de.md) · [TR](NextDocs/README.tr.md)
