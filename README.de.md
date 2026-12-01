@@ -88,7 +88,7 @@ Die meisten Anwendungsverzeichnisse bleiben Dokumentationsgerüste. Die bisherig
 - [NextMonitor](NextMonitor/README.de.md) · [EN](NextMonitor/README.md) · [DE](NextMonitor/README.de.md) · [TR](NextMonitor/README.tr.md) · [AR](NextMonitor/README.ar.md)
 - [NextNotify](NextNotify/README.de.md) · [EN](NextNotify/README.md) · [DE](NextNotify/README.de.md) · [TR](NextNotify/README.tr.md) · [AR](NextNotify/README.ar.md)
 - [NextOrg](NextOrg/README.de.md) · [EN](NextOrg/README.md) · [DE](NextOrg/README.de.md) · [TR](NextOrg/README.tr.md) · [AR](NextOrg/README.ar.md)
-- [NextPerson](NextPerson/README.de.md) · [EN](NextPerson/README.md) · [DE](NextPerson/README.de.md) · [TR](NextPerson/README.tr.md) · [AR](NextPerson/README.ar.md) — eigenständige Personeninformationsverwaltung und autorisierte Integration mit NextID und Quelldiensten.
+- [NextPerson](NextPerson/README.de.md) · [EN](NextPerson/README.md) · [DE](NextPerson/README.de.md) · [TR](NextPerson/README.tr.md) · [AR](NextPerson/README.ar.md) — eigenständige Stelle, die alle Personeninformationen aus autorisierten Quellen zusammenführt; personenzentrierter Zugang über NextID und NextRole.
 - [NextProject](NextProject/README.de.md) · [English](NextProject/README.md) · [Türkçe](NextProject/README.tr.md) — Projekte zur dauerhaften institutionellen Transformation aus ausgewerteten Rückmeldungen. · [AR](NextProject/README.ar.md)
 - [NextReport](NextReport/README.de.md) · [EN](NextReport/README.md) · [DE](NextReport/README.de.md) · [TR](NextReport/README.tr.md) · [AR](NextReport/README.ar.md)
 - [NextResult](NextResult/README.de.md) · [English](NextResult/README.md) · [Türkçe](NextResult/README.tr.md) — Prüfung tatsächlicher menschenzentrierter Ergebnisse und möglicher Schäden · [AR](NextResult/README.ar.md)
