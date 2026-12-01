@@ -20,7 +20,14 @@
 
 ## Zweck
 
-NextPerson ist ein eigenständiges NextLife-Anwendungsmodul für Personenprofile, Beziehungen zwischen Personen und datenschutzgerechte Personendatensätze. Es bietet eine integrierte, berechtigungsabhängige Sicht auf eine Person, indem es Informationen aus autorisierten internen und externen Diensten wie Studierenden- und Personalinformationssystemen verbindet.
+**NextPerson ist das eigenständige NextLife-Modul, in dem alle Informationen über eine Person zusammengeführt werden.** Es ist die zentrale, personenzentrierte Informations- und Zugangsstelle für autorisierte Institutionen, Dienste und Module, nicht nur ein Basisprofil oder Verzeichnis.
+
+## Informationsumfang (Entwurf)
+
+- Alle über autorisierte Quellen zugänglichen personenbezogenen Informationen: Basisprofil und Beziehungen, institutionelle Mitgliedschaften, Bildung, Beschäftigung, Aufgaben, Projekte, Beiträge, Dokumente, Rückmeldungen, Diensthistorie und weitere relevante Fachdaten. Die Liste ist erweiterbar; keine Kategorie wird standardmäßig erhoben oder offengelegt.
+- Nach Authentifizierung durch NextID und entsprechender Autorisierung kann die Person ihre verfügbaren eigenen Informationen an einer Stelle einsehen. Delegierter oder institutioneller Zugriff bleibt auf den genehmigten Zweck und die genehmigten Felder beschränkt.
+- NextPerson führt verteilte Datensätze anhand verifizierter Personenreferenzen zusammen. Falls zeitgesteuerte Erhebung oder Speicherung erforderlich ist, werden genehmigte Quellschnittstellen (gegebenenfalls NextIntegration/NextCollect) genutzt. Quellenverantwortung, Herkunft, Aktualität und Berichtigungswege bleiben erhalten. Nur begründete Informationen werden gespeichert; Anmeldedaten verbleiben in NextID, maßgebliche Fachdaten in den Quellsystemen.
+- Beide NextID-Betriebsmodelle werden unterstützt: gemeinsam für mehrere Institutionen oder institutionseigen. Verifizierte, aussteller- und mandantenbezogene Kennungen und Zuordnungen statt vermuteter globaler Kennungen oder Namens-/E-Mail-Übereinstimmungen; keine unbefugte institutionsübergreifende Offenlegung.
 
 ## Identitäts- und Dienstintegration (vorgeschlagen)
 

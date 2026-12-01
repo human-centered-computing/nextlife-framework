@@ -101,7 +101,7 @@ Most application folders remain documentation scaffolds. The previous Angular sh
 - [NextMonitor](NextMonitor/README.md) · [EN](NextMonitor/README.md) · [DE](NextMonitor/README.de.md) · [TR](NextMonitor/README.tr.md) · [AR](NextMonitor/README.ar.md)
 - [NextNotify](NextNotify/README.md) · [EN](NextNotify/README.md) · [DE](NextNotify/README.de.md) · [TR](NextNotify/README.tr.md) · [AR](NextNotify/README.ar.md)
 - [NextOrg](NextOrg/README.md) · [EN](NextOrg/README.md) · [DE](NextOrg/README.de.md) · [TR](NextOrg/README.tr.md) · [AR](NextOrg/README.ar.md)
-- [NextPerson](NextPerson/README.md) · [EN](NextPerson/README.md) · [DE](NextPerson/README.de.md) · [TR](NextPerson/README.tr.md) · [AR](NextPerson/README.ar.md) — independent person-information management and authorized integration with NextID and source services.
+- [NextPerson](NextPerson/README.md) · [EN](NextPerson/README.md) · [DE](NextPerson/README.de.md) · [TR](NextPerson/README.tr.md) · [AR](NextPerson/README.ar.md) — the independent hub where all person-related information from authorized sources is brought together, with person-centered access via NextID and NextRole.
 - [NextProject](NextProject/README.md) · [TR](NextProject/README.tr.md) · [DE](NextProject/README.de.md) — institutional transformation projects originating from evaluated feedback. · [AR](NextProject/README.ar.md)
 - [NextReport](NextReport/README.md) · [EN](NextReport/README.md) · [DE](NextReport/README.de.md) · [TR](NextReport/README.tr.md) · [AR](NextReport/README.ar.md)
 - [NextResult](NextResult/README.md) · [TR](NextResult/README.tr.md) · [DE](NextResult/README.de.md) — evidence-based, human-centered outcome and impact verification · [AR](NextResult/README.ar.md)

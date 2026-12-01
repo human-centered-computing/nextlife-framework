@@ -20,7 +20,14 @@
 
 ## Purpose
 
-NextPerson is an independent NextLife application module for person profiles, relationships between people, and privacy-aware person records. It provides an integrated, permission-aware view of a person by connecting information from authorized internal and external services, such as student information and personnel systems.
+**NextPerson is the independent NextLife module where all information relating to a person is brought together.** It is the unified, person-centered access and information hub across authorized institutions, services and modules, not merely a basic profile or directory.
+
+## Information scope (design)
+
+- All person-related information discoverable through authorized sources: basic profile and relationships, institutional memberships, education, employment, tasks, projects, contributions, documents, feedback and service history, and other relevant domain records. The list is extensible; no category is collected or disclosed by default.
+- The person can access their own available information through one place after NextID authentication and appropriate authorization; delegated or institutional access is limited to the approved purpose and fields.
+- NextPerson assembles a unified view, resolving distributed records against verified person references. Where scheduled collection or storage is needed, use approved source interfaces (including NextIntegration/NextCollect as appropriate); preserve source ownership, provenance, freshness and correction paths. Store only justified information; credentials stay with NextID, and domain records remain authoritative in their source systems.
+- Support both shared multi-institution NextID and institution-owned NextID deployments; use verified issuer/tenant-scoped identifiers and mappings, not a presumed global identifier or name/email matching. Prevent cross-institution disclosure.
 
 ## Identity and service integration (proposed)
 
