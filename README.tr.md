@@ -2,6 +2,8 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
+**Kurulum:** [Türkçe](install/README.tr.md) · [English](install/README.md)
+
 ## Framework depo kataloğu
 
 Framework modül adlarını, sorumluluklarını, arayüzlerini ve entegrasyon bağlantılarını korur. Her ürünün kaynak kodu, sürümleri ve işletimi kendi bağımsız deposunda yer alır. Listelenen tüm bağımsız depolar mevcuttur; depo oluşturulması uygulama, kabul veya canlıya geçiş kanıtı değildir.

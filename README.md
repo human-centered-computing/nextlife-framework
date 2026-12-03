@@ -2,6 +2,8 @@
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
+**Installation:** [English](install/README.md) · [Türkçe](install/README.tr.md)
+
 ## Framework repository catalog
 
 The Framework retains module names, responsibilities, interfaces and integration references. Each product's implementation, releases and operational configuration belong in its independently owned repository. All listed independent repositories exist; repository creation is not proof of implementation, acceptance or deployment.
