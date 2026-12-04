@@ -19,6 +19,7 @@ The Framework retains module names, responsibilities, interfaces and integration
 - [NextCollect](https://github.com/human-centered-computing/nextcollect) · [Framework specification](NextCollect/README.md)
 - [NextContribution](https://github.com/human-centered-computing/nextcontribution) · [Framework specification](NextContribution/README.md)
 - [NextData](https://github.com/human-centered-computing/nextdata) · [Framework specification](NextData/README.md)
+- [Next Ethics](https://github.com/human-centered-computing/nextethics) · [Framework specification](NextEthics/README.md)
 - [NextDeveloper](https://github.com/human-centered-computing/nextdeveloper) · [Framework specification](NextDeveloper/README.md)
 - [NextDocs](https://github.com/human-centered-computing/nextdocs) · [Framework specification](NextDocs/README.md)
 - [NextFlow](https://github.com/human-centered-computing/nextflow) · [Framework specification](NextFlow/README.md)
