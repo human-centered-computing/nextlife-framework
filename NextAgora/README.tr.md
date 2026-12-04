@@ -14,6 +14,12 @@ Bu klasör, **NextLife Framework içindeki NextAgora mimari tanımıdır**. Ger�
 
 Analizler için esas kaynak [NextRoadmap](https://github.com/human-centered-computing/nextroadmap) olup [NAG-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md) ve [HCU-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/Human-Centered-Universe/ANALYSIS.md) kayıtlarını içerir. Kavramsal döngü: **NextVoice / NextVote girdileri → NextAgora tartışması → isteğe bağlı HCU hikâyesi → yeniden tartışma ve NextRoadmap analizi → ayrıca onaylanan uygulama → NextResult ile kanıt temelli etki değerlendirmesi**. Tartışma, kurgu, analiz ve ölçülmüş sonuç ayrı kayıtlardır. README güncellemesi ne canlı entegrasyon ne de uygulama yetkisi oluşturur.
 
+## Esas belge sorumluluğu ve proje analizleri
+
+**Bu belge NextAgora'nın Framework içindeki mimari tanımıdır, tartışmaların ana çalışma alanı değildir.** Fikirler, tartışmalar, makaleler ve proje önerileri bağımsız [NextAgora deposunda](https://github.com/human-centered-computing/nextagora) bulunur. [Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe), Framework uygulama modülü değil, **ayrı ve kamuya açık hikâye temelli düşünce laboratuvarıdır**. [Canlı okuyucu](https://human-centered-computing.github.io/human-centered-universe/) düşünce deneyleri sunar; gerçek insan etkisini bilimsel olarak kanıtlamaz.
+
+[NextRoadmap](https://github.com/human-centered-computing/nextroadmap), analiz ve planlamanın **esas kayıt yeridir**. İlgili analizler: [NAG-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md) ve [HCU-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/Human-Centered-Universe/ANALYSIS.md). Kavramsal döngü NextVoice/NextVote girdileri → NextAgora tartışması → isteğe bağlı HCU hikâyesi ve geri dönüş → NextRoadmap planı → ayrıca onaylanan uygulama → NextResult etki değerlendirmesidir. Kimlikler, kararlar ve kanıtlar ayrı korunur. **Depoların bağlantılı olması çalışan entegrasyon veya geliştirme yetkisi oluşturmaz.**
+
 ## Depo ve modül bağımlılıkları
 
 - **Bağımsız ürün deposu:** [NextAgora](https://github.com/human-centered-computing/nextagora)
