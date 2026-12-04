@@ -8,6 +8,12 @@
 
 NextAgora هو مساحة التفكير والبحث التعاوني في NextLife. يجمع الأفكار والنقاشات المنظمة والبحث العلمي ومسودات المقالات والسيناريوهات ومقترحات المشاريع الواقعية. غرضه ليس مجرد تخزين الاقتراحات، بل تحسينها بالحوار المعلل والنقد والتوثيق والتعلم التكراري.
 
+## ملكية الوثائق والتحليلات المعتمدة
+
+**هذه مواصفات NextAgora المعمارية ضمن Framework وليست مستودع المناقشات**. يدير [مستودع NextAgora المستقل](https://github.com/human-centered-computing/nextagora) الأفكار والنقاشات والأبحاث والمشاريع. [Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe) مختبر قصصي عام مستقل ذو صلة، **وليس وحدة تطبيق في Framework**. يسمح [القارئ التفاعلي](https://human-centered-computing.github.io/human-centered-universe/) بالتجارب الفكرية، لا بقياس المنفعة البشرية تجريبياً.
+
+يعد [NextRoadmap](https://github.com/human-centered-computing/nextroadmap) المصدر الأساسي **للتحليل والتخطيط**؛ انظر [NAG-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md) و[HCU-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/Human-Centered-Universe/ANALYSIS.md). المسار المقترح: NextVoice/NextVote ← نقاش NextAgora ← قصة HCU اختيارية والعودة للنقاش ← خطة NextRoadmap مراجعة ← تنفيذ بموافقة منفصلة ← تقييم NextResult للأثر. تبقى السجلات والقرارات والأدلة منفصلة. **الروابط لا تثبت تكاملاً آلياً منفذاً ولا تمنح صلاحية التنفيذ.**
+
 ## المستودع واعتماديات الوحدات
 
 - **مستودع المنتج المستقل:** [NextAgora](https://github.com/human-centered-computing/nextagora)
