@@ -8,6 +8,12 @@
 
 NextAgora is the collaborative thinking and research workspace of NextLife. It brings together ideas, structured discussions, scholarly inquiry, paper drafts, scenarios, and proposals for real-world projects. Its purpose is not just to store suggestions, but to improve them through reasoned dialogue, criticism, documentation, and iterative learning.
 
+## Repository ownership and NextRoadmap reference
+
+This directory is the **NextLife Framework specification** for the NextAgora module; the independent [NextAgora product repository](https://github.com/human-centered-computing/nextagora) owns live research/discussion documentation. The separately maintained [Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe) is a **related public narrative laboratory, not a Framework application module**. See the [live reader](https://human-centered-computing.github.io/human-centered-universe/).
+
+The canonical planning record is [NextRoadmap](https://github.com/human-centered-computing/nextroadmap), particularly [NAG-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md) and [HCU-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/Human-Centered-Universe/ANALYSIS.md). The conceptual process is individual feedback / collective input (NextVoice / NextVote) → NextAgora inquiry → optional HCU experiment → revised research and NextRoadmap analysis → separately authorized execution → evidence-based NextResult review. **An analysis, an imaginative scenario or a merged README never constitutes deployment or independent verification of human benefit.** All three repositories retain separate ownership and history; cross-links do not imply runtime synchronization.
+
 ## Repository and module dependencies
 
 - **Independent product repository:** [NextAgora](https://github.com/human-centered-computing/nextagora)
