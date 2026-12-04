@@ -14,6 +14,12 @@ This directory is the **NextLife Framework specification** for the NextAgora mod
 
 The canonical planning record is [NextRoadmap](https://github.com/human-centered-computing/nextroadmap), particularly [NAG-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md) and [HCU-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/Human-Centered-Universe/ANALYSIS.md). The conceptual process is individual feedback / collective input (NextVoice / NextVote) → NextAgora inquiry → optional HCU experiment → revised research and NextRoadmap analysis → separately authorized execution → evidence-based NextResult review. **An analysis, an imaginative scenario or a merged README never constitutes deployment or independent verification of human benefit.** All three repositories retain separate ownership and history; cross-links do not imply runtime synchronization.
 
+## Canonical ownership and portfolio plans
+
+**This is the Framework's architecture/specification document, not the discussion workspace.** The independent [NextAgora repository](https://github.com/human-centered-computing/nextagora) owns its ideas, discussions, manuscripts and project proposals. [Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe) is a separately owned public narrative thought laboratory, **not an application module in this Framework's repository catalog**. Its [reader](https://human-centered-computing.github.io/human-centered-universe/) can explore suitable ideas through fictional scenarios, without generating empirical impact evidence.
+
+[NextRoadmap](https://github.com/human-centered-computing/nextroadmap) is the authoritative **project analysis and planning** workspace, specifically [NAG-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md) and [HCU-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/Human-Centered-Universe/ANALYSIS.md). The intended loop is NextVoice/NextVote input → NextAgora discussion → optional HCU story and return → reviewed NextRoadmap plan → separately authorized implementation → NextResult evaluation. Preserve separate references, decisions, and evidence. **Linked specifications do not prove implemented integrations or confer development authority.**
+
 ## Repository and module dependencies
 
 - **Independent product repository:** [NextAgora](https://github.com/human-centered-computing/nextagora)
