@@ -8,6 +8,12 @@
 
 NextAgora, NextLife bünyesindeki ortak düşünme, tartışma ve bilimsel çalışma alanıdır. Burada fikirler kaydedilir; gerekçeleri, karşı görüşleri, araştırma kaynakları ve etik-hukuki etkileri tartışılır. Makale taslakları ve bilişim projeleri de bu alanda geliştirilir.
 
+## Depo sorumluluğu ve NextRoadmap referansı
+
+Bu klasör, **NextLife Framework içindeki NextAgora mimari tanımıdır**. Gerçek tartışmalar ve araştırma belgeleri bağımsız [NextAgora deposunda](https://github.com/human-centered-computing/nextagora) tutulur. [Human-Centered Universe](https://github.com/human-centered-computing/human-centered-universe), Framework uygulama modülü değil, **ilişkili bağımsız ve kamuya açık hikâye laboratuvarıdır**. [Canlı evren](https://human-centered-computing.github.io/human-centered-universe/).
+
+Analizler için esas kaynak [NextRoadmap](https://github.com/human-centered-computing/nextroadmap) olup [NAG-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md) ve [HCU-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/Human-Centered-Universe/ANALYSIS.md) kayıtlarını içerir. Kavramsal döngü: **NextVoice / NextVote girdileri → NextAgora tartışması → isteğe bağlı HCU hikâyesi → yeniden tartışma ve NextRoadmap analizi → ayrıca onaylanan uygulama → NextResult ile kanıt temelli etki değerlendirmesi**. Tartışma, kurgu, analiz ve ölçülmüş sonuç ayrı kayıtlardır. README güncellemesi ne canlı entegrasyon ne de uygulama yetkisi oluşturur.
+
 ## Depo ve modül bağımlılıkları
 
 - **Bağımsız ürün deposu:** [NextAgora](https://github.com/human-centered-computing/nextagora)
