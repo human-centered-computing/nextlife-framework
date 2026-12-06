@@ -6,7 +6,14 @@
 
 يحتفظ إطار العمل بأسماء الوحدات ومسؤولياتها وواجهاتها ومراجع التكامل. يُحفظ التنفيذ والإصدارات والتشغيل في المستودع المستقل لكل منتج. جميع المستودعات المستقلة المدرجة موجودة؛ ولا يُعد إنشاء المستودع دليلاً على التنفيذ أو القبول أو النشر.
 
-### المستودعات المستقلة المتحقق منها (36)
+### المستودعات المستقلة المتحقق منها (42)
+
+- [NextIoT](https://github.com/human-centered-computing/nextiot) · [مواصفات إطار العمل](NextIoT/README.ar.md)
+- [NextEnergy](https://github.com/human-centered-computing/nextenergy) · [مواصفات إطار العمل](NextEnergy/README.ar.md)
+- [NextVision](https://github.com/human-centered-computing/nextvision) · [مواصفات إطار العمل](NextVision/README.ar.md)
+- [NextGeo](https://github.com/human-centered-computing/nextgeo) · [مواصفات إطار العمل](NextGeo/README.ar.md)
+- [NextWater](https://github.com/human-centered-computing/nextwater) · [مواصفات إطار العمل](NextWater/README.ar.md)
+- [NextAgro](https://github.com/human-centered-computing/nextagro) · [مواصفات إطار العمل](NextAgro/README.ar.md)
 
 - [NextAgora](https://github.com/human-centered-computing/nextagora) · [مواصفات إطار العمل](NextAgora/README.ar.md)
 - [NextAI](https://github.com/human-centered-computing/nextai) · [مواصفات إطار العمل](NextAI/README.ar.md)
@@ -131,3 +138,16 @@ NextRoadmap مساحة عمل التحليل والتخطيط، بينما ين�
 - [الاستشهاد بـ NextLife](CITATION.cff)
 
 تقدير دور المؤسس منفصل عن التأليف وحقوق المساهمين اللاحقين. راجع السجلات المرتبطة للأدلة والقيود.
+
+## 2026-12-06 — الحرم الذكي والزراعة: ست وحدات مقترحة
+
+الحالة: التخطيط وهيكل المستودع فقط، دون ادعاء تنفيذ أو نشر أو نتائج بحث أو شراء. جامعة حران هي الطيار الأول المقترح بعد الموافقة المؤسسية والأخلاقية؛ البدء ببيانات محاكاة ثم مشاركة المزارعين طوعاً.
+
+- [NextIoT](NextIoT/README.ar.md) — بنية قابلة لإعادة الاستخدام للأجهزة والبوابات والمستشعرات في الجامعة والمزرعة والبيئات الذكية.
+- [NextEnergy](NextEnergy/README.ar.md) — وحدة مشتركة لإدارة الطاقة والبحث في مباني الجامعة والمزارع تبدأ بمراقبة الطاقة الشمسية.
+- [NextVision](NextVision/README.ar.md) — بنية مستقلة وقابلة لإعادة الاستخدام لمعالجة الصور والفيديو وليست جزءاً زراعياً فقط أو نسخة من NextView.
+- [NextGeo](NextGeo/README.ar.md) — نظام معلومات جغرافي وتحليل مكاني مشترك للحرم والمزارع والمدن لاحقاً.
+- [NextWater](NextWater/README.ar.md) — إدارة مشتركة للمياه في الجامعة والمزرعة تشمل الآبار والخزانات والري والترشيد.
+- [NextAgro](NextAgro/README.ar.md) — منصة محورها الإنسان تربط الجامعة بالمزارع بالمعرفة العلمية والأدلة المصرح بها وتحسن الإنتاج وتقيس الفائدة. جامعة حران هي الطيار الأول المقترح بعد الموافقة المؤسسية، ثم المزارعون الخارجيون.
+
+يجب تحديد المسؤول البشري والمراجع المستقل قبل التنفيذ. أعد بمساعدة الذكاء الاصطناعي؛ الأسئلة والأهداف مقترحات وليست نتائج.

@@ -6,7 +6,14 @@
 
 Das Framework enthält Modulnamen, Verantwortlichkeiten, Schnittstellen und Integrationsreferenzen. Implementierung, Releases und Betrieb gehören in das jeweils eigenständige Produkt-Repository. Alle aufgeführten eigenständigen Repositories existieren; ihre Einrichtung belegt weder Implementierung noch Abnahme oder Bereitstellung.
 
-### Verifizierte eigenständige Repositories (36)
+### Verifizierte eigenständige Repositories (42)
+
+- [NextIoT](https://github.com/human-centered-computing/nextiot) · [Framework-Spezifikation](NextIoT/README.de.md)
+- [NextEnergy](https://github.com/human-centered-computing/nextenergy) · [Framework-Spezifikation](NextEnergy/README.de.md)
+- [NextVision](https://github.com/human-centered-computing/nextvision) · [Framework-Spezifikation](NextVision/README.de.md)
+- [NextGeo](https://github.com/human-centered-computing/nextgeo) · [Framework-Spezifikation](NextGeo/README.de.md)
+- [NextWater](https://github.com/human-centered-computing/nextwater) · [Framework-Spezifikation](NextWater/README.de.md)
+- [NextAgro](https://github.com/human-centered-computing/nextagro) · [Framework-Spezifikation](NextAgro/README.de.md)
 
 - [NextAgora](https://github.com/human-centered-computing/nextagora) · [Framework-Spezifikation](NextAgora/README.de.md)
 - [NextAI](https://github.com/human-centered-computing/nextai) · [Framework-Spezifikation](NextAI/README.de.md)
@@ -122,3 +129,16 @@ NextRoadmap dient der Analyse und Planung; NextDeveloper koordiniert autorisiert
 - [Zitierhinweise](CITATION.cff)
 
 Die Gründerrolle ist von den Urheberrechten und Leistungen späterer Mitwirkender zu unterscheiden.
+
+## 2026-12-06 — Intelligenter Campus und Landwirtschaft: sechs vorgeschlagene Module
+
+Status: Planung und Repository-Gerüst; keine Implementierung, Bereitstellung, Forschungsresultate oder Beschaffung behauptet. Erster Pilot vorgesehen an der Harran University, vorbehaltlich institutioneller und ethischer Freigabe; zuerst synthetische Daten, später freiwillige Betriebe.
+
+- [NextIoT](NextIoT/README.de.md) — Wiederverwendbare Geräte-, Gateway- und Sensorinfrastruktur für Hochschulen, Landwirtschaft und weitere intelligente Umgebungen.
+- [NextEnergy](NextEnergy/README.de.md) — Gemeinsames Energie- und Forschungsmodul für Hochschulgebäude und Landwirtschaft, zunächst für Photovoltaik.
+- [NextVision](NextVision/README.de.md) — Eigenständige, wiederverwendbare Bild- und Videoverarbeitung, weder ein reines Agrarsubsystem noch NextView.
+- [NextGeo](NextGeo/README.de.md) — Gemeinsames GIS und räumliche Analyse für Campus, Betriebe und spätere Stadtanwendungen.
+- [NextWater](NextWater/README.de.md) — Gemeinsames Wassermanagement für Hochschule und Landwirtschaft mit Brunnen, Speichern, Verteilung und Einsparung.
+- [NextAgro](NextAgro/README.de.md) — Menschenzentrierte Plattform zwischen Hochschule und Landwirtschaft: wissenschaftliches Wissen und erlaubte Felddaten für praktische Produktion und messbaren Nutzen. Harran University ist als erster Pilot vorgesehen, vorbehaltlich Genehmigung; externe Betriebe folgen.
+
+Verantwortliche Person und unabhängige Prüfung vor Umsetzung benennen. KI-unterstützt erstellt; Fragen und Ziele sind Vorschläge, keine Ergebnisse.

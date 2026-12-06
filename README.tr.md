@@ -8,7 +8,14 @@
 
 Framework modül adlarını, sorumluluklarını, arayüzlerini ve entegrasyon bağlantılarını korur. Her ürünün kaynak kodu, sürümleri ve işletimi kendi bağımsız deposunda yer alır. Listelenen tüm bağımsız depolar mevcuttur; depo oluşturulması uygulama, kabul veya canlıya geçiş kanıtı değildir.
 
-### Doğrulanmış bağımsız depolar (36)
+### Doğrulanmış bağımsız depolar (42)
+
+- [NextIoT](https://github.com/human-centered-computing/nextiot) · [Framework tanımı](NextIoT/README.tr.md)
+- [NextEnergy](https://github.com/human-centered-computing/nextenergy) · [Framework tanımı](NextEnergy/README.tr.md)
+- [NextVision](https://github.com/human-centered-computing/nextvision) · [Framework tanımı](NextVision/README.tr.md)
+- [NextGeo](https://github.com/human-centered-computing/nextgeo) · [Framework tanımı](NextGeo/README.tr.md)
+- [NextWater](https://github.com/human-centered-computing/nextwater) · [Framework tanımı](NextWater/README.tr.md)
+- [NextAgro](https://github.com/human-centered-computing/nextagro) · [Framework tanımı](NextAgro/README.tr.md)
 
 - [NextAgora](https://github.com/human-centered-computing/nextagora) · [Framework tanımı](NextAgora/README.tr.md)
 - [NextAI](https://github.com/human-centered-computing/nextai) · [Framework tanımı](NextAI/README.tr.md)
@@ -124,3 +131,16 @@ NextRoadmap analiz ve planlama çalışma alanıdır; NextDeveloper yetkilendiri
 - [Atıf bilgileri](CITATION.cff)
 
 Kurucu rolü, daha sonraki katılımcıların yazarlığı ve haklarından ayrı değerlendirilir.
+
+## 06.12.2026 — Akıllı kampüs ve tarım: önerilen altı modül
+
+Durum: planlama ve depo iskeleti. Uygulama, dağıtım, araştırma sonucu veya satın alma iddia edilmez. İlk pilot Harran Üniversitesi (kurumsal ve etik izinlere bağlı); sentetik veriyle başlanacak, çiftçiler daha sonra gönüllü katılacaktır.
+
+- [NextIoT](NextIoT/README.tr.md) — Üniversite, çiftlik ve gelecekteki akıllı ortamlar için yeniden kullanılabilir cihaz, ağ geçidi ve sensör altyapısı.
+- [NextEnergy](NextEnergy/README.tr.md) — İlk olarak fotovoltaik izlemeye başlayan, kampüs binaları ve çiftlikler için ortak enerji yönetimi ve araştırma hizmeti.
+- [NextVision](NextVision/README.tr.md) — Tarım alt sistemi veya NextView kopyası değil; bağımsız, yeniden kullanılabilir görüntü/video işleme altyapısı.
+- [NextGeo](NextGeo/README.tr.md) — Kampüs, çiftlik ve ileride şehir uygulamaları için ortak coğrafi bilgi ve mekânsal analiz altyapısı.
+- [NextWater](NextWater/README.tr.md) — Üniversite ve çiftlik için kuyu, depo, sulama ve su tasarrufunu kapsayan ortak su yönetim altyapısı.
+- [NextAgro](NextAgro/README.tr.md) — Üniversite–çiftçi arasında bilimsel bilgi ve izinli saha kanıtıyla pratik üretim ve ölçülebilir insan faydası sağlayan platform. İlk pilot Harran Üniversitesi (kurumsal izin koşuluyla); sonra dış çiftçi kullanıcıları.
+
+Uygulama öncesi sorumlu kişi ve bağımsız inceleyici kaydedilecektir. Yapay zekâ desteğiyle hazırlandı; araştırma soruları ve kabul hedefleri öneridir, sonuç değildir.

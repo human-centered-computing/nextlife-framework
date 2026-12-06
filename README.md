@@ -8,7 +8,14 @@
 
 The Framework retains module names, responsibilities, interfaces and integration references. Each product's implementation, releases and operational configuration belong in its independently owned repository. All listed independent repositories exist; repository creation is not proof of implementation, acceptance or deployment.
 
-### Verified independent repositories (36)
+### Verified independent repositories (42)
+
+- [NextIoT](https://github.com/human-centered-computing/nextiot) · [Framework specification](NextIoT/README.md)
+- [NextEnergy](https://github.com/human-centered-computing/nextenergy) · [Framework specification](NextEnergy/README.md)
+- [NextVision](https://github.com/human-centered-computing/nextvision) · [Framework specification](NextVision/README.md)
+- [NextGeo](https://github.com/human-centered-computing/nextgeo) · [Framework specification](NextGeo/README.md)
+- [NextWater](https://github.com/human-centered-computing/nextwater) · [Framework specification](NextWater/README.md)
+- [NextAgro](https://github.com/human-centered-computing/nextagro) · [Framework specification](NextAgro/README.md)
 
 - [NextAgora](https://github.com/human-centered-computing/nextagora) · [Framework specification](NextAgora/README.md)
 - [NextAI](https://github.com/human-centered-computing/nextai) · [Framework specification](NextAI/README.md)
@@ -138,3 +145,16 @@ Founding recognition is separate from the authorship and rights of subsequent co
 ## Independent product source and local Docker
 
 NextLife, NextID, NextRole, NextLog and NextSupport executable source is now owned by their independent HCC repositories. Framework no longer duplicates those implementation trees. Use `nextconfig/harran.edu.tr/run.sh up -d --build` for the prepared institution deployment, or the per-module launchers. Other entries remain at the actual implementation status stated in their product repositories; documentation is not a runnable application.
+
+## 2026-12-06 — Smart campus and agriculture: six proposed modules
+
+Status: planning and repository scaffold only. No implementation, deployment, research finding or procurement is asserted. Harran University is the intended first pilot, subject to institutional and ethics approval; begin with synthetic data and later invite farmers on a voluntary basis.
+
+- [NextIoT](NextIoT/README.md) — Reusable device, gateway and sensor infrastructure for universities, farms and future smart environments.
+- [NextEnergy](NextEnergy/README.md) — A shared energy management and research service for campus buildings and farms, beginning with photovoltaic monitoring.
+- [NextVision](NextVision/README.md) — Independent and reusable image/video processing infrastructure, not a farm-only subsystem or a duplicate of NextView.
+- [NextGeo](NextGeo/README.md) — Shared geographic information and spatial analysis for campus, farms and later urban applications.
+- [NextWater](NextWater/README.md) — Shared resource and water management for university sites and farms, including reservoirs, wells, irrigation and conservation.
+- [NextAgro](NextAgro/README.md) — Human-centered university–farmer platform: academic knowledge and permitted field evidence support practical production and measurable benefit. Harran University is the intended first pilot, subject to institutional authorization; farmers are the subsequent external users.
+
+Accountable maintainer and independent reviewer are to be recorded before implementation. Prepared with AI assistance; research questions and acceptance targets are proposals, not findings.
