@@ -1,6 +1,6 @@
-# NextLife
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+# NextLife
 
 **Installation:** [English](install/README.md) · [Türkçe](install/README.tr.md)
 
@@ -71,7 +71,7 @@ NextLife is a human-centered digital platform initiative. Development is organiz
 
 **Translation status:** The German, Turkish and Arabic README translations updated or added in this pass are AI-assisted documentation drafts; they have not undergone independent human editorial review. Historical source material and links are preserved.
 
-**Documentation languages:** English (`README.md`) is the canonical, default and fallback language. German (`README.de.md`), Turkish (`README.tr.md`) and Arabic (`README.ar.md`) are the standard selectable translations. Translations must preserve the scope, project status, evidence, links and limitations of the English source. Existing additional project languages may be retained. Arabic interfaces must support right-to-left layout. See the [HCC language policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+**Documentation languages:** English (`README.md`) is the canonical, default and fallback language. The language selector also offers German (`README.de.md`), Turkish (`README.tr.md`) and Arabic (`README.ar.md`) translations, plus clearly labeled localized overviews in Kurmanji, Spanish, Simplified Chinese and Japanese. Translations must preserve the scope, project status, evidence, links and limitations of the English source. Existing additional project languages may be retained. Arabic interfaces must support right-to-left layout. See the [HCC language policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
 
 ## Implementation and localization boundaries
 
