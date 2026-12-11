@@ -1,6 +1,6 @@
-# NextLife
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+# NextLife
 
 **Kurulum:** [Türkçe](install/README.tr.md) · [English](install/README.md)
 
@@ -110,7 +110,7 @@ Her geri bildirim için üç etki değerlendirilir: **(1) yanıt ve bilgilendirm
 
 **Çeviri durumu:** Bu çalışmada güncellenen veya eklenen README çevirileri yapay zekâ destekli belge taslaklarıdır; bağımsız insan editoryal incelemesinden geçmemiştir. Tarihsel kaynaklar ve bağlantılar korunmuştur.
 
-İngilizce ana, varsayılan ve çeviri yoksa yedek dildir. Almanca, Türkçe ve Arapça diğer seçilebilir standart dillerdir. Çeviriler İngilizce kaynağın kapsamını, proje durumunu, kanıtlarını, bağlantılarını ve sınırlamalarını korumalıdır. Mevcut ek proje dilleri korunabilir. Arapça arayüzlerde sağdan sola yerleşim desteklenmelidir. Hazırlanmayan çeviriler mevcut gibi gösterilmez.
+İngilizce ana, varsayılan ve çeviri yoksa yedek dildir. Dil seçiciden Türkçe, Almanca ve Arapça çevirilere; ayrıca Kürtçe (Kurmancî), İspanyolca, Basitleştirilmiş Çince ve Japonca özetlere ulaşılabilir. Çeviriler İngilizce kaynağın kapsamını, proje durumunu, kanıtlarını, bağlantılarını ve sınırlamalarını korumalıdır. Mevcut ek proje dilleri korunabilir. Arapça arayüzlerde sağdan sola yerleşim desteklenmelidir. Hazırlanmayan çeviriler mevcut gibi gösterilmez.
 
 ## Uygulama ve yerelleştirme sınırları
 
