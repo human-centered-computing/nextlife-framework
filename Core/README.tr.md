@@ -11,3 +11,7 @@ NextLog, kullanıcıya ait özel ürün kodudur ve human-centered-computing/next
 ## Tarihsel kayıt ve güvenlik önlemleri
 
 [Önceki Core kataloğu](https://github.com/human-centered-computing/nextlife-framework/blob/6f5bc02de6ec8e729bbd4eacb0b56cd6e2bb50b3/Core/README.tr.md), kullanım dışına alınan kişisel alt modül sürümlerinin, özgün lisans ve erişim sınırlamalarının ve tarihsel checkout talimatlarının kaydıdır; artık aktif derleme girdileri değildir. Kaynak sahipliğini, lisansları ve bildirimleri koruyun; sırları ve kurum verilerini Git dışında tutun; yayından önce tedarik zinciri, güvenlik, uyumluluk ve dağıtım incelemesi gerekir. Canlı dağıtım veya yeni lisans hakkı iddiası yoktur.
+
+## Çekirdek hizmetler
+
+[NextLedger ve NextLifeCoin: dağıtık servisler ve günlük GitHub arşivi](DISTRIBUTED-LEDGER.tr.md). Bu sınıflandırma yukarıdaki açık kaynak bağımlılık kataloğundan ayrıdır.
